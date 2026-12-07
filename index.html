@@ -33,9 +33,10 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 <style id="jp-wrap">
 body{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
 h1,h2,h3{text-wrap:balance}
-p,li,dd,dt,td,th,figcaption{text-wrap:pretty}
 .mnav summary{white-space:nowrap}
-@media(max-width:600px){.hsub{font-size:clamp(9.5px,2.75vw,12px) !important;white-space:nowrap}}
+br.sp{display:none}
+@media(max-width:600px){br.sp{display:inline}}
+@media(max-width:600px){.eyebrow{display:none !important}.hsub{font-size:clamp(9.5px,2.75vw,12px) !important;white-space:nowrap}}
 </style>
 <script>
 (function(){
@@ -70,12 +71,12 @@ p,li,dd,dt,td,th,figcaption{text-wrap:pretty}
 <section id="top" style="background:linear-gradient(180deg,#F6F5F2,#FFFFFF);padding:56px 0 64px">
 <div class="wrap row" style="align-items:center;gap:44px">
 <div style="flex:1 1 420px">
-<p style="margin:0 0 14px;display:inline-block;background:#fff;border:1px solid #E6E6E6;color:#B83700;border-radius:6px;padding:4px 18px;font-size:15px;font-weight:700">株式会社SHINZENBI&amp;Co.｜<wbr>障がい者<wbr>グループホーム<wbr>の<wbr>運営</p>
+<p class="eyebrow" style="margin:0 0 14px;display:inline-block;background:#fff;border:1px solid #E6E6E6;color:#B83700;border-radius:6px;padding:4px 18px;font-size:15px;font-weight:700">株式会社SHINZENBI&amp;Co.｜<wbr>障がい者<wbr>グループホーム<wbr>の運営</p>
 <h1 class="fitn h1" style="margin:0 0 18px;font-size:46px;line-height:1.35;font-weight:900">障がいの<wbr>ある<wbr>方の<br>新しい<wbr>暮らしを<wbr>支えます。</h1>
-<p style="margin:0 0 26px">株式会社SHINZENBI&amp;Co.は、<wbr>大阪市旭区<wbr>で<wbr>障がい者<wbr>グループホーム<wbr>を<wbr>運営しています。<wbr>1人1部屋の<wbr>ワンルーム型で、<wbr>プライバシー<wbr>を<wbr>大切に<wbr>しながら、<wbr>自立を<wbr>目指す方の<wbr>毎日を<wbr>サポートします。</p>
+<p style="margin:0 0 26px">株式会社SHINZENBI&amp;Co.は、<br class="sp">大阪市旭区で<wbr>障がい者<wbr>グループホーム<wbr>を<wbr>運営しています。<br class="sp">1人1部屋の<wbr>ワンルーム型で、<br class="sp">プライバシーを<wbr>大切に<wbr>しながら、<br class="sp">自立を<wbr>目指す方の<wbr>毎日を<wbr>サポートします。</p>
 <div style="display:flex;gap:14px;flex-wrap:wrap">
-<a class="btn" href="#facilities">運営施設を<wbr>見る</a>
-<a class="btn2" href="#contact">入居の<wbr>ご相談</a>
+<a class="btn" href="#facilities">運営施設を見る</a>
+<a class="btn2" href="#contact">入居のご相談</a>
 </div>
 </div>
 <div style="flex:1.1 1 440px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px">
@@ -97,7 +98,7 @@ p,li,dd,dt,td,th,figcaption{text-wrap:pretty}
 <h3 style="margin:0;font-size:26px;line-height:1.4;font-weight:900">いろどりの里</h3>
 <p style="margin:0;font-size:16px">ワンルーム型 <wbr>障がい者<wbr>グループホーム<wbr>／全10部屋</p>
 <p style="margin:0;font-size:15px;color:#5C5C5C">大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span><br>大阪メトロ谷町線<wbr>「太子橋今市駅」<wbr>徒歩約5分</p>
-<span style="margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:6px;background:#FF5A00;color:#141414;font-weight:700">施設の<wbr>ページを<wbr>見る<wbr> <wbr>→</span>
+<span style="margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:6px;background:#FF5A00;color:#141414;font-weight:700">施設の<wbr>ページを<wbr>見る<wbr> →</span>
 </div>
 </a>
 <div style="flex:1 1 280px;border:2px dashed #E6E6E6;border-radius:12px;padding:28px;display:flex;flex-direction:column;justify-content:center;gap:10px;background:#fff">
@@ -112,11 +113,11 @@ p,li,dd,dt,td,th,figcaption{text-wrap:pretty}
 <section class="sec" style="background:#F6F5F2;padding:72px 0">
 <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px">
 <a href="irodori.html" style="display:flex;flex-direction:column;gap:6px;background:#fff;border-radius:12px;padding:26px 28px;text-decoration:none;color:#141414;border:2px solid transparent">
-<span style="font-size:22px;font-weight:900">ご入居までの流れ <wbr>→</span><span style="font-size:16px;color:#5C5C5C">ご相談から<wbr>入居まで、<wbr>6つの<wbr>ステップで<wbr>ご案内します。</span></a>
+<span style="font-size:22px;font-weight:900">ご入居までの流れ →</span><span style="font-size:16px;color:#5C5C5C">ご相談から<wbr>入居まで、<wbr>6つの<wbr>ステップで<wbr>ご案内します。</span></a>
 <a href="faq.html" style="display:flex;flex-direction:column;gap:6px;background:#fff;border-radius:12px;padding:26px 28px;text-decoration:none;color:#141414">
-<span style="font-size:22px;font-weight:900">よくある質問 <wbr>→</span><span style="font-size:16px;color:#5C5C5C">費用、<wbr>入居条件、<wbr>生活の<wbr>ルールなど<wbr>82の<wbr>質問に<wbr>お答えします。</span></a>
+<span style="font-size:22px;font-weight:900">よくある質問 →</span><span style="font-size:16px;color:#5C5C5C">費用、<wbr>入居条件、<wbr>生活の<wbr>ルールなど<wbr>82の<wbr>質問に<wbr>お答えします。</span></a>
 <a href="facility.html" style="display:flex;flex-direction:column;gap:6px;background:#fff;border-radius:12px;padding:26px 28px;text-decoration:none;color:#141414">
-<span style="font-size:22px;font-weight:900">お部屋と<wbr>周辺環境 <wbr>→</span><span style="font-size:16px;color:#5C5C5C">モデルルーム<wbr>の<wbr>写真と、<wbr>駅や<wbr>お店までの<wbr>距離を<wbr>ご紹介します。</span></a>
+<span style="font-size:22px;font-weight:900">お部屋と<wbr>周辺環境 →</span><span style="font-size:16px;color:#5C5C5C">モデルルームの<wbr>写真と、<wbr>駅や<wbr>お店までの<wbr>距離を<wbr>ご紹介します。</span></a>
 </div>
 </section>
 
@@ -126,13 +127,13 @@ p,li,dd,dt,td,th,figcaption{text-wrap:pretty}
 <h2 style="margin:0;font-size:36px;line-height:1.3;font-weight:900">代表あいさつ</h2>
 <div style="background:#FFFFFF;border-radius:12px;padding:26px 28px">
 <p style="margin:0 0 14px;color:#5C5C5C;font-size:16px">［代表<wbr>あいさつ・<wbr>会社の<wbr>理念を<wbr>掲載予定］</p>
-<p style="margin:0;text-align:right">代表取締役　<b style="font-size:20px">林 <wbr>隆臣</b><br><span style="font-size:14px;color:#5C5C5C;letter-spacing:.04em">TAKAO HAYASHI</span></p>
+<p style="margin:0;text-align:right">代表取締役　<b style="font-size:20px">林 隆臣</b><br><span style="font-size:14px;color:#5C5C5C;letter-spacing:.04em">TAKAO HAYASHI</span></p>
 </div>
 <img src="images/logo.png" alt="SHINZENBI &amp; Co. ロゴ" style="display:block;width:100%;max-width:320px;height:auto;margin-top:16px">
 </div>
 <div style="flex:1.4 1 480px">
 <h2 style="margin:0 0 16px;font-size:36px;line-height:1.3;font-weight:900">会社概要</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:16px;background:#fff;border:1px solid #E6E6E6;border-radius:8px;overflow:hidden"><tbody><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">会社名</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">株式会社SHINZENBI&amp;Co.</td></tr><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">代表者</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">代表取締役　林 <wbr>隆臣</td></tr><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">設立</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">［設立年月］</td></tr><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">所在地</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407</td></tr><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">事業内容</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">障がい福祉サービス事業<wbr>（共同生活援助／障がい者<wbr>グループホーム<wbr>の<wbr>運営）</td></tr><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">運営施設</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">障がい者<wbr>グループホーム<wbr> <wbr>いろどりの里<wbr>（大阪市旭区）</td></tr><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">連絡先</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">TEL <wbr>090-6666-1526<wbr>（担当：林）<br>MAIL info@shinzenbi.co.jp</td></tr></tbody></table></div>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:16px;background:#fff;border:1px solid #E6E6E6;border-radius:8px;overflow:hidden"><tbody><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">会社名</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">株式会社SHINZENBI&amp;Co.</td></tr><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">代表者</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">代表取締役　林 隆臣</td></tr><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">設立</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">［設立年月］</td></tr><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">所在地</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407</td></tr><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">事業内容</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">障がい福祉サービス事業<wbr>（共同生活援助／障がい者<wbr>グループホーム<wbr>の運営）</td></tr><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">運営施設</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">障がい者<wbr>グループホーム<wbr> <wbr>いろどりの里<wbr>（大阪市旭区）</td></tr><tr><th style="text-align:left;padding:16px 20px;width:9em;background:#F6F5F2;color:#B83700;border-bottom:1px solid #E6E6E6;vertical-align:top">連絡先</th><td style="padding:16px 20px;border-bottom:1px solid #E6E6E6">TEL <wbr>090-6666-1526<wbr>（担当：林）<br>MAIL info@shinzenbi.co.jp</td></tr></tbody></table></div>
 <p style="margin:10px 0 0;font-size:14px;color:#5C5C5C">［ <wbr>］内は<wbr>決まりしだい<wbr>差し替えます。</p>
 </div>
 </div>
@@ -166,7 +167,7 @@ p,li,dd,dt,td,th,figcaption{text-wrap:pretty}
 <p style="margin:0">TEL 090-6666-1526 ／ MAIL info@shinzenbi.co.jp</p>
 </div>
 </div>
-<div style="background:#141414;color:#EDEDED;padding:14px 0;font-size:14px"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center"><a href="privacy.html" style="color:#EDEDED;display:inline-flex;align-items:center;min-height:44px">プライバシー<wbr>ポリシー</a><span>© 2026 SHINZENBI&amp;Co.</span></div></div>
+<div style="background:#141414;color:#EDEDED;padding:14px 0;font-size:14px"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center"><a href="privacy.html" style="color:#EDEDED;display:inline-flex;align-items:center;min-height:44px">プライバシーポリシー</a><span>© 2026 SHINZENBI&amp;Co.</span></div></div>
 </footer>
 
 </div>
