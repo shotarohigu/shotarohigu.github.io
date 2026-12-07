@@ -31,15 +31,26 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 @media(max-width:600px){h1[style*="font-size:4"]{font-size:30px !important}h2[style*="font-size:36px"],h2[style*="font-size:34px"]{font-size:26px !important}.kw{font-size:15px !important}header .wrap{flex-wrap:nowrap !important;gap:8px !important}header span[style*="font-size:12px"]{font-size:10.5px !important}header svg[width="40"]{width:30px;height:30px}.mnav summary{padding:0 10px !important;font-size:14px !important;gap:4px !important}.gal{grid-template-columns:repeat(2,minmax(0,1fr)) !important}table th{width:6.5em !important;padding:12px !important}table td{padding:12px !important}}
 </style>
 <style id="jp-wrap">
-.bx{word-break:keep-all;overflow-wrap:anywhere}
-h1,h2,h3,.kw{line-break:strict;text-wrap:balance}
-p,li,dd,dt,td,th{line-break:strict;text-wrap:pretty}
+body{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
+h1,h2,h3{text-wrap:balance}
+p,li,dd,dt,td,th,figcaption{text-wrap:pretty}
 .mnav summary{white-space:nowrap}
-@media(max-width:600px){
- h1.fit{font-size:clamp(23px,calc((100vw - 48px) / 12.6),34px) !important}
- .hsub{font-size:clamp(9.5px,2.75vw,12px) !important;white-space:nowrap}
-}
+@media(max-width:600px){.hsub{font-size:clamp(9.5px,2.75vw,12px) !important;white-space:nowrap}}
 </style>
+<script>
+(function(){
+ function lines(el){var r=document.createRange();r.selectNodeContents(el);var t=[];
+  Array.prototype.forEach.call(r.getClientRects(),function(c){if(c.width<1)return;
+   var y=Math.round(c.top);if(!t.some(function(v){return Math.abs(v-y)<c.height*0.5}))t.push(y)});return t.length}
+ function fit(){document.querySelectorAll('.fitn').forEach(function(el){
+  el.style.removeProperty('font-size');var n=el.querySelectorAll('br').length+1;
+  var fs=parseFloat(getComputedStyle(el).fontSize),min=Math.max(15,fs*0.62);
+  while(lines(el)>n&&fs>min){fs-=0.5;el.style.setProperty('font-size',fs+'px','important')}})}
+ var t;function go(){clearTimeout(t);t=setTimeout(fit,60)}
+ document.addEventListener('DOMContentLoaded',fit);window.addEventListener('load',fit);window.addEventListener('resize',go);
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+})();
+</script>
 </head>
 <body>
 <div style="font-family:'Zen Kaku Gothic New','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;color:#141414;font-size:17px;line-height:1.8;background:#FFFFFF">
@@ -48,7 +59,7 @@ p,li,dd,dt,td,th{line-break:strict;text-wrap:pretty}
 <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;flex-wrap:wrap">
 <a href="irodori.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#141414">
 <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="14" cy="16" r="9" fill="#FF5A00"/><circle cx="26" cy="16" r="9" fill="#FF8A3D" opacity=".9"/><circle cx="20" cy="26" r="9" fill="#FFB98A" opacity=".9"/></svg>
-<span style="display:flex;flex-direction:column;line-height:1.2"><span class="hsub" style="font-size:12px;color:#5C5C5C">ワンルーム型 障がい者グループホーム</span><span style="font-size:22px;font-weight:900">いろどりの里</span></span>
+<span style="display:flex;flex-direction:column;line-height:1.2"><span class="hsub" style="font-size:12px;color:#5C5C5C">ワンルーム型 <wbr>障がい者<wbr>グループホーム</span><span style="font-size:22px;font-weight:900">いろどりの里</span></span>
 </a>
 <nav class="nav" style="display:flex;gap:10px;flex-wrap:wrap;font-size:15px">
 <a href="irodori.html">トップ</a><a href="facility.html" style="color:#C93D00;font-weight:900;border-bottom:3px solid #FF5A00">施設紹介</a><a href="irodori.html">アクセス</a><a href="faq.html">よくある質問</a>
@@ -65,9 +76,9 @@ p,li,dd,dt,td,th{line-break:strict;text-wrap:pretty}
 <img src="images/riverside.jpg" alt="青空の下に広がる河川敷の芝生と川" style="display:block;width:100%;height:clamp(280px,38vw,460px);object-fit:cover;object-position:center 60%">
 <div class="wrap" style="position:absolute;left:0;right:0;bottom:28px">
 <div style="display:inline-block;background:rgba(255,255,255,.94);border-radius:12px;padding:22px 30px;max-width:560px">
-<p style="margin:0 0 4px;font-size:15px;color:#5C5C5C"><a href="irodori.html" style="color:#5C5C5C">トップ</a> ／ 施設紹介</p>
-<h1 class="h1" style="margin:0 0 6px;font-size:44px;line-height:1.3;font-weight:900"><span class="bx">いろどりの里の<wbr>施設紹介</span></h1>
-<p style="margin:0;font-size:16px"><span class="bx">緑と川の<wbr>近くで、<wbr>自分らしい<wbr>毎日を。</span></p>
+<p style="margin:0 0 4px;font-size:15px;color:#5C5C5C"><a href="irodori.html" style="color:#5C5C5C">トップ</a> ／ <wbr>施設紹介</p>
+<h1 class="h1" style="margin:0 0 6px;font-size:44px;line-height:1.3;font-weight:900">いろどりの里の<wbr>施設紹介</h1>
+<p style="margin:0;font-size:16px">緑と<wbr>川の<wbr>近くで、<wbr>自分らしい<wbr>毎日を。</p>
 </div>
 </div>
 </section>
@@ -82,13 +93,13 @@ p,li,dd,dt,td,th{line-break:strict;text-wrap:pretty}
 <img class="ph" src="images/building.jpg" alt="4階建ての白いタイル張りの建物外観" style="aspect-ratio:4/5">
 </div>
 <div style="flex:1.3 1 440px">
-<h2 style="margin:0 0 12px;font-size:36px;line-height:1.3;font-weight:900"><span class="bx">建物</span></h2>
-<p style="margin:0 0 24px">大阪メトロ谷町線「太子橋今市駅」から徒歩約5分。東淀川区・鶴見区からも通いやすい場所にある、ワンルーム型のグループホームです。</p>
+<h2 style="margin:0 0 12px;font-size:36px;line-height:1.3;font-weight:900">建物</h2>
+<p style="margin:0 0 24px">大阪メトロ谷町線<wbr>「太子橋今市駅」から<wbr>徒歩約5分。<wbr>東淀川区<wbr>・<wbr>鶴見区からも<wbr>通いやすい<wbr>場所に<wbr>ある、<wbr>ワンルーム型の<wbr>グループホーム<wbr>です。</p>
 <dl style="margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);background:#fff;border-radius:10px;overflow:hidden">
-<dt style="padding:14px 20px;background:#FFF1E8;font-weight:700;color:#B83700">施設名</dt><dd style="margin:0;padding:14px 20px;border-bottom:1px solid #E6E6E6">障がい者グループホーム いろどりの里</dd>
-<dt style="padding:14px 20px;background:#FFF1E8;font-weight:700;color:#B83700">居室</dt><dd style="margin:0;padding:14px 20px;border-bottom:1px solid #E6E6E6">全10部屋（1人1部屋のワンルーム）<br><span style="font-size:15px">さらに近隣で10部屋追加計画中</span></dd>
-<dt style="padding:14px 20px;background:#FFF1E8;font-weight:700;color:#B83700">所在地</dt><dd style="margin:0;padding:14px 20px;border-bottom:1px solid #E6E6E6">〒535-0001 大阪府大阪市旭区太子橋1丁目22-2 ハイツフルール</dd>
-<dt style="padding:14px 20px;background:#FFF1E8;font-weight:700;color:#B83700">スタッフ</dt><dd style="margin:0;padding:14px 20px">障がい者福祉経験のある介護スタッフが常在</dd>
+<dt style="padding:14px 20px;background:#FFF1E8;font-weight:700;color:#B83700">施設名</dt><dd style="margin:0;padding:14px 20px;border-bottom:1px solid #E6E6E6">障がい者<wbr>グループホーム<wbr> <wbr>いろどりの里</dd>
+<dt style="padding:14px 20px;background:#FFF1E8;font-weight:700;color:#B83700">居室</dt><dd style="margin:0;padding:14px 20px;border-bottom:1px solid #E6E6E6">全10部屋<wbr>（1人1部屋の<wbr>ワンルーム）<br><span style="font-size:15px">さらに<wbr>近隣で<wbr>10部屋追加計画中</span></dd>
+<dt style="padding:14px 20px;background:#FFF1E8;font-weight:700;color:#B83700">所在地</dt><dd style="margin:0;padding:14px 20px;border-bottom:1px solid #E6E6E6">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール</dd>
+<dt style="padding:14px 20px;background:#FFF1E8;font-weight:700;color:#B83700">スタッフ</dt><dd style="margin:0;padding:14px 20px">障がい者<wbr>福祉経験の<wbr>ある<wbr>介護スタッフが<wbr>常在</dd>
 </dl>
 </div>
 </div>
@@ -96,8 +107,8 @@ p,li,dd,dt,td,th{line-break:strict;text-wrap:pretty}
 
 <section id="room" class="sec" style="background:#fff;padding:88px 0">
 <div class="wrap">
-<h2 style="margin:0 0 8px;font-size:36px;line-height:1.3;font-weight:900"><span class="bx">お部屋</span></h2>
-<p style="margin:0 0 32px;max-width:44em">プライバシーに十分配慮した、1人1部屋のワンルームです。入居時に必要な基本的な家具・家電は、弊社から無料でプレゼントします。見学可能なモデルルームもあります。</p>
+<h2 style="margin:0 0 8px;font-size:36px;line-height:1.3;font-weight:900">お部屋</h2>
+<p style="margin:0 0 32px;max-width:44em">プライバシー<wbr>に<wbr>十分配慮した、<wbr>1人1部屋の<wbr>ワンルームです。<wbr>入居時に<wbr>必要な<wbr>基本的な<wbr>家具・家電は、<wbr>弊社から<wbr>無料で<wbr>プレゼントします。<wbr>見学可能な<wbr>モデルルーム<wbr>も<wbr>あります。</p>
 <div class="gal" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px">
 <img class="ph" src="images/room1.jpg" alt="ベッド・ソファ・ガラステーブルのあるワンルーム" style="grid-column:span 2;grid-row:span 2;height:100%;min-height:300px">
 <img class="ph" src="images/room-kitchen-view.jpg" alt="窓際のベッド" style="aspect-ratio:1/1">
@@ -105,7 +116,7 @@ p,li,dd,dt,td,th{line-break:strict;text-wrap:pretty}
 <img class="ph" src="images/tv.jpg" alt="木目のテレビ台とテレビ" style="aspect-ratio:1/1">
 <img class="ph" src="images/kitchen.jpg" alt="冷蔵庫・電子レンジ・ミニキッチン" style="aspect-ratio:1/1">
 </div>
-<p style="margin:12px 0 0;font-size:14px;color:#5C5C5C">写真はモデルルームです。</p>
+<p style="margin:12px 0 0;font-size:14px;color:#5C5C5C">写真は<wbr>モデルルーム<wbr>です。</p>
 </div>
 </section>
 
@@ -115,8 +126,8 @@ p,li,dd,dt,td,th{line-break:strict;text-wrap:pretty}
 <img class="ph" src="images/dining.jpg" alt="丸テーブルと4脚のいすがある、面談室" style="aspect-ratio:16/10">
 </div>
 <div style="flex:1 1 320px">
-<h2 style="margin:0 0 12px;font-size:36px;line-height:1.3;font-weight:900"><span class="bx">面談室</span></h2>
-<p style="margin:0 0 16px">ご家族や保護者の方と、ゆっくりお話しいただける面談室です。明るい窓辺に丸テーブルを置いています。</p>
+<h2 style="margin:0 0 12px;font-size:36px;line-height:1.3;font-weight:900">面談室</h2>
+<p style="margin:0 0 16px">ご家族や<wbr>保護者の<wbr>方と、<wbr>ゆっくり<wbr>お話しいただける<wbr>面談室です。<wbr>明る<wbr>い<wbr>窓辺に<wbr>丸テーブルを<wbr>置いています。</p>
 </div>
 </div>
 </section>
@@ -128,93 +139,93 @@ p,li,dd,dt,td,th{line-break:strict;text-wrap:pretty}
 <img class="ph" src="images/riverside.jpg" alt="青空と芝生の河川敷" style="aspect-ratio:16/10">
 </div>
 <div style="flex:1 1 340px">
-<h2 style="margin:0 0 12px;font-size:36px;line-height:1.3;font-weight:900"><span class="bx">周辺環境・生活利便性</span></h2>
-<p style="margin:0 0 14px">当施設は、大阪市旭区太子橋に位置し、周辺にはスーパーマーケットやコンビニエンスストア、飲食店、医療機関など、日常生活に必要な施設が充実しています。</p>
-<p style="margin:0">日常のお買い物や通院、通勤・通所にも便利な立地であり、入居者様が地域とのつながりを持ちながら、自立した生活を送ることができる住環境となっています。</p>
+<h2 style="margin:0 0 12px;font-size:36px;line-height:1.3;font-weight:900">周辺環境<wbr>・<wbr>生活利便性</h2>
+<p style="margin:0 0 14px">当施設は、<wbr>大阪市旭区<wbr>太子橋に<wbr>位置し、<wbr>周辺には<wbr>スーパーマーケットや<wbr>コンビニエンスストア、<wbr>飲食店、<wbr>医療機関など、<wbr>日常生活に<wbr>必要な<wbr>施設が<wbr>充実しています。</p>
+<p style="margin:0">日常の<wbr>お買い物や<wbr>通院、<wbr>通勤・通所にも<wbr>便利な<wbr>立地であり、<wbr>入居者様が<wbr>地域との<wbr>つながりを<wbr>持ちながら、<wbr>自立した<wbr>生活を<wbr>送る<wbr>ことができる<wbr>住環境と<wbr>なっています。</p>
 </div>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;align-items:start">
 <div style="background:#fff;border-radius:10px;padding:20px 22px">
-<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00"><span class="bx">スーパーマーケット・商業施設</span></h3>
+<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00">スーパーマーケット・<wbr>商業施設</h3>
 <ul style="list-style:none;margin:0;padding:0">
 <li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>今市商店街</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約6分</span></li>
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>ライフ 旭大宮店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約7分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>ライフ <wbr>旭大宮店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約7分</span></li>
 <li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>千林くらしエール館</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約12分</span></li>
 </ul>
 </div>
 <div style="background:#fff;border-radius:10px;padding:20px 22px">
-<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00"><span class="bx">コンビニエンスストア</span></h3>
+<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00">コンビニエンスストア</h3>
 <ul style="list-style:none;margin:0;padding:0">
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>セブンイレブン 大阪太子橋1丁目店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>ファミリーマート 大宮五丁目店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>セブンイレブン 守口京阪本通店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>ローソン 守口豊秀町一丁目店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約8分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>セブンイレブン <wbr>大阪太子橋1丁目店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>ファミリーマート <wbr>大宮五丁目店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>セブンイレブン <wbr>守口京阪本通店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>ローソン <wbr>守口豊秀町一丁目店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約8分</span></li>
 </ul>
 </div>
 <div style="background:#fff;border-radius:10px;padding:20px 22px">
-<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00"><span class="bx">ドラッグストア</span></h3>
+<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00">ドラッグストア</h3>
 <ul style="list-style:none;margin:0;padding:0">
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>ココカラファイン 京阪本通太子橋駅前店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>ココカラファイン <wbr>京阪本通太子橋駅前店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
 </ul>
 </div>
 <div style="background:#fff;border-radius:10px;padding:20px 22px">
-<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00"><span class="bx">飲食店</span></h3>
+<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00">飲食店</h3>
 <ul style="list-style:none;margin:0;padding:0">
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>すき家 内環状守口太子橋店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>はま寿司 守口太子橋店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>マクドナルド 1号線太子橋店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約9分</span></li>
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>にぎり長次郎 千林店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約10分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>すき家 <wbr>内環状守口太子橋店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>は<wbr>ま寿司 <wbr>守口太子橋店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>マクドナルド <wbr>1号線太子橋店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約9分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>に<wbr>ぎり長次郎 <wbr>千林店</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約10分</span></li>
 </ul>
 </div>
 <div style="background:#fff;border-radius:10px;padding:20px 22px">
-<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00"><span class="bx">医療機関</span></h3>
+<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00">医療機関</h3>
 <ul style="list-style:none;margin:0;padding:0">
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>関西医科大学総合医療センター</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約10〜15分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>関西<wbr>医科大学総合医療<wbr>センター</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約10〜15分</span></li>
 </ul>
 </div>
 <div style="background:#fff;border-radius:10px;padding:20px 22px">
-<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00"><span class="bx">郵便局・公共施設</span></h3>
+<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00">郵便局・公共施設</h3>
 <ul style="list-style:none;margin:0;padding:0">
 <li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>旭今市太子橋郵便局</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
 </ul>
 </div>
 <div style="background:#fff;border-radius:10px;padding:20px 22px">
-<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00"><span class="bx">公園・スポーツ施設</span></h3>
+<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00">公園・スポーツ施設</h3>
 <ul style="list-style:none;margin:0;padding:0">
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>コナミスポーツクラブ守口</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約6分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>コナミスポーツクラブ<wbr>守口</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約6分</span></li>
 <li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>太子橋中公園</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約8分</span></li>
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>淀川河川公園 豊里地区テニスコート</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約9分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>淀川河川公園 <wbr>豊里地区<wbr>テニスコート</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約9分</span></li>
 </ul>
 </div>
 <div style="background:#fff;border-radius:10px;padding:20px 22px">
-<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00"><span class="bx">交通アクセス</span></h3>
+<h3 style="margin:0 0 6px;font-size:18px;color:#C93D00">交通アクセス</h3>
 <ul style="list-style:none;margin:0;padding:0">
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>大阪メトロ谷町線 太子橋今市駅</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>大阪メトロ今里筋線 太子橋今市駅</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約7分</span></li>
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>京阪本線 滝井駅</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約12分</span></li>
-<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>大阪メトロ谷町線 千林大宮駅</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約14分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>大阪<wbr>メトロ<wbr>谷町線 <wbr>太子橋今市駅</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約5分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>大阪<wbr>メトロ<wbr>今里筋線 <wbr>太子橋今市駅</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約7分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #E6E6E6;font-size:16px"><span>京阪本線 <wbr>滝井駅</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約12分</span></li>
+<li style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px"><span>大阪<wbr>メトロ<wbr>谷町線 <wbr>千林大宮駅</span><span style="white-space:nowrap;font-weight:700;color:#C93D00">徒歩約14分</span></li>
 </ul>
 </div>
 </div>
-<p style="margin:16px 0 0;font-size:14px;color:#5C5C5C">※徒歩時間は目安です。</p>
+<p style="margin:16px 0 0;font-size:14px;color:#5C5C5C">※徒歩時間は<wbr>目安です。</p>
 </div>
 </section>
 
 <section id="contact" style="background:#FF5A00;color:#141414;padding:72px 0">
 <div class="wrap row" style="gap:32px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 420px">
-<h2 style="margin:0 0 10px;font-size:36px;line-height:1.3;font-weight:900"><span class="bx">モデルルームの<wbr>見学<br>受付中です</span></h2>
-<p style="margin:0">お部屋の広さや雰囲気を、実際に見てご確認ください。ご家族・関係機関の方もご一緒にどうぞ。</p>
+<h2 style="margin:0 0 10px;font-size:36px;line-height:1.3;font-weight:900" class="fitn">モデルルーム<wbr>の<wbr>見学<br>受付中です</h2>
+<p style="margin:0">お部屋の<wbr>広さや<wbr>雰囲気を、<wbr>実際に<wbr>見て<wbr>ご確認ください。<wbr>ご家族・関係<wbr>機関の<wbr>方も<wbr>ご一緒に<wbr>どうぞ。</p>
 </div>
 <div style="flex:1 1 360px;background:#fff;color:#141414;border-radius:12px;padding:28px 30px">
-<p style="margin:0;font-size:15px;color:#5C5C5C">お電話でのお問い合わせ（担当：林）</p>
+<p style="margin:0;font-size:15px;color:#5C5C5C">お電話での<wbr>お問い合わせ<wbr>（担当：林）</p>
 <p style="margin:0 0 14px;font-size:clamp(30px,4vw,40px);font-weight:900;white-space:nowrap;line-height:1.4"><a href="tel:09066661526" style="color:#C93D00;text-decoration:none">090-6666-1526</a></p>
 <div style="margin-top:16px;padding-top:16px;border-top:1px dashed #E6E6E6">
-<p style="margin:0 0 8px;font-size:15px;color:#5C5C5C">メールでのお問い合わせ</p>
-<a class="btn" href="mailto:info@shinzenbi.co.jp?subject=%E3%81%84%E3%82%8D%E3%81%A9%E3%82%8A%E3%81%AE%E9%87%8C%E3%81%B8%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで問い合わせる</a>
+<p style="margin:0 0 8px;font-size:15px;color:#5C5C5C">メールでの<wbr>お問い合わせ</p>
+<a class="btn" href="mailto:info@shinzenbi.co.jp?subject=%E3%81%84%E3%82%8D%E3%81%A9%E3%82%8A%E3%81%AE%E9%87%8C%E3%81%B8%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで<wbr>問い合わせる</a>
 <p style="margin:8px 0 0;font-size:17px;font-weight:700;overflow-wrap:anywhere">info@shinzenbi.co.jp</p>
 </div>
-<a class="btn2" href="irodori.html" style="margin-top:16px">トップページへ戻る</a>
+<a class="btn2" href="irodori.html" style="margin-top:16px">トップページへ<wbr>戻る</a>
 </div>
 </div>
 </section>
@@ -225,11 +236,11 @@ p,li,dd,dt,td,th{line-break:strict;text-wrap:pretty}
 <div style="flex:1 1 360px;min-width:0">
 <p style="margin:0 0 2px;font-size:13px;color:#5C5C5C">運営会社</p>
 <p style="margin:0 0 4px;font-size:18px;font-weight:900">株式会社SHINZENBI&amp;Co.</p>
-<p style="margin:0">〒535-0001 大阪府大阪市旭区太子橋1丁目22-2 ハイツフルール407（オフィス）</p>
+<p style="margin:0">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr>（オフィス）</p>
 <p style="margin:0">TEL 090-6666-1526 ／ MAIL info@shinzenbi.co.jp</p>
 </div>
 </div>
-<div style="background:#141414;color:#EDEDED;padding:14px 0;font-size:14px"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center"><a href="privacy.html" style="color:#EDEDED;display:inline-flex;align-items:center;min-height:44px">プライバシーポリシー</a><span>© 2026 SHINZENBI&amp;Co.</span></div></div>
+<div style="background:#141414;color:#EDEDED;padding:14px 0;font-size:14px"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center"><a href="privacy.html" style="color:#EDEDED;display:inline-flex;align-items:center;min-height:44px">プライバシー<wbr>ポリシー</a><span>© 2026 SHINZENBI&amp;Co.</span></div></div>
 </footer>
 
 </div>
