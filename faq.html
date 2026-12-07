@@ -37,6 +37,16 @@ h1,h2,h3{word-break:auto-phrase}
 h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',serif;letter-spacing:.02em}
 @media(max-width:600px){h1[style*="font-size:4"]{font-size:30px !important}h2[style*="font-size:36px"],h2[style*="font-size:34px"]{font-size:26px !important}.kw{font-size:15px !important}header .wrap{flex-wrap:nowrap !important;gap:8px !important}header span[style*="font-size:12px"]{font-size:10.5px !important}header svg[width="40"]{width:30px;height:30px}.mnav summary{padding:0 10px !important;font-size:14px !important;gap:4px !important}.gal{grid-template-columns:repeat(2,minmax(0,1fr)) !important}table th{width:6.5em !important;padding:12px !important}table td{padding:12px !important}}
 </style>
+<style id="jp-wrap">
+.bx{word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,.kw{line-break:strict;text-wrap:balance}
+p,li,dd,dt,td,th{line-break:strict;text-wrap:pretty}
+.mnav summary{white-space:nowrap}
+@media(max-width:600px){
+ h1.fit{font-size:clamp(23px,calc((100vw - 48px) / 12.6),34px) !important}
+ .hsub{font-size:clamp(9.5px,2.75vw,12px) !important;white-space:nowrap}
+}
+</style>
 </head>
 <body>
 <div style="font-family:'Zen Kaku Gothic New','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;color:#141414;font-size:17px;line-height:1.85;background:#FFFFFF">
@@ -45,7 +55,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;flex-wrap:wrap">
 <a href="irodori.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#141414">
 <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="14" cy="16" r="9" fill="#FF5A00"/><circle cx="26" cy="16" r="9" fill="#FF8A3D" opacity=".9"/><circle cx="20" cy="26" r="9" fill="#FFB98A" opacity=".9"/></svg>
-<span style="display:flex;flex-direction:column;line-height:1.2"><span style="font-size:12px;color:#5C5C5C">ワンルーム型 障がい者グループホーム</span><span style="font-size:22px;font-weight:900">いろどりの里</span></span>
+<span style="display:flex;flex-direction:column;line-height:1.2"><span class="hsub" style="font-size:12px;color:#5C5C5C">ワンルーム型 障がい者グループホーム</span><span style="font-size:22px;font-weight:900">いろどりの里</span></span>
 </a>
 <nav class="nav" style="display:flex;gap:10px;flex-wrap:wrap;font-size:15px">
 <a href="irodori.html">トップ</a><a href="facility.html">施設紹介</a><a href="irodori.html">アクセス</a><a href="faq.html" style="color:#C93D00;font-weight:900;border-bottom:3px solid #FF5A00">よくある質問</a>
@@ -61,10 +71,10 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 <section style="background:linear-gradient(180deg,#F6F5F2,#FFFFFF);padding:52px 0 44px">
 <div class="wrap" style="max-width:960px">
 <p style="margin:0 0 4px;font-size:15px;color:#5C5C5C"><a href="irodori.html" style="color:#5C5C5C">トップ</a> ／ よくある質問</p>
-<h1 style="margin:0 0 14px;font-size:44px;line-height:1.3;font-weight:900">いろどりの里 よくあるご質問</h1>
+<h1 style="margin:0 0 14px;font-size:44px;line-height:1.3;font-weight:900"><span class="bx">いろどりの里 <wbr>よく<wbr>ある<wbr>ご質問</span></h1>
 <p style="margin:0 0 8px">いろどりの里は、一人ひとりのプライバシーや生活スタイルを尊重し、自立を目指す方をサポートするワンルーム型の障がい者グループホームです。</p>
 <p style="margin:0 0 28px">一人暮らしの自由と、支えてくれる人がいる安心。その両方を大切にした住環境をご提供いたします。</p>
-<p style="margin:0 0 12px;font-weight:700">知りたい項目をえらんでください（全82問）</p>
+<p style="margin:0 0 12px;font-weight:700;word-break:keep-all">知りたい項目を<wbr>えらんでください<wbr><span style="white-space:nowrap">（全82問）</span></p>
 <nav aria-label="質問のカテゴリ" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px"><a href="#faq-01" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">01</span>施設の特徴について</a><a href="#faq-02" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">02</span>入居対象・入居条件について</a><a href="#faq-03" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">03</span>見学・入居手続きについて</a><a href="#faq-04" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">04</span>お部屋・家具・家電について</a><a href="#faq-05" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">05</span>引っ越し・新生活の準備について</a><a href="#faq-06" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">06</span>スタッフ・生活支援について</a><a href="#faq-07" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">07</span>食事について</a><a href="#faq-08" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">08</span>医療・健康管理について</a><a href="#faq-09" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">09</span>外出・日常生活のルールについて</a><a href="#faq-10" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">10</span>就労・日中活動について</a><a href="#faq-11" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">11</span>家賃・初期費用・月額費用について</a><a href="#faq-12" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">12</span>所在地・周辺環境について</a><a href="#faq-13" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">13</span>空室・お問い合わせについて</a></nav>
 <p style="margin:16px 0 0;font-size:15px;color:#5C5C5C">質問をクリックすると答えが開きます。</p>
 </div>
@@ -72,7 +82,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 
 <section id="faq-01" style="background:#fff;padding:56px 0">
 <div class="wrap" style="max-width:960px">
-<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">01</span>施設の特徴について</h2>
+<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span class="bx"><span style="color:#C93D00;font-size:22px">01</span>施設の<wbr>特徴に<wbr>ついて</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
 <summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">いろどりの里はどのような施設ですか？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -120,7 +130,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 </section>
 <section id="faq-02" style="background:#FFFFFF;padding:56px 0">
 <div class="wrap" style="max-width:960px">
-<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">02</span>入居対象・入居条件について</h2>
+<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span class="bx"><span style="color:#C93D00;font-size:22px">02</span>入居対象・入居条件に<wbr>ついて</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
 <summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">どのような方が入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -210,7 +220,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 </section>
 <section id="faq-03" style="background:#fff;padding:56px 0">
 <div class="wrap" style="max-width:960px">
-<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">03</span>見学・入居手続きについて</h2>
+<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span class="bx"><span style="color:#C93D00;font-size:22px">03</span>見学・入居手続きに<wbr>ついて</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
 <summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">入居前に施設を見学できますか？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -263,7 +273,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 </section>
 <section id="faq-04" style="background:#FFFFFF;padding:56px 0">
 <div class="wrap" style="max-width:960px">
-<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">04</span>お部屋・家具・家電について</h2>
+<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span class="bx"><span style="color:#C93D00;font-size:22px">04</span>お部屋・家具・家電に<wbr>ついて</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
 <summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">お部屋は完全個室ですか？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -322,7 +332,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 </section>
 <section id="faq-05" style="background:#fff;padding:56px 0">
 <div class="wrap" style="max-width:960px">
-<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">05</span>引っ越し・新生活の準備について</h2>
+<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span class="bx"><span style="color:#C93D00;font-size:22px">05</span>引っ越し・<wbr>新生活の<wbr>準備に<wbr>ついて</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
 <summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">引っ越し作業を手伝ってもらえますか？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -367,7 +377,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 </section>
 <section id="faq-06" style="background:#FFFFFF;padding:56px 0">
 <div class="wrap" style="max-width:960px">
-<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">06</span>スタッフ・生活支援について</h2>
+<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span class="bx"><span style="color:#C93D00;font-size:22px">06</span>スタッフ・生活支援に<wbr>ついて</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
 <summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">どのようなスタッフがいますか？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -433,7 +443,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 </section>
 <section id="faq-07" style="background:#fff;padding:56px 0">
 <div class="wrap" style="max-width:960px">
-<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">07</span>食事について</h2>
+<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span class="bx"><span style="color:#C93D00;font-size:22px">07</span>食事に<wbr>ついて</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
 <summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">食事の提供はありますか？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -477,7 +487,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 </section>
 <section id="faq-08" style="background:#FFFFFF;padding:56px 0">
 <div class="wrap" style="max-width:960px">
-<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">08</span>医療・健康管理について</h2>
+<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span class="bx"><span style="color:#C93D00;font-size:22px">08</span>医療・健康管理に<wbr>ついて</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
 <summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">精神科や心療内科に通院していても入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -527,7 +537,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 </section>
 <section id="faq-09" style="background:#fff;padding:56px 0">
 <div class="wrap" style="max-width:960px">
-<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">09</span>外出・日常生活のルールについて</h2>
+<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span class="bx"><span style="color:#C93D00;font-size:22px">09</span>外出・日常生活の<wbr>ルールに<wbr>ついて</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
 <summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">自由に外出できますか？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -577,7 +587,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 </section>
 <section id="faq-10" style="background:#FFFFFF;padding:56px 0">
 <div class="wrap" style="max-width:960px">
-<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">10</span>就労・日中活動について</h2>
+<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span class="bx"><span style="color:#C93D00;font-size:22px">10</span>就労・日中<wbr>活動に<wbr>ついて</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
 <summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">現在働いていなくても入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -613,7 +623,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 </section>
 <section id="faq-11" style="background:#fff;padding:56px 0">
 <div class="wrap" style="max-width:960px">
-<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">11</span>家賃・初期費用・月額費用について</h2>
+<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span class="bx"><span style="color:#C93D00;font-size:22px">11</span>家賃・初期費用・月額費用に<wbr>ついて</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
 <summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家賃はいくらですか？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -701,7 +711,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 </section>
 <section id="faq-12" style="background:#FFFFFF;padding:56px 0">
 <div class="wrap" style="max-width:960px">
-<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">12</span>所在地・周辺環境について</h2>
+<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span class="bx"><span style="color:#C93D00;font-size:22px">12</span>所在地・周辺環境に<wbr>ついて</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
 <summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">いろどりの里はどこにありますか？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -765,7 +775,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 </section>
 <section id="faq-13" style="background:#fff;padding:56px 0">
 <div class="wrap" style="max-width:960px">
-<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">13</span>空室・お問い合わせについて</h2>
+<h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span class="bx"><span style="color:#C93D00;font-size:22px">13</span>空室・<wbr>お問い合わせに<wbr>ついて</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
 <summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">現在、入居者を募集していますか？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -807,7 +817,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 <section id="contact" style="background:#FF5A00;color:#141414;padding:64px 0">
 <div class="wrap" style="display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 420px;min-width:0">
-<h2 style="margin:0 0 10px;font-size:34px;line-height:1.3;font-weight:900">ほかにも気になることは<br>お気軽にご相談ください</h2>
+<h2 style="margin:0 0 10px;font-size:34px;line-height:1.3;font-weight:900"><span class="bx">ほかにも<wbr>気に<wbr>なる<wbr>ことは<br>お気軽に<wbr>ご相談ください</span></h2>
 <p style="margin:0">入居に関するご相談や施設見学など、まずはお気軽にお問い合わせください。</p>
 </div>
 <div style="flex:1 1 340px;min-width:0;background:#fff;color:#141414;border-radius:12px;padding:28px 30px">
