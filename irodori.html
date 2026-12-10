@@ -7,6 +7,7 @@
 <link rel="icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@900&display=swap" rel="stylesheet">
 <style>
 b,strong{font-weight:500}
 body{margin:0;background:#FFFFFF}
@@ -16,7 +17,7 @@ a{color:#A65A00}a:hover{color:#8A4A00}
 .row>*{min-width:0}
 .nav a{color:#141414;text-decoration:none;padding:12px 4px;font-weight:500}
 .nav a:hover{color:#A65A00}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:6px;background:#FD951E;color:#141414 !important;text-decoration:none;font-weight:500;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:6px;background:#FD951E;color:#FFFFFF !important;text-decoration:none;font-weight:500;font-size:17px}
 .btn2{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:6px;border:2px solid #FD951E;color:#A65A00 !important;text-decoration:none;font-weight:500;font-size:17px;background:#fff}
 .ph{display:block;width:100%;object-fit:cover;border-radius:8px}
 .fee td,.fee th{padding:18px 22px;border-bottom:1px solid #E6E6E6;text-align:left;vertical-align:middle}
@@ -25,7 +26,7 @@ a{color:#A65A00}a:hover{color:#8A4A00}
 .mnav summary::-webkit-details-marker{display:none}
 .mlist{position:absolute;left:16px;right:16px;top:100%;margin-top:6px;background:#fff;border:1px solid #E6E6E6;border-radius:8px;padding:8px;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(61,44,40,.15);z-index:20}
 .mlist a{display:flex;align-items:center;min-height:52px;padding:0 16px;border-radius:12px;color:#141414;text-decoration:none;font-weight:500;font-size:17px;border-bottom:1px solid #EFEFEF}
-.mlist a:last-child{border-bottom:0;background:#FD951E;color:#141414;justify-content:center;margin-top:6px}
+.mlist a:last-child{border-bottom:0;background:#FD951E;color:#FFFFFF;justify-content:center;margin-top:6px}
 @media(max-width:760px){.nav{display:none !important}.hbtn{display:none !important}.mnav{display:block}.h1{font-size:36px !important}.sec{padding:56px 0 !important}.fee td,.fee th{padding:14px}}
 h1,h2,h3{word-break:auto-phrase}
 h1,h2,.h1{font-family:'M PLUS Rounded 1c','Hiragino Maru Gothic ProN','Hiragino Sans',sans-serif;letter-spacing:.02em}
@@ -38,14 +39,17 @@ h1,h2,.h1{font-family:'M PLUS Rounded 1c','Hiragino Maru Gothic ProN','Hiragino 
 .mgrp{display:block;padding:10px 16px 4px;font-size:13px;font-weight:500;color:#5C5C5C}
 .mlist a.sub{min-height:48px;font-weight:500;font-size:16px;padding-left:28px}
 .hero{position:relative;overflow:hidden;background:#EEF3EC;min-height:640px;display:flex;align-items:center;padding:56px 0}
+.hero-photo{position:absolute;inset:0}
 .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 45%}
+.hero-copy{position:absolute;left:10%;top:11%;z-index:1;margin:0;color:#fff;font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-size:clamp(28px,calc(2.9 * var(--vw, 1vw)),42px);line-height:1.95;font-weight:900;letter-spacing:.04em;text-shadow:0 1px 3px rgba(0,0,0,.4),0 3px 22px rgba(0,0,0,.35)}
+@media(max-width:900px){.hero-copy{left:auto;right:6%;top:17%;font-size:clamp(19px,calc(3.9 * var(--vw, 1vw)),32px)}}
 .hero-veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,0) 38%,rgba(255,255,255,.45) 68%,rgba(255,255,255,.7) 100%)}
 .hero-in{position:relative;z-index:1;display:flex;justify-content:flex-end;width:100%}
 .hero-card{width:min(560px,100%);box-sizing:border-box;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:18px;padding:32px 34px 22px;box-shadow:0 14px 40px rgba(40,64,40,.14)}
 .hero-card .herorow .h1{font-size:clamp(30px,calc(2.8 * var(--vw, 1vw)),40px) !important}
 .hero-card .kirin img{width:clamp(110px,calc(9 * var(--vw, 1vw)),140px) !important}
-@media(max-width:600px){.hero-card{position:relative}.hero-card .kirin{position:absolute;right:10px;top:-92px;z-index:2}.hero-card .herorow .h1{font-size:clamp(24px,calc(7.4 * var(--vw, 1vw)),30px) !important}.hero-card .kirin img{width:92px !important}.hero-card .bubble{font-size:11px !important}.hero-card .cta2{grid-template-columns:1fr}.hero-card .cta2 a{font-size:16px;min-height:54px}}
-@media(max-width:900px){.hero{display:block;min-height:0;padding:0 0 10px;background:linear-gradient(180deg,#EEF3EC,#F1F7EE)}.hero-img{position:relative;display:block;height:auto;aspect-ratio:4/3;object-position:30% 40%}.hero-veil{display:none}.hero-in{justify-content:center;margin-top:-56px}.hero-card{padding:24px 20px 14px;border-radius:16px}}
+@media(max-width:600px){.hero-card .herorow{gap:6px !important}.hero-card .herorow .h1{font-size:23px !important}.hero-card .kirin img{width:80px !important}.hero-card .bubble{font-size:10.5px !important;padding:3px 7px !important}.hero-copy{left:auto;right:3%;top:12%;font-size:19.5px}.hero-card .cta2{grid-template-columns:1fr}.hero-card .cta2 a{font-size:16px;min-height:54px}}
+@media(max-width:900px){.hero{display:block;min-height:0;padding:0 0 10px;background:linear-gradient(180deg,#EEF3EC,#F1F7EE)}.hero-photo{position:relative;aspect-ratio:4/3}.hero-img{object-position:30% 40%}.hero-veil{display:none}.hero-in{justify-content:center;margin-top:-56px}.hero-card{padding:24px 20px 14px;border-radius:16px}}
 .cta2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .cta2 a{min-height:64px;font-size:18px;padding:0 14px;gap:10px;border-radius:10px}
 .cta2 a svg{flex:0 0 auto}
@@ -100,11 +104,14 @@ br.sp{display:none}
 </header>
 
 <section id="top" class="hero">
+<div class="hero-photo">
 <img class="hero-img" src="images/irodori-hero.jpg" alt="木漏れ日の川沿いで笑顔を見せる女性">
+<p class="hero-copy">あなたらしい<wbr>毎日を<br>そばで<wbr>見守りま<span style="white-space:nowrap">す。</span></p>
+</div>
 <div class="hero-veil" aria-hidden="true"></div>
 <div class="wrap hero-in">
 <div class="hero-card">
-<p style="margin:0 0 14px;display:inline-block;background:#FD951E;color:#141414;border-radius:6px;padding:4px 18px;font-size:15px;font-weight:500">2026年11月 <wbr>グランドオープン</p>
+<p style="margin:0 0 14px;display:inline-block;background:#FD951E;color:#FFFFFF;border-radius:6px;padding:4px 18px;font-size:15px;font-weight:500">2026年11月 <wbr>グランドオープン</p>
 <h1 class="fitn kw" style="margin:0 0 10px;font-size:18px;line-height:1.6;font-weight:500;color:#8A4A00">大阪市旭区<wbr>・<wbr>太子橋今市駅 <wbr>徒歩約5分<br>ワンルーム型 <wbr>障がい者グループホーム<wbr><span style="white-space:nowrap">「いろどりの里」</span></h1>
 <div class="herorow" style="display:flex;align-items:center;gap:8px 16px;margin:14px 0 18px">
 <p class="h1" style="flex:1 1 auto;min-width:0;margin:0;font-size:44px;line-height:1.3;font-weight:500"><span style="white-space:nowrap">新しい暮ら<span style="white-space:nowrap">し、</span></span><br><span style="white-space:nowrap">新しい安<span style="white-space:nowrap">心。</span></span></p>
@@ -114,7 +121,7 @@ br.sp{display:none}
 </div>
 </div>
 <div class="cta2" style="margin:0 0 24px">
-<a class="btn" href="facility.html">お部屋を<wbr>見る<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="btn2" href="facility.html">お部屋を<wbr>見る<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 <a class="btn2" href="#contact">見学・<wbr>お問い合わせ<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </div>
 <p style="margin:-10px 0 0"><a href="#fee" style="display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:500;color:#A65A00">月額費用を<wbr>見る<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
@@ -352,7 +359,7 @@ br.sp{display:none}
 </div>
 </section>
 
-<section id="contact" style="background:#FD951E;color:#141414;padding:72px 0">
+<section id="contact" style="background:#FD951E;color:#FFFFFF;padding:72px 0">
 <div class="wrap row" style="gap:32px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 420px">
 <h2 style="margin:0 0 10px;font-size:36px;line-height:1.3;font-weight:500" class="fitn">ご相談等<wbr>ありましたら<br>お気軽に<wbr>ご連絡ください</h2>
