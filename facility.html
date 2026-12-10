@@ -35,12 +35,12 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 .cta2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .cta2 a{min-height:64px;font-size:18px;padding:0 14px;gap:10px;border-radius:10px}
 .cta2 a svg{flex:0 0 auto}
-@media(max-width:600px){.cta2{gap:10px}.cta2 a{min-height:60px;font-size:clamp(13px,3.6vw,15px);padding:0 8px;gap:3px;white-space:nowrap;letter-spacing:-.02em}.cta2 a svg{width:10px;height:10px}}
+@media(max-width:600px){.cta2{gap:10px}.cta2 a{min-height:60px;font-size:clamp(13px,calc(3.6 * var(--vw, 1vw)),15px);padding:0 8px;gap:3px;white-space:nowrap;letter-spacing:-.02em}.cta2 a svg{width:10px;height:10px}}
 @media(max-width:340px){.cta2{grid-template-columns:1fr}}
 .fhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:"t p" "c p";column-gap:48px;row-gap:28px;align-items:center}
 .ft{grid-area:t;align-self:end}.fp{grid-area:p}.fc{grid-area:c;align-self:start}
 @media(max-width:820px){.fhero{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "p" "c";row-gap:20px}}
-@media(max-width:600px){.fhero .h1{font-size:clamp(22px,6.6vw,30px) !important}.toc{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px !important}.toc a{justify-content:center;padding:0 4px !important;font-size:14px !important}}
+@media(max-width:600px){.fhero .h1{font-size:clamp(22px,calc(6.6 * var(--vw, 1vw)),30px) !important}.toc{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px !important}.toc a{justify-content:center;padding:0 4px !important;font-size:14px !important}}
 @media(max-width:360px){.toc{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
 </style>
 <style id="jp-wrap">
@@ -49,8 +49,12 @@ h1,h2,h3{text-wrap:balance}
 .mnav summary{white-space:nowrap}
 br.sp{display:none}
 @media(max-width:600px){br.sp{display:inline}}
-@media(max-width:600px){.eyebrow{display:none !important}.hsub{font-size:clamp(9.5px,2.75vw,12px) !important;white-space:nowrap}}
+@media(max-width:600px){.eyebrow{display:none !important}.hsub{font-size:clamp(9.5px,calc(2.75 * var(--vw, 1vw)),12px) !important;white-space:nowrap}}
 </style>
+<script>
+/* phones: lay out at 375px (iPhone 12 mini) and scale up uniformly, so every iPhone shows the same composition */
+(function(){var d=document.documentElement;function z(){var w=window.innerWidth;var f=(w>375&&w<600)?Math.min(w/375,1.2):1;d.style.zoom=f===1?'':String(f);if(f===1)d.style.removeProperty('--vw');else d.style.setProperty('--vw',(w/f/100)+'px')}z();window.addEventListener('resize',z);window.addEventListener('orientationchange',z)})();
+</script>
 <script>
 (function(){
  function lines(el){var r=document.createRange();r.selectNodeContents(el);var t=[];
@@ -91,7 +95,7 @@ br.sp{display:none}
 <div class="ft">
 <p style="margin:0 0 10px;font-size:14px;color:#5C5C5C"><a href="irodori.html" style="color:#5C5C5C">トップ</a> ／ 施設紹介</p>
 <h1 style="display:inline-block;margin:0 0 16px;padding-bottom:6px;border-bottom:3px solid #FFB98A;font-size:17px;font-weight:700;letter-spacing:.08em;font-family:inherit">いろどりの里の<wbr>施設紹介</h1>
-<p class="h1" style="margin:0;font-size:40px;line-height:1.45;font-weight:900"><span style="white-space:nowrap">ほっとできる</span><span style="white-space:nowrap">自分の部屋で、</span><br><span style="white-space:nowrap">自分らしい毎日を。</span></p>
+<p class="h1" style="margin:0;font-size:40px;line-height:1.45;font-weight:900"><span style="white-space:nowrap">ほっとできる</span><span style="white-space:nowrap">自分の<wbr>部屋<span style="white-space:nowrap">で、</span></span><br><span style="white-space:nowrap">自分らしい<wbr>毎日<span style="white-space:nowrap">を。</span></span></p>
 </div>
 <img class="ph fp" src="images/room1.jpg" alt="ベッド・ソファ・ガラステーブルのあるワンルームのお部屋" style="width:100%;aspect-ratio:16/11;border-radius:16px">
 <div class="cta2 fc">
@@ -113,10 +117,10 @@ br.sp{display:none}
 </div>
 <div style="flex:1.3 1 440px">
 <h2 style="margin:0 0 12px;font-size:36px;line-height:1.3;font-weight:900">建物</h2>
-<p style="margin:0 0 24px">大阪メトロ谷町線<wbr>「太子橋今市駅」から<wbr>徒歩約5分。<wbr>東淀川区<wbr>・<wbr>鶴見区からも<wbr>通いやすい<wbr>場所に<wbr>ある、<wbr>ワンルーム型の<wbr>グループホームです。</p>
+<p style="margin:0 0 24px">大阪メトロ谷町線<wbr><span style="white-space:nowrap">「太子橋今市駅」</span>から<wbr>徒歩約5<span style="white-space:nowrap">分。</span><wbr>東淀川区<wbr>・<wbr>鶴見区からも<wbr>通いやすい<wbr>場所に<wbr>あ<span style="white-space:nowrap">る、</span><wbr>ワンルーム型の<wbr>グループホーム<wbr>で<span style="white-space:nowrap">す。</span></p>
 <dl style="margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);background:#fff;border-radius:10px;overflow:hidden">
 <dt style="padding:14px 20px;background:#FFF1E8;font-weight:700;color:#B83700">施設名</dt><dd style="margin:0;padding:14px 20px;border-bottom:1px solid #E6E6E6">障がい者<wbr>グループホーム<wbr> <wbr>いろどりの里</dd>
-<dt style="padding:14px 20px;background:#FFF1E8;font-weight:700;color:#B83700">居室</dt><dd style="margin:0;padding:14px 20px;border-bottom:1px solid #E6E6E6">全10部屋<wbr>（1人1部屋の<wbr>ワンルーム）<br><span style="font-size:15px">さらに<wbr>近隣で<wbr>10部屋追加計画中</span></dd>
+<dt style="padding:14px 20px;background:#FFF1E8;font-weight:700;color:#B83700">居室</dt><dd style="margin:0;padding:14px 20px;border-bottom:1px solid #E6E6E6">全10部屋<wbr><span style="white-space:nowrap">（1人1部屋のワンルーム）</span><br><span style="font-size:15px">さらに<wbr>近隣で<wbr>10部屋追加計画中</span></dd>
 <dt style="padding:14px 20px;background:#FFF1E8;font-weight:700;color:#B83700">所在地</dt><dd style="margin:0;padding:14px 20px;border-bottom:1px solid #E6E6E6">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール</dd>
 <dt style="padding:14px 20px;background:#FFF1E8;font-weight:700;color:#B83700">スタッフ</dt><dd style="margin:0;padding:14px 20px">障がい者福祉経験の<wbr>ある<wbr>介護スタッフが常在</dd>
 </dl>
@@ -127,7 +131,7 @@ br.sp{display:none}
 <section id="room" class="sec" style="background:#fff;padding:88px 0">
 <div class="wrap">
 <h2 style="margin:0 0 8px;font-size:36px;line-height:1.3;font-weight:900">お部屋</h2>
-<p style="margin:0 0 32px;max-width:44em">プライバシーに<wbr>十分配慮した、<wbr>1人1部屋の<wbr>ワンルームです。<wbr>入居時に<wbr>必要な<wbr>基本的な<wbr>家具・家電は、<wbr>弊社から<wbr>無料で<wbr>プレゼントします。<wbr>見学可能な<wbr>モデルルームも<wbr>あります。</p>
+<p style="margin:0 0 32px;max-width:44em">プライバシーに<wbr>十分配慮し<span style="white-space:nowrap">た、</span><wbr>1人1部屋の<wbr>ワンルームで<span style="white-space:nowrap">す。</span><wbr>入居時に<wbr>必要な<wbr>基本的な<wbr>家具・家電<span style="white-space:nowrap">は、</span><wbr>弊社から<wbr>無料で<wbr>プレゼントしま<span style="white-space:nowrap">す。</span><wbr>見学可能な<wbr>モデルルームも<wbr>ありま<span style="white-space:nowrap">す。</span></p>
 <div class="gal" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px">
 <img class="ph" src="images/room1.jpg" alt="ベッド・ソファ・ガラステーブルのあるワンルーム" style="grid-column:span 2;grid-row:span 2;height:100%;min-height:300px">
 <img class="ph" src="images/room-kitchen-view.jpg" alt="窓際のベッド" style="aspect-ratio:1/1">
@@ -135,7 +139,7 @@ br.sp{display:none}
 <img class="ph" src="images/tv.jpg" alt="木目のテレビ台とテレビ" style="aspect-ratio:1/1">
 <img class="ph" src="images/kitchen.jpg" alt="冷蔵庫・電子レンジ・ミニキッチン" style="aspect-ratio:1/1">
 </div>
-<p style="margin:12px 0 0;font-size:14px;color:#5C5C5C">写真は<wbr>モデルルームです。</p>
+<p style="margin:12px 0 0;font-size:14px;color:#5C5C5C">写真は<wbr>モデルルームで<span style="white-space:nowrap">す。</span></p>
 </div>
 </section>
 
@@ -146,7 +150,7 @@ br.sp{display:none}
 </div>
 <div style="flex:1 1 320px">
 <h2 style="margin:0 0 12px;font-size:36px;line-height:1.3;font-weight:900">面談室</h2>
-<p style="margin:0 0 16px">ご家族や<wbr>保護者の<wbr>方と、<wbr>ゆっくり<wbr>お話しいただける<wbr>面談室です。<wbr>明る<wbr>い<wbr>窓辺に<wbr>丸テーブルを<wbr>置いています。</p>
+<p style="margin:0 0 16px">ご家族や<wbr>保護者の<wbr>方<span style="white-space:nowrap">と、</span><wbr>ゆっくり<wbr>お話しいただける<wbr>面談室で<span style="white-space:nowrap">す。</span><wbr>明る<wbr>い<wbr>窓辺に<wbr>丸テーブルを<wbr>置いていま<span style="white-space:nowrap">す。</span></p>
 </div>
 </div>
 </section>
@@ -159,8 +163,8 @@ br.sp{display:none}
 </div>
 <div style="flex:1 1 340px">
 <h2 style="margin:0 0 12px;font-size:36px;line-height:1.3;font-weight:900">周辺環境<wbr>・<wbr>生活利便性</h2>
-<p style="margin:0 0 14px">当施設は、<wbr>大阪市旭区太子橋に<wbr>位置し、<wbr>周辺には<wbr>スーパーマーケットや<wbr>コンビニエンスストア、<wbr>飲食店、<wbr>医療機関など、<wbr>日常生活に<wbr>必要な<wbr>施設が<wbr>充実しています。</p>
-<p style="margin:0">日常の<wbr>お買い物や<wbr>通院、<wbr>通勤・通所にも<wbr>便利な<wbr>立地であり、<wbr>入居者様が<wbr>地域との<wbr>つながりを<wbr>持ちながら、<wbr>自立した<wbr>生活を<wbr>送る<wbr>ことができる<wbr>住環境と<wbr>なっています。</p>
+<p style="margin:0 0 14px">当施設<span style="white-space:nowrap">は、</span><wbr>大阪市旭区太子橋に<wbr>位置<span style="white-space:nowrap">し、</span><wbr>周辺には<wbr>スーパーマーケットや<wbr>コンビニエンススト<span style="white-space:nowrap">ア、</span><wbr>飲食<span style="white-space:nowrap">店、</span><wbr>医療機関な<span style="white-space:nowrap">ど、</span><wbr>日常生活に<wbr>必要な<wbr>施設が<wbr>充実していま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0">日常の<wbr>お買い物や<wbr>通<span style="white-space:nowrap">院、</span><wbr>通勤・通所にも<wbr>便利な<wbr>立地であ<span style="white-space:nowrap">り、</span><wbr>入居者様が<wbr>地域との<wbr>つながりを<wbr>持ちなが<span style="white-space:nowrap">ら、</span><wbr>自立した<wbr>生活を<wbr>送る<wbr>ことができる<wbr>住環境と<wbr>なっていま<span style="white-space:nowrap">す。</span></p>
 </div>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:16px;align-items:start">
@@ -226,7 +230,7 @@ br.sp{display:none}
 </ul>
 </div>
 </div>
-<p style="margin:16px 0 0;font-size:14px;color:#5C5C5C">※徒歩時間は<wbr>目安です。</p>
+<p style="margin:16px 0 0;font-size:14px;color:#5C5C5C">※徒歩時間は<wbr>目安で<span style="white-space:nowrap">す。</span></p>
 </div>
 </section>
 
@@ -234,11 +238,11 @@ br.sp{display:none}
 <div class="wrap row" style="gap:32px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 420px">
 <h2 style="margin:0 0 10px;font-size:36px;line-height:1.3;font-weight:900" class="fitn">モデルルームの<wbr>見学<br>受付中です</h2>
-<p style="margin:0">お部屋の<wbr>広さや<wbr>雰囲気を、<wbr>実際に<wbr>見て<wbr>ご確認ください。<wbr>ご家族・関係<wbr>機関の<wbr>方も<wbr>ご一緒にどうぞ。</p>
+<p style="margin:0">お部屋の<wbr>広さや<wbr>雰囲気<span style="white-space:nowrap">を、</span><wbr>実際に<wbr>見て<wbr>ご確認くださ<span style="white-space:nowrap">い。</span><wbr>ご家族・関係<wbr>機関の<wbr>方も<wbr>ご一緒に<wbr>どう<span style="white-space:nowrap">ぞ。</span></p>
 </div>
 <div style="flex:1 1 360px;background:#fff;color:#141414;border-radius:12px;padding:28px 30px">
-<p style="margin:0;font-size:15px;color:#5C5C5C">お電話での<wbr>お問い合わせ<wbr>（担当：林）</p>
-<p style="margin:0 0 14px;font-size:clamp(30px,4vw,40px);font-weight:900;white-space:nowrap;line-height:1.4"><a href="tel:09066661526" style="color:#C93D00;text-decoration:none">090-6666-1526</a></p>
+<p style="margin:0;font-size:15px;color:#5C5C5C">お電話での<wbr>お問い合わせ<wbr><span style="white-space:nowrap">（担当：林）</span></p>
+<p style="margin:0 0 14px;font-size:clamp(30px,calc(4 * var(--vw, 1vw)),40px);font-weight:900;white-space:nowrap;line-height:1.4"><a href="tel:09066661526" style="color:#C93D00;text-decoration:none">090-6666-1526</a></p>
 <div style="margin-top:16px;padding-top:16px;border-top:1px dashed #E6E6E6">
 <p style="margin:0 0 8px;font-size:15px;color:#5C5C5C">メールでの<wbr>お問い合わせ</p>
 <a class="btn" href="mailto:info@shinzenbi.co.jp?subject=%E3%81%84%E3%82%8D%E3%81%A9%E3%82%8A%E3%81%AE%E9%87%8C%E3%81%B8%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで<wbr>問い合わせる</a>
@@ -255,7 +259,7 @@ br.sp{display:none}
 <div style="flex:1 1 360px;min-width:0">
 <p style="margin:0 0 2px;font-size:13px;color:#5C5C5C">運営会社</p>
 <p style="margin:0 0 4px;font-size:18px;font-weight:900">株式会社SHINZENBI&amp;Co.</p>
-<p style="margin:0">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr>（オフィス）</p>
+<p style="margin:0">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr><span style="white-space:nowrap">（オフィス）</span></p>
 <p style="margin:0">TEL 090-6666-1526 ／ MAIL info@shinzenbi.co.jp</p>
 </div>
 </div>

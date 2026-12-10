@@ -29,9 +29,9 @@ a{color:#C93D00}a:hover{color:#B83700}
 h1,h2,h3{word-break:auto-phrase}
 h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',serif;letter-spacing:.02em}
 @media(max-width:600px){h1[style*="font-size:4"]{font-size:30px !important}h2[style*="font-size:36px"],h2[style*="font-size:34px"]{font-size:26px !important}.kw{font-size:15px !important}header .wrap{flex-wrap:nowrap !important;gap:8px !important}header span[style*="font-size:12px"]{font-size:10.5px !important}header svg[width="40"]{width:30px;height:30px}.mnav summary{padding:0 10px !important;font-size:14px !important;gap:4px !important}.gal{grid-template-columns:repeat(2,minmax(0,1fr)) !important}table th{width:6.5em !important;padding:12px !important}table td{padding:12px !important}}
-.herorow .h1{font-size:clamp(26px,3.3vw,44px) !important}
+.herorow .h1{font-size:clamp(26px,calc(3.3 * var(--vw, 1vw)),44px) !important}
 @media(max-width:940px){.herorow .h1{font-size:40px !important}}
-@media(max-width:600px){.herorow{gap:6px !important;margin-top:8px !important}.herorow .h1{font-size:clamp(18px,6.2vw,28px) !important}.kirin img{width:100px !important}.bubble{font-size:12px !important;padding:4px 8px !important}}
+@media(max-width:600px){.herorow{gap:6px !important;margin-top:8px !important}.herorow .h1{font-size:clamp(18px,calc(6.2 * var(--vw, 1vw)),28px) !important}.kirin img{width:100px !important}.bubble{font-size:12px !important;padding:4px 8px !important}}
 @media(max-width:350px){.herorow{flex-wrap:wrap !important}.herorow .h1{font-size:26px !important}}
 .mlist{max-height:calc(100vh - 110px);overflow-y:auto}
 .mgrp{display:block;padding:10px 16px 4px;font-size:13px;font-weight:700;color:#5C5C5C}
@@ -39,7 +39,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 .cta2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .cta2 a{min-height:64px;font-size:18px;padding:0 14px;gap:10px;border-radius:10px}
 .cta2 a svg{flex:0 0 auto}
-@media(max-width:600px){.cta2{gap:10px}.cta2 a{min-height:60px;font-size:clamp(13px,3.6vw,15px);padding:0 8px;gap:3px;white-space:nowrap;letter-spacing:-.02em}.cta2 a svg{width:10px;height:10px}}
+@media(max-width:600px){.cta2{gap:10px}.cta2 a{min-height:60px;font-size:clamp(13px,calc(3.6 * var(--vw, 1vw)),15px);padding:0 8px;gap:3px;white-space:nowrap;letter-spacing:-.02em}.cta2 a svg{width:10px;height:10px}}
 @media(max-width:340px){.cta2{grid-template-columns:1fr}}
 </style>
 <style id="jp-wrap">
@@ -48,8 +48,12 @@ h1,h2,h3{text-wrap:balance}
 .mnav summary{white-space:nowrap}
 br.sp{display:none}
 @media(max-width:600px){br.sp{display:inline}}
-@media(max-width:600px){.eyebrow{display:none !important}.hsub{font-size:clamp(9.5px,2.75vw,12px) !important;white-space:nowrap}}
+@media(max-width:600px){.eyebrow{display:none !important}.hsub{font-size:clamp(9.5px,calc(2.75 * var(--vw, 1vw)),12px) !important;white-space:nowrap}}
 </style>
+<script>
+/* phones: lay out at 375px (iPhone 12 mini) and scale up uniformly, so every iPhone shows the same composition */
+(function(){var d=document.documentElement;function z(){var w=window.innerWidth;var f=(w>375&&w<600)?Math.min(w/375,1.2):1;d.style.zoom=f===1?'':String(f);if(f===1)d.style.removeProperty('--vw');else d.style.setProperty('--vw',(w/f/100)+'px')}z();window.addEventListener('resize',z);window.addEventListener('orientationchange',z)})();
+</script>
 <script>
 (function(){
  function lines(el){var r=document.createRange();r.selectNodeContents(el);var t=[];
@@ -89,12 +93,12 @@ br.sp{display:none}
 <div class="wrap row" style="align-items:center;gap:44px">
 <div style="flex:1 1 420px">
 <p style="margin:0 0 14px;display:inline-block;background:#FF5A00;color:#141414;border-radius:6px;padding:4px 18px;font-size:15px;font-weight:700">2026年11月 <wbr>グランドオープン</p>
-<h1 class="fitn kw" style="margin:0 0 10px;font-size:18px;line-height:1.6;font-weight:700;color:#B83700">大阪市旭区<wbr>・<wbr>太子橋今市駅 <wbr>徒歩約5分<br>ワンルーム型 <wbr>障がい者グループホーム<wbr>「いろどりの里」</h1>
+<h1 class="fitn kw" style="margin:0 0 10px;font-size:18px;line-height:1.6;font-weight:700;color:#B83700">大阪市旭区<wbr>・<wbr>太子橋今市駅 <wbr>徒歩約5分<br>ワンルーム型 <wbr>障がい者グループホーム<wbr><span style="white-space:nowrap">「いろどりの里」</span></h1>
 <div class="herorow" style="display:flex;align-items:center;gap:8px 16px;margin:14px 0 18px">
-<p class="h1" style="flex:1 1 auto;min-width:0;margin:0;font-size:44px;line-height:1.3;font-weight:900"><span style="white-space:nowrap">新しい暮らし、</span><br><span style="white-space:nowrap">新しい安心。</span></p>
+<p class="h1" style="flex:1 1 auto;min-width:0;margin:0;font-size:44px;line-height:1.3;font-weight:900"><span style="white-space:nowrap">新しい<wbr>暮ら<span style="white-space:nowrap">し、</span></span><br><span style="white-space:nowrap">新しい<wbr>安<span style="white-space:nowrap">心。</span></span></p>
 <div class="kirin" style="flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end">
 <p class="bubble" style="position:relative;z-index:1;margin:0 0 -12px;background:#fff;border:2px solid #FF5A00;border-radius:12px 12px 2px 12px;padding:6px 14px;font-weight:700;font-size:15px;line-height:1.5;white-space:nowrap;box-shadow:0 2px 0 #FF5A00">いつでも<wbr>見学<br>お待ちしております<span style="color:#FF5A00">❤︎</span></p>
-<img src="images/character.png" alt="SHINZENBI&amp;Co.のキャラクター（ふわふわの麒麟）" style="display:block;width:clamp(140px,12vw,170px);height:auto">
+<img src="images/character.png" alt="SHINZENBI&amp;Co.のキャラクター（ふわふわの麒麟）" style="display:block;width:clamp(140px,calc(12 * var(--vw, 1vw)),170px);height:auto">
 </div>
 </div>
 <div class="cta2" style="margin:0 0 24px">
@@ -102,8 +106,8 @@ br.sp{display:none}
 <a class="btn2" href="#contact">見学・<wbr>お問い合わせ<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </div>
 <p style="margin:-10px 0 22px"><a href="#fee" style="display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700;color:#C93D00">月額費用を<wbr>見る<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
-<p style="margin:0 0 10px">明るく、<wbr>あたたかい<wbr>新しい<wbr>住まいで<br class="sp">新生活を<wbr>はじめませんか？</p>
-<p style="margin:0 0 24px">障がい者グループホーム<wbr>「いろどりの里<span style="white-space:nowrap">」は、</span><br class="sp">プライバシーに<wbr>十分配慮しながら、<br class="sp">自立を<wbr>目指す障がい者さんを<wbr>サポートします。</p>
+<p style="margin:0 0 10px">明る<span style="white-space:nowrap">く、</span><wbr>あたたかい<wbr>新しい<wbr>住まいで<br class="sp">新生活を<wbr>はじめません<span style="white-space:nowrap">か？</span></p>
+<p style="margin:0 0 24px">障がい者グループホーム<wbr><span style="white-space:nowrap">「いろどりの里」は、</span><br class="sp">プライバシーに<wbr>十分配慮しなが<span style="white-space:nowrap">ら、</span><br class="sp">自立を<wbr>目指す利用者さんを<wbr>サポートしま<span style="white-space:nowrap">す。</span></p>
 <div style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px">
 <span style="background:#fff;border:1px solid #E6E6E6;border-radius:12px;padding:8px 14px;font-size:15px"><b style="color:#C93D00">全10部屋</b> 入居者募集中</span>
 <span style="background:#fff;border:1px solid #E6E6E6;border-radius:12px;padding:8px 14px;font-size:15px">谷町線 <wbr>太子橋今市駅 <b style="color:#C93D00">徒歩約5分</b></span>
@@ -121,11 +125,11 @@ br.sp{display:none}
 <section class="sec" style="background:#fff;padding:72px 0">
 <div class="wrap row" style="gap:40px;align-items:center">
 <div style="flex:1 1 360px">
-<h2 style="margin:0;font-size:34px;line-height:1.35;font-weight:900" class="fitn">自立を<wbr>目指す障がい者さんを<br>サポートします</h2>
+<h2 style="margin:0;font-size:34px;line-height:1.35;font-weight:900" class="fitn">自立を<wbr>目指す利用者さんを<br>サポートします</h2>
 </div>
 <div style="flex:1.4 1 480px">
-<p style="margin:0 0 14px">この<wbr>度新しく<wbr>オープンしました<br class="sp">障がい者グループホーム<wbr>「いろどりの里<span style="white-space:nowrap">」では、</span><br class="sp">1人1部屋の<wbr>ワンルームで、<br class="sp">プライバシーに<wbr>十分配慮しながら<br class="sp">自立を<wbr>目指した<wbr>暮らしを<wbr>サポートします。</p>
-<p style="margin:0;background:#F6F5F2;border-radius:8px;padding:16px 20px">現在入居者募集中です<wbr>（全10部屋。<wbr>さらに<wbr>近隣で<wbr>10部屋追加計画中！）。<wbr>まずは<wbr>お気軽に<wbr>ご相談ください。</p>
+<p style="margin:0 0 14px">この<wbr>度新しく<wbr>オープンしました<br class="sp">障がい者グループホーム<wbr><span style="white-space:nowrap">「いろどりの里」では、</span><br class="sp">1人1部屋の<wbr>ワンルーム<span style="white-space:nowrap">で、</span><br class="sp">プライバシーに<wbr>十分配慮しながら<br class="sp">自立を<wbr>目指した<wbr>暮らしを<wbr>サポートしま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0;background:#F6F5F2;border-radius:8px;padding:16px 20px">現在入居者募集中です<br class="sp"><span style="white-space:nowrap">（全</span>10部<span style="white-space:nowrap">屋。</span><wbr>さらに<wbr>近隣で<br class="sp">10部屋追加計画<span style="white-space:nowrap">中！）。</span><br class="sp">まずは<wbr>お気軽に<wbr>ご相談くださ<span style="white-space:nowrap">い。</span></p>
 </div>
 </div>
 </section>
@@ -145,15 +149,15 @@ br.sp{display:none}
 <li style="display:flex;gap:16px;align-items:baseline;flex-wrap:wrap;padding:16px 0;border-bottom:1px dashed #E6E6E6">
 <span style="font-weight:700;color:#5C5C5C;white-space:nowrap;font-variant-numeric:tabular-nums">2026.11</span>
 <span style="display:inline-flex;align-items:center;height:26px;padding:0 12px;border-radius:6px;background:#FFF1E8;color:#B83700;font-size:14px;font-weight:700;white-space:nowrap">お知らせ</span>
-<span style="flex:1 1 260px;min-width:0">障がい者グループホーム<wbr>「いろどりの里<span style="white-space:nowrap">」が</span><wbr>グランドオープン<wbr>しました。</span>
+<span style="flex:1 1 260px;min-width:0">障がい者グループホーム<wbr><span style="white-space:nowrap">「いろどりの里」が</span><wbr>グランドオープン<wbr>しまし<span style="white-space:nowrap">た。</span></span>
 </li><li style="display:flex;gap:16px;align-items:baseline;flex-wrap:wrap;padding:16px 0;border-bottom:1px dashed #E6E6E6">
 <span style="font-weight:700;color:#5C5C5C;white-space:nowrap;font-variant-numeric:tabular-nums">2026.11</span>
 <span style="display:inline-flex;align-items:center;height:26px;padding:0 12px;border-radius:6px;background:#FFF1E8;color:#B83700;font-size:14px;font-weight:700;white-space:nowrap">見学</span>
-<span style="flex:1 1 260px;min-width:0">モデルルームの<wbr>見学を<wbr>受け付けています。<wbr>お気軽に<wbr>お電話ください。</span>
+<span style="flex:1 1 260px;min-width:0">モデルルームの<wbr>見学を<wbr>受け付けていま<span style="white-space:nowrap">す。</span><wbr>お気軽に<wbr>お電話くださ<span style="white-space:nowrap">い。</span></span>
 </li><li style="display:flex;gap:16px;align-items:baseline;flex-wrap:wrap;padding:16px 0;border-bottom:1px dashed #E6E6E6">
 <span style="font-weight:700;color:#5C5C5C;white-space:nowrap;font-variant-numeric:tabular-nums">2026.11</span>
 <span style="display:inline-flex;align-items:center;height:26px;padding:0 12px;border-radius:6px;background:#FFF1E8;color:#B83700;font-size:14px;font-weight:700;white-space:nowrap">お知らせ</span>
-<span style="flex:1 1 260px;min-width:0">近隣で<wbr>10部屋の<wbr>追加を<wbr>計画しています。</span>
+<span style="flex:1 1 260px;min-width:0">近隣で<wbr>10部屋の<wbr>追加を<wbr>計画していま<span style="white-space:nowrap">す。</span></span>
 </li>
 </ul>
 </div>
@@ -163,19 +167,19 @@ br.sp{display:none}
 <section id="support" class="sec" style="background:#FFFFFF;padding:88px 0">
 <div class="wrap">
 <h2 style="margin:0 0 8px;font-size:36px;line-height:1.3;font-weight:900">入居前から<wbr>安心できる<wbr>4つの<wbr>サポート</h2>
-<p style="margin:0 0 36px;color:#5C5C5C">入居の<wbr>準備から<wbr>毎日の<wbr>暮らしまで、<wbr>安心して<wbr>新生活を<wbr>はじめられるように<wbr>お手伝いします。</p>
+<p style="margin:0 0 36px;color:#5C5C5C">入居の<wbr>準備から<wbr>毎日の<wbr>暮らしま<span style="white-space:nowrap">で、</span><wbr>安心して<wbr>新生活を<wbr>はじめられるように<wbr>お手伝いしま<span style="white-space:nowrap">す。</span></p>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:20px">
 <div style="background:#fff;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:12px">
 <img class="ph" src="images/room-bed.jpg" alt="ベッドのある個室" style="aspect-ratio:4/3">
 <p style="margin:0;color:#C93D00;font-weight:900;font-size:15px">サポート1</p>
 <h3 style="margin:-8px 0 0;font-size:21px;line-height:1.4">1人1部屋の<wbr>ワンルームタイプ</h3>
-<p style="margin:0;font-size:16px">プライバシーに<wbr>十分配慮した<wbr>個室を<wbr>ご用意<wbr>しているので、<wbr>安心して<wbr>生活<wbr>していただけます。<wbr>見学可能な<wbr>モデルルームも<wbr>あります。</p>
+<p style="margin:0;font-size:16px">プライバシーに<wbr>十分配慮した<wbr>個室を<wbr>ご用意<wbr>しているの<span style="white-space:nowrap">で、</span><wbr>安心して<wbr>生活<wbr>していただけま<span style="white-space:nowrap">す。</span><wbr>見学可能な<wbr>モデルルームも<wbr>ありま<span style="white-space:nowrap">す。</span></p>
 </div>
 <div style="background:#fff;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:12px">
 <img class="ph" src="images/kitchen.jpg" alt="冷蔵庫と電子レンジ、ミニキッチン" style="aspect-ratio:4/3">
 <p style="margin:0;color:#C93D00;font-weight:900;font-size:15px">サポート2</p>
 <h3 style="margin:-8px 0 0;font-size:21px;line-height:1.4">基本的な<wbr>家具・家電を<wbr>無料プレゼント</h3>
-<p style="margin:0;font-size:16px">入居時に<wbr>欠かせない<wbr>基本的な<wbr>家具・家電を、<wbr>弊社から<wbr>無料で<wbr>プレゼントします。<wbr>新生活を<wbr>スムーズに、<wbr>気持ちよく<wbr>スタートできます。</p>
+<p style="margin:0;font-size:16px">入居時に<wbr>欠かせない<wbr>基本的な<wbr>家具・家電<span style="white-space:nowrap">を、</span><wbr>弊社から<wbr>無料で<wbr>プレゼントしま<span style="white-space:nowrap">す。</span><wbr>新生活を<wbr>スムーズ<span style="white-space:nowrap">に、</span><wbr>気持ちよく<wbr>スタートできま<span style="white-space:nowrap">す。</span></p>
 </div>
 <div style="background:#fff;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:12px">
 <div style="aspect-ratio:4/3;border-radius:8px;background:#FFF1E8;display:flex;align-items:center;justify-content:center">
@@ -183,7 +187,7 @@ br.sp{display:none}
 </div>
 <p style="margin:0;color:#C93D00;font-weight:900;font-size:15px">サポート3</p>
 <h3 style="margin:-8px 0 0;font-size:21px;line-height:1.4">引越し作業を<wbr>弊社が<wbr>サポート</h3>
-<p style="margin:0;font-size:16px">入居前に<wbr>必要な<wbr>引越し作業も<wbr>全面的に<wbr>サポートします。<wbr>箱詰めや<wbr>家具の<wbr>持ち出しなど、<wbr>人手が<wbr>欲しい<wbr>作業も<wbr>お手伝いします。</p>
+<p style="margin:0;font-size:16px">入居前に<wbr>必要な<wbr>引越し作業も<wbr>全面的に<wbr>サポートしま<span style="white-space:nowrap">す。</span><wbr>箱詰めや<wbr>家具の<wbr>持ち出しな<span style="white-space:nowrap">ど、</span><wbr>人手が<wbr>欲しい<wbr>作業も<wbr>お手伝いしま<span style="white-space:nowrap">す。</span></p>
 </div>
 <div style="background:#fff;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:12px">
 <div style="aspect-ratio:4/3;border-radius:8px;background:#FFF1E8;display:flex;align-items:center;justify-content:center">
@@ -191,7 +195,7 @@ br.sp{display:none}
 </div>
 <p style="margin:0;color:#C93D00;font-weight:900;font-size:15px">サポート4</p>
 <h3 style="margin:-8px 0 0;font-size:21px;line-height:1.4">福祉経験の<wbr>ある<wbr>介護スタッフが<wbr>常在</h3>
-<p style="margin:0;font-size:16px">障がい者福祉の<wbr>経験が<wbr>ある<wbr>介護スタッフが<wbr>常在しています。<wbr>暮らしの<wbr>中の<wbr>困りごとも、<wbr>気軽に<wbr>相談できます。</p>
+<p style="margin:0;font-size:16px">障がい者福祉の<wbr>経験が<wbr>ある<wbr>介護スタッフが<wbr>常在していま<span style="white-space:nowrap">す。</span><wbr>暮らしの<wbr>中の<wbr>困りごと<span style="white-space:nowrap">も、</span><wbr>気軽に<wbr>相談できま<span style="white-space:nowrap">す。</span></p>
 </div>
 </div>
 </div>
@@ -200,13 +204,13 @@ br.sp{display:none}
 <section id="facility" class="sec" style="background:#fff;padding:88px 0">
 <div class="wrap">
 <div class="row" style="justify-content:space-between;align-items:flex-end;margin:0 0 32px;gap:12px">
-<div><h2 style="margin:0 0 8px;font-size:36px;line-height:1.3;font-weight:900">施設紹介</h2><p style="margin:0;color:#5C5C5C">明る<wbr>い<wbr>木目調の<wbr>家具で<wbr>そろえた<wbr>ワンルームです。<wbr>モデルルームの<wbr>見学が<wbr>できます。</p></div>
+<div><h2 style="margin:0 0 8px;font-size:36px;line-height:1.3;font-weight:900">施設紹介</h2><p style="margin:0;color:#5C5C5C">明る<wbr>い<wbr>木目調の<wbr>家具で<wbr>そろえた<wbr>ワンルームで<span style="white-space:nowrap">す。</span><wbr>モデルルームの<wbr>見学が<wbr>できま<span style="white-space:nowrap">す。</span></p></div>
 <a class="btn" href="facility.html">施設紹介を<wbr>くわしく見る</a>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:16px">
 <figure style="margin:0"><img class="ph" src="images/building.jpg" alt="グループホームの建物外観" style="aspect-ratio:3/4"><figcaption style="margin-top:8px;font-size:15px;font-weight:700">グループホーム外観</figcaption></figure>
 <figure style="margin:0"><img class="ph" src="images/room-kitchen-view.jpg" alt="窓際のベッド" style="aspect-ratio:3/4"><figcaption style="margin-top:8px;font-size:15px;font-weight:700">住居スペース</figcaption></figure>
-<figure style="margin:0"><img class="ph" src="images/kitchen.jpg" alt="冷蔵庫・電子レンジ・ミニキッチン" style="aspect-ratio:3/4"><figcaption style="margin-top:8px;font-size:15px;font-weight:700">キッチン・家電<wbr>（無料プレゼント）</figcaption></figure>
+<figure style="margin:0"><img class="ph" src="images/kitchen.jpg" alt="冷蔵庫・電子レンジ・ミニキッチン" style="aspect-ratio:3/4"><figcaption style="margin-top:8px;font-size:15px;font-weight:700">キッチン・家電<wbr><span style="white-space:nowrap">（無料プレゼント）</span></figcaption></figure>
 <figure style="margin:0"><img class="ph" src="images/dining.jpg" alt="丸テーブルといすのある、面談室" style="aspect-ratio:3/4"><figcaption style="margin-top:8px;font-size:15px;font-weight:700">面談室</figcaption></figure>
 </div>
 </div>
@@ -216,14 +220,14 @@ br.sp{display:none}
 <div class="wrap row" style="gap:48px;align-items:flex-start">
 <div style="flex:1 1 300px">
 <h2 style="margin:0 0 8px;font-size:36px;line-height:1.3;font-weight:900">月額費用の<wbr>目安</h2>
-<p style="margin:0 0 16px;color:#5C5C5C">基本的な<wbr>家具・家電は<wbr>無料で<wbr>プレゼントします。</p>
-<p style="margin:0;font-size:15px">ご負担額は<wbr>受給状況に<wbr>よって<wbr>変わります。<wbr>詳しくは<wbr>お問い合わせ<wbr>ください。</p>
+<p style="margin:0 0 16px;color:#5C5C5C">基本的な<wbr>家具・家電は<wbr>無料で<wbr>プレゼントしま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0;font-size:15px">ご負担額は<wbr>受給状況に<wbr>よって<wbr>変わりま<span style="white-space:nowrap">す。</span><wbr>詳しくは<wbr>お問い合わせ<wbr>くださ<span style="white-space:nowrap">い。</span></p>
 </div>
 <div style="flex:1.6 1 520px;overflow-x:auto">
 <table class="fee" style="width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:17px">
 <tbody>
 <tr><th style="width:11em;background:#FFF1E8;color:#B83700">家賃</th><td><b style="font-size:24px;white-space:nowrap">月額 4万円</b><br><span style="font-size:15px">特定障害者特別給付費が<wbr>ある方は <b style="white-space:nowrap">月額 3万円</b></span></td></tr>
-<tr><th style="background:#FFF1E8;color:#B83700">食費（1日）</th><td><b style="font-size:22px;white-space:nowrap">朝 350円</b> ／ <b style="font-size:22px;white-space:nowrap">夕 650円</b></td></tr>
+<tr><th style="background:#FFF1E8;color:#B83700">食費<wbr><span style="white-space:nowrap">（1日）</span></th><td><b style="font-size:22px;white-space:nowrap">朝 350円</b> ／ <b style="font-size:22px;white-space:nowrap">夕 650円</b></td></tr>
 <tr><th style="background:#FFF1E8;color:#B83700;border-bottom:0">共益部分維持管理費</th><td style="border-bottom:0"><b style="font-size:24px;white-space:nowrap">月額 1万円</b></td></tr>
 </tbody>
 </table>
@@ -234,12 +238,12 @@ br.sp{display:none}
 <section id="about" class="sec" style="background:#fff;padding:88px 0">
 <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px">
 <div style="background:#FFFFFF;border-radius:12px;padding:32px">
-<h2 style="margin:0 0 12px;font-size:28px;line-height:1.4;font-weight:900">グループホーム<wbr>とは？</h2>
-<p style="margin:0">共同生活を<wbr>営みながら、<wbr>必要に<wbr>応じて<wbr>「食事の<wbr>世話」<wbr>「日常生活に<wbr>おける<wbr>相談」<wbr>「指導等の<wbr>援助<span style="white-space:nowrap">」を</span><wbr>行う<wbr>ことで、<wbr>障がい者の<wbr>自立支援の<wbr>サポートを<wbr>目的と<wbr>する<wbr>施設です。</p>
+<h2 style="margin:0 0 12px;font-size:28px;line-height:1.4;font-weight:900">グループホーム<wbr>と<span style="white-space:nowrap">は？</span></h2>
+<p style="margin:0">共同生活を<wbr>営みなが<span style="white-space:nowrap">ら、</span><wbr>必要に<wbr>応じて<wbr><span style="white-space:nowrap">「食事の世話」</span><wbr><span style="white-space:nowrap">「日常生活における相談」</span><wbr><span style="white-space:nowrap">「指導等の援助」を</span><wbr>行う<wbr>こと<span style="white-space:nowrap">で、</span><wbr>障がい者の<wbr>自立支援の<wbr>サポートを<wbr>目的と<wbr>する<wbr>施設で<span style="white-space:nowrap">す。</span></p>
 </div>
 <div style="background:#FFFFFF;border-radius:12px;padding:32px">
 <h2 style="margin:0 0 12px;font-size:28px;line-height:1.4;font-weight:900">対象と<wbr>なる<wbr>方</h2>
-<p style="margin:0">障がい者であって、<wbr>日常生活上の<wbr>援助を<wbr>受けながら<wbr>生活を<wbr>する<wbr>方で、<wbr>一定程度の<wbr>自活能力が<wbr>あり、<wbr>数人での<wbr>共同生活を<wbr>送ることに<wbr>支障が<wbr>ない方です。</p>
+<p style="margin:0">障がい者であっ<span style="white-space:nowrap">て、</span><wbr>日常生活上の<wbr>援助を<wbr>受けながら<wbr>生活を<wbr>する<wbr>方<span style="white-space:nowrap">で、</span><wbr>一定程度の<wbr>自活能力が<wbr>あ<span style="white-space:nowrap">り、</span><wbr>数人での<wbr>共同生活を<wbr>送ることに<wbr>支障が<wbr>ない<wbr>方で<span style="white-space:nowrap">す。</span></p>
 </div>
 </div>
 </section>
@@ -247,7 +251,7 @@ br.sp{display:none}
 <section id="flow" class="sec" style="background:#F6F5F2;padding:88px 0">
 <div class="wrap">
 <h2 style="margin:0 0 8px;font-size:36px;line-height:1.3;font-weight:900">ご入居までの流れ</h2>
-<p style="margin:0 0 36px;color:#5C5C5C">ご相談から<wbr>ご入居まで、<wbr>担当者が<wbr>ひとつずつ<wbr>丁寧に<wbr>ご案内します。</p>
+<p style="margin:0 0 36px;color:#5C5C5C">ご相談から<wbr>ご入居ま<span style="white-space:nowrap">で、</span><wbr>担当者が<wbr>ひとつずつ<wbr>丁寧に<wbr>ご案内しま<span style="white-space:nowrap">す。</span></p>
 <ol style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px">
 <li style="position:relative;background:#fff;border-radius:12px;padding:26px 26px 28px;display:flex;flex-direction:column;gap:10px;border-top:6px solid #FF5A00">
 <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
@@ -255,7 +259,7 @@ br.sp{display:none}
 <span style="display:flex;width:64px;height:64px;border-radius:50%;background:#FFF1E8;align-items:center;justify-content:center"><svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 14c0 14 8 22 22 22l4-6-7-4-3 3c-4-2-7-5-9-9l3-3-4-7z" fill="#FF5A00"/></svg></span>
 </div>
 <h3 style="margin:0;font-size:23px;line-height:1.4">相談</h3>
-<p style="margin:0;font-size:16px">まずは<wbr>お気軽に<wbr>お電話にてお問い合わせ<wbr>ください。</p>
+<p style="margin:0;font-size:16px">まずは<wbr>お気軽に<wbr>お電話にてお問い合わせ<wbr>くださ<span style="white-space:nowrap">い。</span></p>
 </li>
 <li style="position:relative;background:#fff;border-radius:12px;padding:26px 26px 28px;display:flex;flex-direction:column;gap:10px;border-top:6px solid #FF5A00">
 <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
@@ -263,7 +267,7 @@ br.sp{display:none}
 <span style="display:flex;width:64px;height:64px;border-radius:50%;background:#FFF1E8;align-items:center;justify-content:center"><svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 30l18-14 18 14v16H14z" fill="#FF8A3D"/><rect x="28" y="34" width="8" height="12" rx="2" fill="#fff"/></svg></span>
 </div>
 <h3 style="margin:0;font-size:23px;line-height:1.4">ご見学</h3>
-<p style="margin:0;font-size:16px">現地で<wbr>設備や<wbr>サービス内容の<wbr>ご説明を<wbr>します。<wbr>利用者様の<wbr>状態なども<wbr>お聞かせ<wbr>ください。</p>
+<p style="margin:0;font-size:16px">現地で<wbr>設備や<wbr>サービス内容の<wbr>ご説明を<wbr>しま<span style="white-space:nowrap">す。</span><wbr>利用者様の<wbr>状態なども<wbr>お聞かせ<wbr>くださ<span style="white-space:nowrap">い。</span></p>
 </li>
 <li style="position:relative;background:#fff;border-radius:12px;padding:26px 26px 28px;display:flex;flex-direction:column;gap:10px;border-top:6px solid #FF5A00">
 <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
@@ -271,7 +275,7 @@ br.sp{display:none}
 <span style="display:flex;width:64px;height:64px;border-radius:50%;background:#FFF1E8;align-items:center;justify-content:center"><svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><rect x="18" y="12" width="26" height="34" rx="4" fill="#FF8A3D"/><path d="M24 22h14M24 29h14M24 36h8" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span>
 </div>
 <h3 style="margin:0;font-size:23px;line-height:1.4">お申込み</h3>
-<p style="margin:0;font-size:16px">入居申込書に<wbr>ご記入<wbr>いただきます。</p>
+<p style="margin:0;font-size:16px">入居申込書に<wbr>ご記入<wbr>いただきま<span style="white-space:nowrap">す。</span></p>
 </li>
 <li style="position:relative;background:#fff;border-radius:12px;padding:26px 26px 28px;display:flex;flex-direction:column;gap:10px;border-top:6px solid #FF5A00">
 <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
@@ -279,7 +283,7 @@ br.sp{display:none}
 <span style="display:flex;width:64px;height:64px;border-radius:50%;background:#FFF1E8;align-items:center;justify-content:center"><svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 18h24v14H22l-6 5v-5h-4z" fill="#FF8A3D"/><path d="M52 26H34v12h10l5 4v-4h3z" fill="#FF5A00"/></svg></span>
 </div>
 <h3 style="margin:0;font-size:23px;line-height:1.4">ご面談</h3>
-<p style="margin:0;font-size:16px">担当の<wbr>相談員が<wbr>利用者様の<wbr>ご自宅や<wbr>病院、<wbr>または<wbr>希望の<wbr>施設にてお身体の<wbr>状況を<wbr>お伺いします。</p>
+<p style="margin:0;font-size:16px">担当の<wbr>相談員が<wbr>利用者様の<wbr>ご自宅や<wbr>病<span style="white-space:nowrap">院、</span><wbr>または<wbr>希望の<wbr>施設にてお身体の<wbr>状況を<wbr>お伺いしま<span style="white-space:nowrap">す。</span></p>
 </li>
 <li style="position:relative;background:#fff;border-radius:12px;padding:26px 26px 28px;display:flex;flex-direction:column;gap:10px;border-top:6px solid #FF5A00">
 <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
@@ -287,7 +291,7 @@ br.sp{display:none}
 <span style="display:flex;width:64px;height:64px;border-radius:50%;background:#FFF1E8;align-items:center;justify-content:center"><svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="30" r="16" fill="#FF8A3D"/><path d="M24 30l6 6 10-12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
 </div>
 <h3 style="margin:0;font-size:23px;line-height:1.4">判定会議</h3>
-<p style="margin:0;font-size:16px">お身体の<wbr>状況などを<wbr>踏まえながら、<wbr>安全に<wbr>快適に<wbr>サポートが<wbr>できるかと<wbr>いう<wbr>観点から<wbr>判断<wbr>させていただきます。</p>
+<p style="margin:0;font-size:16px">お身体の<wbr>状況などを<wbr>踏まえなが<span style="white-space:nowrap">ら、</span><wbr>安全に<wbr>快適に<wbr>サポートが<wbr>できるかと<wbr>いう<wbr>観点から<wbr>判断<wbr>させていただきま<span style="white-space:nowrap">す。</span></p>
 </li>
 <li style="position:relative;background:#fff;border-radius:12px;padding:26px 26px 28px;display:flex;flex-direction:column;gap:10px;border-top:6px solid #FF5A00">
 <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
@@ -295,12 +299,12 @@ br.sp{display:none}
 <span style="display:flex;width:64px;height:64px;border-radius:50%;background:#FFF1E8;align-items:center;justify-content:center"><svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="30" r="9" fill="none" stroke="#FF5A00" stroke-width="5"/><path d="M32 30h20M44 30v7M50 30v5" stroke="#FF5A00" stroke-width="5" stroke-linecap="round"/></svg></span>
 </div>
 <h3 style="margin:0;font-size:23px;line-height:1.4">ご入居</h3>
-<p style="margin:0;font-size:16px">契約書<wbr>・<wbr>重要事項説明書などを<wbr>ご説明<wbr>させていただきます。<wbr>新しい<wbr>生活の<wbr>スタートです。</p>
+<p style="margin:0;font-size:16px">契約書<wbr>・<wbr>重要事項説明書などを<wbr>ご説明<wbr>させていただきま<span style="white-space:nowrap">す。</span><wbr>新しい<wbr>生活の<wbr>スタートで<span style="white-space:nowrap">す。</span></p>
 
 </li>
 </ol>
 <div style="margin:32px 0 0;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:#fff;border-radius:10px;padding:20px 26px">
-<p style="margin:0;font-weight:700">まずは<wbr>お電話で<wbr>お気軽に<wbr>ご相談ください<wbr>（担当：林）</p>
+<p style="margin:0;font-weight:700">まずは<wbr>お電話で<wbr>お気軽に<wbr>ご相談ください<wbr><span style="white-space:nowrap">（担当：林）</span></p>
 <a class="btn" href="tel:09066661526" style="white-space:nowrap">090-6666-1526</a>
 </div>
 </div>
@@ -310,14 +314,14 @@ br.sp{display:none}
 <div class="wrap row" style="gap:48px;align-items:flex-start">
 <div style="flex:1 1 360px">
 <h2 style="margin:0 0 8px;font-size:36px;line-height:1.3;font-weight:900">アクセス</h2>
-<p style="margin:0 0 20px;color:#5C5C5C">旭区・太子橋今市駅<wbr>（東淀川区<wbr>・<wbr>鶴見区<span style="white-space:nowrap">）に</span><wbr>アクセスしやすい<wbr>好立地です。</p>
+<p style="margin:0 0 20px;color:#5C5C5C">旭区・太子橋今市駅<wbr><span style="white-space:nowrap">（東淀川区・鶴見区）に</span><wbr>アクセスしやすい<wbr>好立地で<span style="white-space:nowrap">す。</span></p>
 <p style="margin:0 0 4px;font-weight:700">障がい者<wbr>グループホーム<wbr> <wbr>いろどりの里</p>
 <p style="margin:0 0 20px">〒535-0001<br>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール</p>
 <a class="btn2" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%97%AD%E5%8C%BA%E5%A4%AA%E5%AD%90%E6%A9%8B1%E4%B8%81%E7%9B%AE22-2">Googleマップで見る</a>
 </div>
 <div style="flex:1.3 1 460px;background:#fff;border-radius:12px;padding:28px 32px">
 <p style="margin:0 0 6px;font-size:15px;color:#5C5C5C">最寄り駅</p>
-<p style="margin:0 0 20px;font-size:20px"><b>大阪メトロ谷町線<wbr>「太子橋今市駅」</b> <span style="white-space:nowrap;color:#C93D00;font-weight:700">徒歩約5分</span></p>
+<p style="margin:0 0 20px;font-size:20px"><b>大阪メトロ谷町線<wbr><span style="white-space:nowrap">「太子橋今市駅」</span></b> <span style="white-space:nowrap;color:#C93D00;font-weight:700">徒歩約5分</span></p>
 <p style="margin:0 0 6px;font-size:15px;color:#5C5C5C">近隣情報</p>
 <ul style="list-style:none;margin:0;padding:0">
 <li style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed #E6E6E6"><span>旭今市太子橋郵便局</span><span style="white-space:nowrap">徒歩約5分</span></li>
@@ -333,11 +337,11 @@ br.sp{display:none}
 <div class="wrap row" style="gap:32px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 420px">
 <h2 style="margin:0 0 10px;font-size:36px;line-height:1.3;font-weight:900" class="fitn">ご相談等<wbr>ありましたら<br>お気軽に<wbr>ご連絡ください</h2>
-<p style="margin:0">入居の<wbr>ご相談、<wbr>モデルルームの<wbr>見学など、<wbr>ご本人・<wbr>ご家族・関係<wbr>機関の<wbr>方からの<wbr>お問い合わせを<wbr>お待ちしています。</p>
+<p style="margin:0">入居の<wbr>ご相<span style="white-space:nowrap">談、</span><wbr>モデルルームの<wbr>見学な<span style="white-space:nowrap">ど、</span><wbr>ご本人・<wbr>ご家族・関係<wbr>機関の<wbr>方からの<wbr>お問い合わせを<wbr>お待ちしていま<span style="white-space:nowrap">す。</span></p>
 </div>
 <div style="flex:1 1 360px;background:#fff;color:#141414;border-radius:12px;padding:28px 30px">
-<p style="margin:0;font-size:15px;color:#5C5C5C">お電話での<wbr>お問い合わせ<wbr>（担当：林）</p>
-<p style="margin:0;font-size:clamp(30px,4vw,40px);font-weight:900;white-space:nowrap;line-height:1.4"><a href="tel:09066661526" style="color:#C93D00;text-decoration:none">090-6666-1526</a></p>
+<p style="margin:0;font-size:15px;color:#5C5C5C">お電話での<wbr>お問い合わせ<wbr><span style="white-space:nowrap">（担当：林）</span></p>
+<p style="margin:0;font-size:clamp(30px,calc(4 * var(--vw, 1vw)),40px);font-weight:900;white-space:nowrap;line-height:1.4"><a href="tel:09066661526" style="color:#C93D00;text-decoration:none">090-6666-1526</a></p>
 <div style="margin-top:16px;padding-top:16px;border-top:1px dashed #E6E6E6">
 <p style="margin:0 0 8px;font-size:15px;color:#5C5C5C">メールでの<wbr>お問い合わせ</p>
 <a class="btn" href="mailto:info@shinzenbi.co.jp?subject=%E3%81%84%E3%82%8D%E3%81%A9%E3%82%8A%E3%81%AE%E9%87%8C%E3%81%B8%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで<wbr>問い合わせる</a>
@@ -353,7 +357,7 @@ br.sp{display:none}
 <div style="flex:1 1 360px;min-width:0">
 <p style="margin:0 0 2px;font-size:13px;color:#5C5C5C">運営会社</p>
 <p style="margin:0 0 4px;font-size:18px;font-weight:900">株式会社SHINZENBI&amp;Co.</p>
-<p style="margin:0">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr>（オフィス）</p>
+<p style="margin:0">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr><span style="white-space:nowrap">（オフィス）</span></p>
 <p style="margin:0">TEL 090-6666-1526 ／ MAIL info@shinzenbi.co.jp</p>
 </div>
 </div>

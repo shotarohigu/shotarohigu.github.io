@@ -42,7 +42,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 .cta2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .cta2 a{min-height:64px;font-size:18px;padding:0 14px;gap:10px;border-radius:10px}
 .cta2 a svg{flex:0 0 auto}
-@media(max-width:600px){.cta2{gap:10px}.cta2 a{min-height:60px;font-size:clamp(13px,3.6vw,15px);padding:0 8px;gap:3px;white-space:nowrap;letter-spacing:-.02em}.cta2 a svg{width:10px;height:10px}}
+@media(max-width:600px){.cta2{gap:10px}.cta2 a{min-height:60px;font-size:clamp(13px,calc(3.6 * var(--vw, 1vw)),15px);padding:0 8px;gap:3px;white-space:nowrap;letter-spacing:-.02em}.cta2 a svg{width:10px;height:10px}}
 @media(max-width:340px){.cta2{grid-template-columns:1fr}}
 </style>
 <style id="jp-wrap">
@@ -51,8 +51,12 @@ h1,h2,h3{text-wrap:balance}
 .mnav summary{white-space:nowrap}
 br.sp{display:none}
 @media(max-width:600px){br.sp{display:inline}}
-@media(max-width:600px){.eyebrow{display:none !important}.hsub{font-size:clamp(9.5px,2.75vw,12px) !important;white-space:nowrap}}
+@media(max-width:600px){.eyebrow{display:none !important}.hsub{font-size:clamp(9.5px,calc(2.75 * var(--vw, 1vw)),12px) !important;white-space:nowrap}}
 </style>
+<script>
+/* phones: lay out at 375px (iPhone 12 mini) and scale up uniformly, so every iPhone shows the same composition */
+(function(){var d=document.documentElement;function z(){var w=window.innerWidth;var f=(w>375&&w<600)?Math.min(w/375,1.2):1;d.style.zoom=f===1?'':String(f);if(f===1)d.style.removeProperty('--vw');else d.style.setProperty('--vw',(w/f/100)+'px')}z();window.addEventListener('resize',z);window.addEventListener('orientationchange',z)})();
+</script>
 <script>
 (function(){
  function lines(el){var r=document.createRange();r.selectNodeContents(el);var t=[];
@@ -99,50 +103,50 @@ br.sp{display:none}
 <div class="wrap" style="max-width:860px">
 <section style="padding:24px 0;border-bottom:1px solid #E6E6E6">
 <h2 style="margin:0 0 10px;font-size:22px;line-height:1.5;font-weight:900">1. <wbr>基本方針</h2>
-<p style="margin:0">株式会社SHINZENBI&amp;Co.<wbr>（以下<wbr>「当社」<span style="white-space:nowrap">）は、</span><wbr>障がい者グループホーム<wbr>「いろどりの里<span style="white-space:nowrap">」の</span><wbr>運営に<wbr>あたり、<wbr>入居者様<wbr>・ご家族様<wbr>・<wbr>関係<wbr>機関の<wbr>皆様から<wbr>お預かりする<wbr>個人情報の<wbr>重要性を<wbr>認識し、<wbr>個人情報の<wbr>保護に<wbr>関する<wbr>法律<wbr>（個人情報保護法）<wbr>その<wbr>他の<wbr>関係法令<wbr>およびガイドラインを<wbr>遵守して、<wbr>適切に<wbr>取り扱います。</p>
+<p style="margin:0">株式会社SHINZENBI&amp;Co.<wbr><span style="white-space:nowrap">（以</span>下<wbr><span style="white-space:nowrap">「当社」</span>）<span style="white-space:nowrap">は、</span><wbr>障がい者グループホーム<wbr><span style="white-space:nowrap">「いろどりの里」の</span><wbr>運営に<wbr>あた<span style="white-space:nowrap">り、</span><wbr>入居者様<wbr>・ご家族様<wbr>・<wbr>関係<wbr>機関の<wbr>皆様から<wbr>お預かりする<wbr>個人情報の<wbr>重要性を<wbr>認識<span style="white-space:nowrap">し、</span><wbr>個人情報の<wbr>保護に<wbr>関する<wbr>法律<wbr><span style="white-space:nowrap">（個人情報保護法）</span><wbr>その<wbr>他の<wbr>関係法令<wbr>およびガイドラインを<wbr>遵守し<span style="white-space:nowrap">て、</span><wbr>適切に<wbr>取り扱いま<span style="white-space:nowrap">す。</span></p>
 </section>
 <section style="padding:24px 0;border-bottom:1px solid #E6E6E6">
 <h2 style="margin:0 0 10px;font-size:22px;line-height:1.5;font-weight:900">2. <wbr>取得する<wbr>個人情報</h2>
-<p style="margin:0">当社は、<wbr>次の<wbr>個人情報を、<wbr>適正な<wbr>手段に<wbr>より<wbr>取得します。</p>
-<ul style="margin:10px 0 0;padding-left:1.4em"><li style="padding:3px 0">氏名、<wbr>住所、<wbr>電話番号、<wbr>メールアドレス、<wbr>生年月日などの基本情報</li><li style="padding:3px 0">ご家族様<wbr>・<wbr>緊急連絡先<wbr>・<wbr>相談支援専門員など<wbr>関係者の連絡先</li><li style="padding:3px 0">障がいの<wbr>状況、<wbr>心身の<wbr>状態、<wbr>通院・服薬の<wbr>状況、<wbr>受給者証の<wbr>内容など、<wbr>支援に<wbr>必要な情報</li><li style="padding:3px 0">お問い合わせ<wbr>（電話・<wbr>メール<span style="white-space:nowrap">）で</span><wbr>いただいた内容</li></ul>
+<p style="margin:0">当社<span style="white-space:nowrap">は、</span><wbr>次の<wbr>個人情報<span style="white-space:nowrap">を、</span><wbr>適正な<wbr>手段に<wbr>より<wbr>取得しま<span style="white-space:nowrap">す。</span></p>
+<ul style="margin:10px 0 0;padding-left:1.4em"><li style="padding:3px 0">氏<span style="white-space:nowrap">名、</span><wbr>住<span style="white-space:nowrap">所、</span><wbr>電話番<span style="white-space:nowrap">号、</span><wbr>メールアドレ<span style="white-space:nowrap">ス、</span><wbr>生年月日などの基本情報</li><li style="padding:3px 0">ご家族様<wbr>・<wbr>緊急連絡先<wbr>・<wbr>相談支援専門員など<wbr>関係者の連絡先</li><li style="padding:3px 0">障がいの<wbr>状<span style="white-space:nowrap">況、</span><wbr>心身の<wbr>状<span style="white-space:nowrap">態、</span><wbr>通院・服薬の<wbr>状<span style="white-space:nowrap">況、</span><wbr>受給者証の<wbr>内容な<span style="white-space:nowrap">ど、</span><wbr>支援に<wbr>必要な情報</li><li style="padding:3px 0">お問い合わせ<wbr><span style="white-space:nowrap">（電話・メール）で</span><wbr>いただいた内容</li></ul>
 </section>
 <section style="padding:24px 0;border-bottom:1px solid #E6E6E6">
 <h2 style="margin:0 0 10px;font-size:22px;line-height:1.5;font-weight:900">3. <wbr>利用目的</h2>
-<p style="margin:0">取得した<wbr>個人情報は、<wbr>次の<wbr>目的の<wbr>範囲内で<wbr>利用します。</p>
-<ul style="margin:10px 0 0;padding-left:1.4em"><li style="padding:3px 0">お問い合わせ・<wbr>入居相談<wbr>・<wbr>見学へのご対応</li><li style="padding:3px 0">入居に<wbr>関する<wbr>面談、<wbr>判定、<wbr>契約手続き</li><li style="padding:3px 0">個別支援計画の<wbr>作成、<wbr>日常生活の<wbr>支援など<wbr>サービスの提供</li><li style="padding:3px 0">行政機関への<wbr>届出・請求など、<wbr>障がい福祉サービスの<wbr>運営に<wbr>必要な事務</li><li style="padding:3px 0">医療機関、<wbr>相談支援事業所、<wbr>日中<wbr>活動先など<wbr>関係<wbr>機関との連携</li><li style="padding:3px 0">緊急時の<wbr>連絡・対応</li></ul>
+<p style="margin:0">取得した<wbr>個人情報<span style="white-space:nowrap">は、</span><wbr>次の<wbr>目的の<wbr>範囲内で<wbr>利用しま<span style="white-space:nowrap">す。</span></p>
+<ul style="margin:10px 0 0;padding-left:1.4em"><li style="padding:3px 0">お問い合わせ・<wbr>入居相談<wbr>・<wbr>見学へのご対応</li><li style="padding:3px 0">入居に<wbr>関する<wbr>面<span style="white-space:nowrap">談、</span><wbr>判<span style="white-space:nowrap">定、</span><wbr>契約手続き</li><li style="padding:3px 0">個別支援計画の<wbr>作<span style="white-space:nowrap">成、</span><wbr>日常生活の<wbr>支援など<wbr>サービスの提供</li><li style="padding:3px 0">行政機関への<wbr>届出・請求な<span style="white-space:nowrap">ど、</span><wbr>障がい福祉サービスの<wbr>運営に<wbr>必要な事務</li><li style="padding:3px 0">医療機<span style="white-space:nowrap">関、</span><wbr>相談支援事業<span style="white-space:nowrap">所、</span><wbr>日中<wbr>活動先など<wbr>関係<wbr>機関との連携</li><li style="padding:3px 0">緊急時の<wbr>連絡・対応</li></ul>
 </section>
 <section style="padding:24px 0;border-bottom:1px solid #E6E6E6">
 <h2 style="margin:0 0 10px;font-size:22px;line-height:1.5;font-weight:900">4. <wbr>要配慮個人情報の<wbr>取り扱い</h2>
-<p style="margin:0">障がいや<wbr>病歴、<wbr>心身の<wbr>状態などの<wbr>要配慮個人情報は、<wbr>法令に<wbr>基づく<wbr>場合を<wbr>除き、<wbr>あらかじめご本人の<wbr>同意を<wbr>得たうえで<wbr>取得し、<wbr>支援に<wbr>必要な<wbr>範囲でのみ<wbr>利用します。</p>
+<p style="margin:0">障がいや<wbr>病<span style="white-space:nowrap">歴、</span><wbr>心身の<wbr>状態などの<wbr>要配慮個人情報<span style="white-space:nowrap">は、</span><wbr>法令に<wbr>基づく<wbr>場合を<wbr>除<span style="white-space:nowrap">き、</span><wbr>あらかじめご本人の<wbr>同意を<wbr>得たうえで<wbr>取得<span style="white-space:nowrap">し、</span><wbr>支援に<wbr>必要な<wbr>範囲でのみ<wbr>利用しま<span style="white-space:nowrap">す。</span></p>
 </section>
 <section style="padding:24px 0;border-bottom:1px solid #E6E6E6">
 <h2 style="margin:0 0 10px;font-size:22px;line-height:1.5;font-weight:900">5. <wbr>第三者への<wbr>提供</h2>
-<p style="margin:0">当社は、<wbr>次の<wbr>場合を<wbr>除き、<wbr>ご本人の<wbr>同意なく<wbr>個人情報を<wbr>第三者に<wbr>提供しません。</p>
-<ul style="margin:10px 0 0;padding-left:1.4em"><li style="padding:3px 0">法令に<wbr>基づく場合</li><li style="padding:3px 0">人の<wbr>生命、<wbr>身体または<wbr>財産の<wbr>保護の<wbr>ために<wbr>必要で、<wbr>ご本人の<wbr>同意を<wbr>得る<wbr>ことが<wbr>困難な場合</li><li style="padding:3px 0">行政機関などが<wbr>法令の<wbr>定める<wbr>事務を<wbr>行うことに<wbr>協力する<wbr>必要が<wbr>ある場合</li></ul>
+<p style="margin:0">当社<span style="white-space:nowrap">は、</span><wbr>次の<wbr>場合を<wbr>除<span style="white-space:nowrap">き、</span><wbr>ご本人の<wbr>同意なく<wbr>個人情報を<wbr>第三者に<wbr>提供しませ<span style="white-space:nowrap">ん。</span></p>
+<ul style="margin:10px 0 0;padding-left:1.4em"><li style="padding:3px 0">法令に<wbr>基づく場合</li><li style="padding:3px 0">人の<wbr>生<span style="white-space:nowrap">命、</span><wbr>身体または<wbr>財産の<wbr>保護の<wbr>ために<wbr>必要<span style="white-space:nowrap">で、</span><wbr>ご本人の<wbr>同意を<wbr>得る<wbr>ことが<wbr>困難な場合</li><li style="padding:3px 0">行政機関などが<wbr>法令の<wbr>定める<wbr>事務を<wbr>行うことに<wbr>協力する<wbr>必要が<wbr>ある場合</li></ul>
 </section>
 <section style="padding:24px 0;border-bottom:1px solid #E6E6E6">
 <h2 style="margin:0 0 10px;font-size:22px;line-height:1.5;font-weight:900">6. <wbr>安全管理</h2>
-<p style="margin:0">当社は、<wbr>個人情報の<wbr>漏えい、<wbr>滅失、<wbr>き損を<wbr>防ぐ<wbr>ため、<wbr>書類の<wbr>施錠保管、<wbr>パソコン等への<wbr>アクセス制限、<wbr>職員への<wbr>教育など、<wbr>必要かつ<wbr>適切な<wbr>安全管理措置を<wbr>講じます。<wbr>職員には<wbr>在職中・退職後を<wbr>問わず<wbr>守秘義務を<wbr>課しています。</p>
+<p style="margin:0">当社<span style="white-space:nowrap">は、</span><wbr>個人情報の<wbr>漏え<span style="white-space:nowrap">い、</span><wbr>滅<span style="white-space:nowrap">失、</span><wbr>き損を<wbr>防ぐ<wbr>た<span style="white-space:nowrap">め、</span><wbr>書類の<wbr>施錠保<span style="white-space:nowrap">管、</span><wbr>パソコン等への<wbr>アクセス制<span style="white-space:nowrap">限、</span><wbr>職員への<wbr>教育な<span style="white-space:nowrap">ど、</span><wbr>必要かつ<wbr>適切な<wbr>安全管理措置を<wbr>講じま<span style="white-space:nowrap">す。</span><wbr>職員には<wbr>在職中・退職後を<wbr>問わず<wbr>守秘義務を<wbr>課していま<span style="white-space:nowrap">す。</span></p>
 </section>
 <section style="padding:24px 0;border-bottom:1px solid #E6E6E6">
 <h2 style="margin:0 0 10px;font-size:22px;line-height:1.5;font-weight:900">7. <wbr>業務の<wbr>委託</h2>
-<p style="margin:0">個人情報の<wbr>取り扱いを<wbr>外部に<wbr>委託する<wbr>場合は、<wbr>委託先を<wbr>適切に<wbr>選び、<wbr>必要な<wbr>監督を<wbr>行います。</p>
+<p style="margin:0">個人情報の<wbr>取り扱いを<wbr>外部に<wbr>委託する<wbr>場合<span style="white-space:nowrap">は、</span><wbr>委託先を<wbr>適切に<wbr>選<span style="white-space:nowrap">び、</span><wbr>必要な<wbr>監督を<wbr>行いま<span style="white-space:nowrap">す。</span></p>
 </section>
 <section style="padding:24px 0;border-bottom:1px solid #E6E6E6">
 <h2 style="margin:0 0 10px;font-size:22px;line-height:1.5;font-weight:900">8. <wbr>開示<wbr>・<wbr>訂正<wbr>・<wbr>利用停止等</h2>
-<p style="margin:0">ご本人または<wbr>その<wbr>代理人から、<wbr>個人情報の<wbr>開示<wbr>・<wbr>訂正<wbr>・<wbr>追加<wbr>・<wbr>削除<wbr>・<wbr>利用停止などの<wbr>ご請求が<wbr>あった<wbr>場合は、<wbr>ご本人である<wbr>ことを<wbr>確認したうえで、<wbr>法令に<wbr>従い<wbr>速やかに<wbr>対応します。<wbr>下記の<wbr>窓口まで<wbr>ご連絡ください。</p>
+<p style="margin:0">ご本人または<wbr>その<wbr>代理人か<span style="white-space:nowrap">ら、</span><wbr>個人情報の<wbr>開示<wbr>・<wbr>訂正<wbr>・<wbr>追加<wbr>・<wbr>削除<wbr>・<wbr>利用停止などの<wbr>ご請求が<wbr>あった<wbr>場合<span style="white-space:nowrap">は、</span><wbr>ご本人である<wbr>ことを<wbr>確認したうえ<span style="white-space:nowrap">で、</span><wbr>法令に<wbr>従い<wbr>速やかに<wbr>対応しま<span style="white-space:nowrap">す。</span><wbr>下記の<wbr>窓口まで<wbr>ご連絡くださ<span style="white-space:nowrap">い。</span></p>
 </section>
 <section style="padding:24px 0;border-bottom:1px solid #E6E6E6">
 <h2 style="margin:0 0 10px;font-size:22px;line-height:1.5;font-weight:900">9. <wbr>改定</h2>
-<p style="margin:0">本方針の<wbr>内容は、<wbr>法令の<wbr>改正などに<wbr>応じて<wbr>見直し、<wbr>変更する<wbr>ことがあります。<wbr>変更後の<wbr>内容は<wbr>本ページに<wbr>掲載した<wbr>時点から<wbr>効力を<wbr>生じます。</p>
+<p style="margin:0">本方針の<wbr>内容<span style="white-space:nowrap">は、</span><wbr>法令の<wbr>改正などに<wbr>応じて<wbr>見直<span style="white-space:nowrap">し、</span><wbr>変更する<wbr>ことがありま<span style="white-space:nowrap">す。</span><wbr>変更後の<wbr>内容は<wbr>本ページに<wbr>掲載した<wbr>時点から<wbr>効力を<wbr>生じま<span style="white-space:nowrap">す。</span></p>
 </section>
 <section style="padding:28px 0 0">
 <h2 style="margin:0 0 12px;font-size:22px;line-height:1.5;font-weight:900">10. <wbr>お問い合わせ窓口</h2>
 <div style="background:#FFFFFF;border-radius:10px;padding:22px 26px">
 <p style="margin:0 0 4px;font-weight:900;font-size:18px">株式会社SHINZENBI&amp;Co.</p>
 <p style="margin:0">障がい者<wbr>グループホーム<wbr> <wbr>いろどりの里 <wbr>個人情報お問い合わせ窓口</p>
-<p style="margin:0">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr>（オフィス）</p>
-<p style="margin:0">電話：<span style="white-space:nowrap">090-6666-1526</span>（担当：林）</p>
+<p style="margin:0">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr><span style="white-space:nowrap">（オフィス）</span></p>
+<p style="margin:0">電話：<span style="white-space:nowrap">090-6666-1526</span><span style="white-space:nowrap">（担当：林）</span></p>
 <p style="margin:0;overflow-wrap:anywhere">メール：info@shinzenbi.co.jp</p>
 </div>
 <p style="margin:24px 0 0;text-align:right">制定日：2026年11月24日</p>
@@ -155,7 +159,7 @@ br.sp{display:none}
 <div style="flex:1 1 360px;min-width:0">
 <p style="margin:0 0 2px;font-size:13px;color:#5C5C5C">運営会社</p>
 <p style="margin:0 0 4px;font-size:18px;font-weight:900">株式会社SHINZENBI&amp;Co.</p>
-<p style="margin:0">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr>（オフィス）</p>
+<p style="margin:0">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr><span style="white-space:nowrap">（オフィス）</span></p>
 <p style="margin:0">TEL 090-6666-1526 ／ MAIL info@shinzenbi.co.jp</p>
 </div>
 </div>

@@ -42,7 +42,7 @@ h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',se
 .cta2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .cta2 a{min-height:64px;font-size:18px;padding:0 14px;gap:10px;border-radius:10px}
 .cta2 a svg{flex:0 0 auto}
-@media(max-width:600px){.cta2{gap:10px}.cta2 a{min-height:60px;font-size:clamp(13px,3.6vw,15px);padding:0 8px;gap:3px;white-space:nowrap;letter-spacing:-.02em}.cta2 a svg{width:10px;height:10px}}
+@media(max-width:600px){.cta2{gap:10px}.cta2 a{min-height:60px;font-size:clamp(13px,calc(3.6 * var(--vw, 1vw)),15px);padding:0 8px;gap:3px;white-space:nowrap;letter-spacing:-.02em}.cta2 a svg{width:10px;height:10px}}
 @media(max-width:340px){.cta2{grid-template-columns:1fr}}
 </style>
 <style id="jp-wrap">
@@ -51,8 +51,12 @@ h1,h2,h3{text-wrap:balance}
 .mnav summary{white-space:nowrap}
 br.sp{display:none}
 @media(max-width:600px){br.sp{display:inline}}
-@media(max-width:600px){.eyebrow{display:none !important}.hsub{font-size:clamp(9.5px,2.75vw,12px) !important;white-space:nowrap}}
+@media(max-width:600px){.eyebrow{display:none !important}.hsub{font-size:clamp(9.5px,calc(2.75 * var(--vw, 1vw)),12px) !important;white-space:nowrap}}
 </style>
+<script>
+/* phones: lay out at 375px (iPhone 12 mini) and scale up uniformly, so every iPhone shows the same composition */
+(function(){var d=document.documentElement;function z(){var w=window.innerWidth;var f=(w>375&&w<600)?Math.min(w/375,1.2):1;d.style.zoom=f===1?'':String(f);if(f===1)d.style.removeProperty('--vw');else d.style.setProperty('--vw',(w/f/100)+'px')}z();window.addEventListener('resize',z);window.addEventListener('orientationchange',z)})();
+</script>
 <script>
 (function(){
  function lines(el){var r=document.createRange();r.selectNodeContents(el);var t=[];
@@ -92,11 +96,11 @@ br.sp{display:none}
 <div class="wrap" style="max-width:960px">
 <p style="margin:0 0 4px;font-size:15px;color:#5C5C5C"><a href="irodori.html" style="color:#5C5C5C">トップ</a> ／ <wbr>よくある質問</p>
 <h1 style="margin:0 0 14px;font-size:44px;line-height:1.3;font-weight:900">いろどりの里 <wbr>よくあるご質問</h1>
-<p style="margin:0 0 8px">いろどりの里は、<wbr>一人ひとりの<wbr>プライバシーや<wbr>生活スタイルを<wbr>尊重し、<wbr>自立を<wbr>目指す方を<wbr>サポートする<wbr>ワンルーム型の<wbr>障がい者<wbr>グループホームです。</p>
-<p style="margin:0 0 28px">一人<wbr>暮らしの<wbr>自由と、<wbr>支えてくれる<wbr>人が<wbr>いる<wbr>安心。<wbr>その<wbr>両方を<wbr>大切に<wbr>した<wbr>住環境を<wbr>ご提供いたします。</p>
-<p style="margin:0 0 12px;font-weight:700">知りたい<wbr>項目を<wbr>えらんでください<wbr>（全82問）</p>
+<p style="margin:0 0 8px">いろどりの里<span style="white-space:nowrap">は、</span><wbr>一人ひとりの<wbr>プライバシーや<wbr>生活スタイルを<wbr>尊重<span style="white-space:nowrap">し、</span><wbr>自立を<wbr>目指す方を<wbr>サポートする<wbr>ワンルーム型の<wbr>障がい者<wbr>グループホーム<wbr>で<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 28px">一人<wbr>暮らしの<wbr>自由<span style="white-space:nowrap">と、</span><wbr>支えてくれる<wbr>人が<wbr>いる<wbr>安<span style="white-space:nowrap">心。</span><wbr>その<wbr>両方を<wbr>大切に<wbr>した<wbr>住環境を<wbr>ご提供いたしま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 12px;font-weight:700">知りたい<wbr>項目を<wbr>えらんでください<wbr><span style="white-space:nowrap">（全82問）</span></p>
 <nav aria-label="質問のカテゴリ" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:10px"><a href="#faq-01" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">01</span>施設の<wbr>特徴について</a><a href="#faq-02" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">02</span>入居対象<wbr>・<wbr>入居条件について</a><a href="#faq-03" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">03</span>見学・入居手続きについて</a><a href="#faq-04" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">04</span>お部屋<wbr>・<wbr>家具<wbr>・<wbr>家電について</a><a href="#faq-05" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">05</span>引っ越し・<wbr>新生活の<wbr>準備について</a><a href="#faq-06" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">06</span>スタッフ・<wbr>生活支援について</a><a href="#faq-07" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">07</span>食事について</a><a href="#faq-08" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">08</span>医療・健康管理について</a><a href="#faq-09" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">09</span>外出・日常生活の<wbr>ルールについて</a><a href="#faq-10" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">10</span>就労・日中<wbr>活動について</a><a href="#faq-11" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">11</span>家賃<wbr>・<wbr>初期費用<wbr>・<wbr>月額費用について</a><a href="#faq-12" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">12</span>所在地・周辺環境について</a><a href="#faq-13" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">13</span>空室・<wbr>お問い合わせについて</a></nav>
-<p style="margin:16px 0 0;font-size:15px;color:#5C5C5C">質問を<wbr>クリックすると<wbr>答えが<wbr>開きます。</p>
+<p style="margin:16px 0 0;font-size:15px;color:#5C5C5C">質問を<wbr>クリックすると<wbr>答えが<wbr>開きま<span style="white-space:nowrap">す。</span></p>
 </div>
 </section>
 
@@ -105,44 +109,44 @@ br.sp{display:none}
 <h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">01</span>施設の<wbr>特徴に<wbr>ついて</h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">いろどりの里は<wbr>どのような<wbr>施設ですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">いろどりの里は<wbr>どのような<wbr>施設です<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">大阪市旭区太子橋に<wbr>ある、<wbr>ワンルーム型の<wbr>障がい者グループホーム<wbr>（共同生活援助<span style="white-space:nowrap">）で</span>す。</p>
-<p style="margin:0 0 8px;">入居者様お一人に<wbr>つき一部屋を<wbr>ご用意し、<wbr>プライバシーに<wbr>十分配慮しながら、<wbr>食事や<wbr>日常生活に<wbr>関する<wbr>相談、<wbr>自立に<wbr>向けた<wbr>生活支援などを<wbr>行います。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">大阪市旭区太子橋に<wbr>あ<span style="white-space:nowrap">る、</span><wbr>ワンルーム型の<wbr>障がい者グループホーム<wbr><span style="white-space:nowrap">（共同生活援助）で</span><span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">入居者様お一人に<wbr>つき一部屋を<wbr>ご用意<span style="white-space:nowrap">し、</span><wbr>プライバシーに<wbr>十分配慮しなが<span style="white-space:nowrap">ら、</span><wbr>食事や<wbr>日常生活に<wbr>関する<wbr>相<span style="white-space:nowrap">談、</span><wbr>自立に<wbr>向けた<wbr>生活支援などを<wbr>行いま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">一般的な<wbr>グループホームとは<wbr>何が<wbr>違いますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">一般的な<wbr>グループホームとは<wbr>何が<wbr>違います<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">いろどりの里では、<wbr>一人ひとりが<wbr>自分の<wbr>お部屋で<wbr>生活できる<wbr>ワンルーム型の<wbr>住環境を<wbr>採用しています。</p>
-<p style="margin:0 0 8px;">他の<wbr>入居者様との<wbr>適度な<wbr>距離を<wbr>保ちながら、<wbr>ご自身の<wbr>生活リズムや<wbr>プライベートな<wbr>時間を<wbr>大切に<wbr>する<wbr>ことができます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">いろどりの里で<span style="white-space:nowrap">は、</span><wbr>一人ひとりが<wbr>自分の<wbr>お部屋で<wbr>生活できる<wbr>ワンルーム型の<wbr>住環境を<wbr>採用していま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">他の<wbr>入居者様との<wbr>適度な<wbr>距離を<wbr>保ちなが<span style="white-space:nowrap">ら、</span><wbr>ご自身の<wbr>生活リズムや<wbr>プライベートな<wbr>時間を<wbr>大切に<wbr>する<wbr>ことができま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">いろどりの里には<wbr>どのような<wbr>特徴が<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">いろどりの里には<wbr>どのような<wbr>特徴が<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">主に<wbr>以下の<wbr>4つの<wbr>サポートを<wbr>ご用意<wbr>しております。</p>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">主に<wbr>以下の<wbr>4つの<wbr>サポートを<wbr>ご用意<wbr>しておりま<span style="white-space:nowrap">す。</span></p>
 <ul style="margin:4px 0 10px;padding-left:1.6em"><li style="padding:2px 0">1人1部屋の<wbr>ワンルームタイプ</li><li style="padding:2px 0">基本的な<wbr>家具・家電の<wbr>無料プレゼント</li><li style="padding:2px 0">入居時の<wbr>引っ越し作業サポート</li><li style="padding:2px 0">障がい者福祉経験の<wbr>ある<wbr>介護スタッフに<wbr>よる生活支援</li></ul>
-<p style="margin:0 0 8px;">新生活を<wbr>始める<wbr>際の<wbr>経済的・身体的な<wbr>負担を<wbr>軽減し、<wbr>安心して<wbr>生活を<wbr>スタートできる<wbr>環境づくりを<wbr>大切に<wbr>しています。</p></div>
+<p style="margin:0 0 8px;">新生活を<wbr>始める<wbr>際の<wbr>経済的・身体的な<wbr>負担を<wbr>軽減<span style="white-space:nowrap">し、</span><wbr>安心して<wbr>生活を<wbr>スタートできる<wbr>環境づくりを<wbr>大切に<wbr>していま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">グループホームに<wbr>入居する<wbr>目的は<wbr>何ですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">グループホームに<wbr>入居する<wbr>目的は<wbr>何です<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">必要な<wbr>支援を<wbr>受けながら、<wbr>地域の<wbr>中で<wbr>自分らしく<wbr>生活し、<wbr>自立に<wbr>向けた<wbr>力を<wbr>身に<wbr>つけていただく<wbr>ことを<wbr>目的と<wbr>しています。</p>
-<p style="margin:0 0 8px;">ご本人が<wbr>できる<wbr>ことを<wbr>大切に<wbr>しながら、<wbr>苦手な<wbr>ことや<wbr>難しい<wbr>ことに<wbr>ついて<wbr>サポート<wbr>いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">必要な<wbr>支援を<wbr>受けなが<span style="white-space:nowrap">ら、</span><wbr>地域の<wbr>中で<wbr>自分らしく<wbr>生活<span style="white-space:nowrap">し、</span><wbr>自立に<wbr>向けた<wbr>力を<wbr>身に<wbr>つけていただく<wbr>ことを<wbr>目的と<wbr>していま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">ご本人が<wbr>できる<wbr>ことを<wbr>大切に<wbr>しなが<span style="white-space:nowrap">ら、</span><wbr>苦手な<wbr>ことや<wbr>難しい<wbr>ことに<wbr>ついて<wbr>サポート<wbr>いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">何部屋ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">何部屋あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">現在10部屋を<wbr>ご用意しており、<wbr>さらに<wbr>近隣エリアで<wbr>10部屋の<wbr>追加を<wbr>計画しております。</p>
-<p style="margin:0 0 8px;">最新の<wbr>空室状況に<wbr>ついては、<wbr>お気軽に<wbr>お問い合わせ<wbr>ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">現在10部屋を<wbr>ご用意してお<span style="white-space:nowrap">り、</span><wbr>さらに<wbr>近隣エリアで<wbr>10部屋の<wbr>追加を<wbr>計画しておりま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">最新の<wbr>空室状況に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>お気軽に<wbr>お問い合わせ<wbr>くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 </div>
@@ -153,86 +157,86 @@ br.sp{display:none}
 <h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">02</span>入居対象<wbr>・<wbr>入居条件に<wbr>ついて</h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">どのような<wbr>方が<wbr>入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">どのような<wbr>方が<wbr>入居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">障がいの<wbr>ある<wbr>方で、<wbr>日常生活上の<wbr>援助を<wbr>受けながら<wbr>生活する<wbr>ことができ、<wbr>一定程度の<wbr>自活能力が<wbr>あり、<wbr>共同生活を<wbr>送ることに<wbr>支障が<wbr>ない<wbr>方が<wbr>対象と<wbr>なります。</p>
-<p style="margin:0 0 8px;">具体的な<wbr>受け入れに<wbr>ついては、<wbr>ご本人の<wbr>生活状況や<wbr>必要な<wbr>支援内容を<wbr>確認したうえで<wbr>判断いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">障がいの<wbr>ある<wbr>方<span style="white-space:nowrap">で、</span><wbr>日常生活上の<wbr>援助を<wbr>受けながら<wbr>生活する<wbr>ことがで<span style="white-space:nowrap">き、</span><wbr>一定程度の<wbr>自活能力が<wbr>あ<span style="white-space:nowrap">り、</span><wbr>共同生活を<wbr>送ることに<wbr>支障が<wbr>ない<wbr>方が<wbr>対象と<wbr>なりま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">具体的な<wbr>受け入れに<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>ご本人の<wbr>生活状況や<wbr>必要な<wbr>支援内容を<wbr>確認したうえで<wbr>判断いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">年齢制限は<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">年齢制限は<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">原則と<wbr>して<wbr>18歳以上で、<wbr>障がい福祉サービスの<wbr>共同生活援助を<wbr>利用できる<wbr>方が<wbr>対象と<wbr>なります。</p>
-<p style="margin:0 0 8px;">詳しい<wbr>条件に<wbr>ついては<wbr>個別に<wbr>ご相談ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">原則と<wbr>して<wbr>18歳以上<span style="white-space:nowrap">で、</span><wbr>障がい福祉サービスの<wbr>共同生活援助を<wbr>利用できる<wbr>方が<wbr>対象と<wbr>なりま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">詳しい<wbr>条件に<wbr>ついては<wbr>個別に<wbr>ご相談くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">精神障がい・知的障がい・発達障がいが<wbr>あっても<wbr>入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">精神障がい・知的障がい・発達障がいが<wbr>あっても<wbr>入居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">障がいの<wbr>種別や<wbr>程度、<wbr>ご本人の<wbr>生活状況、<wbr>必要な<wbr>支援内容などを<wbr>確認したうえで、<wbr>入居の<wbr>ご相談を<wbr>承ります。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">障がいの<wbr>種別や<wbr>程<span style="white-space:nowrap">度、</span><wbr>ご本人の<wbr>生活状<span style="white-space:nowrap">況、</span><wbr>必要な<wbr>支援内容などを<wbr>確認したうえ<span style="white-space:nowrap">で、</span><wbr>入居の<wbr>ご相談を<wbr>承りま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">障害者手帳を<wbr>持っていなくても<wbr>入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">障害者手帳を<wbr>持っていなくても<wbr>入居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">障害者手帳を<wbr>お持ちでない<wbr>場合でも、<wbr>自治体から<wbr>共同生活援助の<wbr>支給決定を<wbr>受けられる<wbr>場合が<wbr>あります。</p>
-<p style="margin:0 0 8px;">まずは<wbr>お気軽に<wbr>ご相談ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">障害者手帳を<wbr>お持ちでない<wbr>場合で<span style="white-space:nowrap">も、</span><wbr>自治体から<wbr>共同生活援助の<wbr>支給決定を<wbr>受けられる<wbr>場合が<wbr>ありま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">まずは<wbr>お気軽に<wbr>ご相談くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">障害福祉<wbr>サービス<wbr>受給者証を<wbr>持っていなくても<wbr>相談できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">障害福祉<wbr>サービス<wbr>受給者証を<wbr>持っていなくても<wbr>相談できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">はい。<wbr>受給者証を<wbr>お持ちでない<wbr>方や、<wbr>現在申請中の<wbr>方も<wbr>ご相談<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">は<span style="white-space:nowrap">い。</span><wbr>受給者証を<wbr>お持ちでない<wbr>方<span style="white-space:nowrap">や、</span><wbr>現在申請中の<wbr>方も<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">障害支援区分が<wbr>なくても<wbr>入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">障害支援区分が<wbr>なくても<wbr>入居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご本人の<wbr>状況や<wbr>利用する<wbr>支援内容に<wbr>よって、<wbr>必要な<wbr>手続きが<wbr>異なります。<wbr>障害支援区分の<wbr>認定を<wbr>受けていない<wbr>方も、<wbr>まずは<wbr>ご相談ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご本人の<wbr>状況や<wbr>利用する<wbr>支援内容に<wbr>よっ<span style="white-space:nowrap">て、</span><wbr>必要な<wbr>手続きが<wbr>異なりま<span style="white-space:nowrap">す。</span><wbr>障害支援区分の<wbr>認定を<wbr>受けていない<wbr>方<span style="white-space:nowrap">も、</span><wbr>まずは<wbr>ご相談くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">生活保護を<wbr>受給していても<wbr>入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">生活保護を<wbr>受給していても<wbr>入居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">生活保護を<wbr>受給されている<wbr>方も<wbr>ご相談<wbr>いただけます。</p>
-<p style="margin:0 0 8px;">住宅扶助や<wbr>生活扶助、<wbr>家賃補助の<wbr>適用状況などを<wbr>確認しながら、<wbr>入居に<wbr>向けた<wbr>手続きを<wbr>進めます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">生活保護を<wbr>受給されている<wbr>方も<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">住宅扶助や<wbr>生活扶<span style="white-space:nowrap">助、</span><wbr>家賃補助の<wbr>適用状況などを<wbr>確認しなが<span style="white-space:nowrap">ら、</span><wbr>入居に<wbr>向けた<wbr>手続きを<wbr>進めま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">障害年金を<wbr>受給している<wbr>場合でも<wbr>入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">障害年金を<wbr>受給している<wbr>場合でも<wbr>入居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">はい。<wbr>障害年金を<wbr>受給されている<wbr>方も<wbr>ご相談<wbr>いただけます。</p>
-<p style="margin:0 0 8px;">毎月の<wbr>収入や<wbr>生活費に<wbr>ついても、<wbr>入居前に<wbr>ご確認<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">は<span style="white-space:nowrap">い。</span><wbr>障害年金を<wbr>受給されている<wbr>方も<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">毎月の<wbr>収入や<wbr>生活費に<wbr>ついて<span style="white-space:nowrap">も、</span><wbr>入居前に<wbr>ご確認<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">初めて<wbr>親元を<wbr>離れて<wbr>生活するのですが、<wbr>大丈夫ですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">初めて<wbr>親元を<wbr>離れて<wbr>生活するのです<span style="white-space:nowrap">が、</span><wbr>大丈夫です<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">初めて<wbr>一人<wbr>暮らしに<wbr>近い<wbr>生活を<wbr>始める<wbr>方も<wbr>ご相談<wbr>いただけます。</p>
-<p style="margin:0 0 8px;">家具・家電の<wbr>準備や<wbr>引っ越し作業、<wbr>日常生活の<wbr>支援など、<wbr>新生活を<wbr>始める<wbr>ための<wbr>環境を<wbr>整えて<wbr>おります。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">初めて<wbr>一人<wbr>暮らしに<wbr>近い<wbr>生活を<wbr>始める<wbr>方も<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">家具・家電の<wbr>準備や<wbr>引っ越し作<span style="white-space:nowrap">業、</span><wbr>日常生活の<wbr>支援な<span style="white-space:nowrap">ど、</span><wbr>新生活を<wbr>始める<wbr>ための<wbr>環境を<wbr>整えて<wbr>おりま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">現在、<wbr>別の<wbr>グループホームに<wbr>入居していますが、<wbr>転居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">現<span style="white-space:nowrap">在、</span><wbr>別の<wbr>グループホームに<wbr>入居しています<span style="white-space:nowrap">が、</span><wbr>転居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">現在<wbr>利用されている<wbr>施設からの<wbr>転居に<wbr>ついても<wbr>ご相談<wbr>いただけます。<wbr>現在の<wbr>支援状況や<wbr>必要な<wbr>手続きなどを<wbr>確認しながら<wbr>進めます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">現在<wbr>利用されている<wbr>施設からの<wbr>転居に<wbr>ついても<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span><wbr>現在の<wbr>支援状況や<wbr>必要な<wbr>手続きなどを<wbr>確認しながら<wbr>進めま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">身元保証人や<wbr>家族が<wbr>いなくても<wbr>入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">身元保証人や<wbr>家族が<wbr>いなくても<wbr>入居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご家族や<wbr>身元保証人が<wbr>いらっしゃらない<wbr>場合に<wbr>ついても、<wbr>個別に<wbr>ご相談を<wbr>承ります。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご家族や<wbr>身元保証人が<wbr>いらっしゃらない<wbr>場合に<wbr>ついて<span style="white-space:nowrap">も、</span><wbr>個別に<wbr>ご相談を<wbr>承りま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 </div>
@@ -243,49 +247,49 @@ br.sp{display:none}
 <h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">03</span>見学・入居手続きに<wbr>ついて</h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">入居前に<wbr>施設を<wbr>見学できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">入居前に<wbr>施設を<wbr>見学できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">はい。<wbr>見学可能な<wbr>モデルルームを<wbr>ご用意<wbr>しております。</p>
-<p style="margin:0 0 8px;">実際の<wbr>お部屋や<wbr>設備、<wbr>生活環境を<wbr>ご確認<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">は<span style="white-space:nowrap">い。</span><wbr>見学可能な<wbr>モデルルームを<wbr>ご用意<wbr>しておりま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">実際の<wbr>お部屋や<wbr>設<span style="white-space:nowrap">備、</span><wbr>生活環境を<wbr>ご確認<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">見学だけでも<wbr>大丈夫ですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">見学だけでも<wbr>大丈夫です<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">もちろんです。</p>
-<p style="margin:0 0 8px;">入居を<wbr>決めていない<wbr>段階でも、<wbr>施設の<wbr>雰囲気や<wbr>支援内容を<wbr>ご確認いただく<wbr>ために、<wbr>お気軽に<wbr>ご見学ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">もちろんで<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">入居を<wbr>決めていない<wbr>段階で<span style="white-space:nowrap">も、</span><wbr>施設の<wbr>雰囲気や<wbr>支援内容を<wbr>ご確認いただく<wbr>ため<span style="white-space:nowrap">に、</span><wbr>お気軽に<wbr>ご見学くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家族や<wbr>相談支援専門員<wbr>だけでも<wbr>見学できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家族や<wbr>相談支援専門員<wbr>だけでも<wbr>見学できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご本人様<wbr>だけでなく、<wbr>ご家族、<wbr>相談支援専門員、<wbr>医療機関、<wbr>福祉関係者の<wbr>方からの<wbr>ご相談も<wbr>受け付けて<wbr>おります。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご本人様<wbr>だけでな<span style="white-space:nowrap">く、</span><wbr>ご家<span style="white-space:nowrap">族、</span><wbr>相談支援専門<span style="white-space:nowrap">員、</span><wbr>医療機<span style="white-space:nowrap">関、</span><wbr>福祉関係者の<wbr>方からの<wbr>ご相談も<wbr>受け付けて<wbr>おりま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">体験入居は<wbr>できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">体験入居は<wbr>できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">体験入居の<wbr>実施可否や<wbr>期間、<wbr>費用に<wbr>ついては、<wbr>直接お問い合わせ<wbr>ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">体験入居の<wbr>実施可否や<wbr>期<span style="white-space:nowrap">間、</span><wbr>費用に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>直接お問い合わせ<wbr>くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">入居までの<wbr>流れを<wbr>教えてください。</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">入居までの<wbr>流れを<wbr>教えてくださ<span style="white-space:nowrap">い。</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">基本的には<wbr>以下の<wbr>流れと<wbr>なります。</p>
-<ol style="margin:4px 0 10px;padding-left:1.6em"><li style="padding:4px 0"><b>相談</b>：まずは<wbr>お気軽に<wbr>お電話にてお問い合わせ<wbr>ください。</li><li style="padding:4px 0"><b>ご見学</b>：現地で<wbr>設備や<wbr>サービス内容の<wbr>ご説明を<wbr>します。<wbr>利用者様の<wbr>状態なども<wbr>お聞かせ<wbr>ください。</li><li style="padding:4px 0"><b>お申込み</b>：入居申込書に<wbr>ご記入<wbr>いただきます。</li><li style="padding:4px 0"><b>ご面談</b>：担当の<wbr>相談員が<wbr>利用者様の<wbr>ご自宅や<wbr>病院、<wbr>または<wbr>希望の<wbr>施設にてお身体の<wbr>状況を<wbr>お伺いします。</li><li style="padding:4px 0"><b>判定会議</b>：お身体の<wbr>状況などを<wbr>踏まえながら、<wbr>安全に<wbr>快適に<wbr>サポートが<wbr>できるかと<wbr>いう<wbr>観点から<wbr>判断<wbr>させていただきます。</li><li style="padding:4px 0"><b>ご入居</b>：契約書<wbr>・<wbr>重要事項説明書などを<wbr>ご説明<wbr>させていただきます。<wbr>新しい<wbr>生活の<wbr>スタートです。</li></ol></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">基本的には<wbr>以下の<wbr>流れと<wbr>なりま<span style="white-space:nowrap">す。</span></p>
+<ol style="margin:4px 0 10px;padding-left:1.6em"><li style="padding:4px 0"><b>相談</b>：まずは<wbr>お気軽に<wbr>お電話にてお問い合わせ<wbr>くださ<span style="white-space:nowrap">い。</span></li><li style="padding:4px 0"><b>ご見学</b>：現地で<wbr>設備や<wbr>サービス内容の<wbr>ご説明を<wbr>しま<span style="white-space:nowrap">す。</span><wbr>利用者様の<wbr>状態なども<wbr>お聞かせ<wbr>くださ<span style="white-space:nowrap">い。</span></li><li style="padding:4px 0"><b>お申込み</b>：入居申込書に<wbr>ご記入<wbr>いただきま<span style="white-space:nowrap">す。</span></li><li style="padding:4px 0"><b>ご面談</b>：担当の<wbr>相談員が<wbr>利用者様の<wbr>ご自宅や<wbr>病<span style="white-space:nowrap">院、</span><wbr>または<wbr>希望の<wbr>施設にてお身体の<wbr>状況を<wbr>お伺いしま<span style="white-space:nowrap">す。</span></li><li style="padding:4px 0"><b>判定会議</b>：お身体の<wbr>状況などを<wbr>踏まえなが<span style="white-space:nowrap">ら、</span><wbr>安全に<wbr>快適に<wbr>サポートが<wbr>できるかと<wbr>いう<wbr>観点から<wbr>判断<wbr>させていただきま<span style="white-space:nowrap">す。</span></li><li style="padding:4px 0"><b>ご入居</b>：契約書<wbr>・<wbr>重要事項説明書などを<wbr>ご説明<wbr>させていただきま<span style="white-space:nowrap">す。</span><wbr>新しい<wbr>生活の<wbr>スタートで<span style="white-space:nowrap">す。</span></li></ol></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">入居までに<wbr>どれくらいの<wbr>期間が<wbr>かかりますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">入居までに<wbr>どれくらいの<wbr>期間が<wbr>かかります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">空<wbr>室状況や<wbr>受給者証の<wbr>取得状況、<wbr>行政手続きなどに<wbr>よって<wbr>異なります。</p>
-<p style="margin:0 0 8px;">お急ぎの<wbr>場合も、<wbr>まずは<wbr>ご相談ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">空<wbr>室状況や<wbr>受給者証の<wbr>取得状<span style="white-space:nowrap">況、</span><wbr>行政手続きなどに<wbr>よって<wbr>異なりま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">お急ぎの<wbr>場合<span style="white-space:nowrap">も、</span><wbr>まずは<wbr>ご相談くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 </div>
@@ -296,55 +300,55 @@ br.sp{display:none}
 <h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">04</span>お部屋<wbr>・<wbr>家具<wbr>・<wbr>家電に<wbr>ついて</h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">お部屋は<wbr>完全個室ですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">お部屋は<wbr>完全個室です<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">はい。<wbr>お一人に<wbr>つき一部屋の<wbr>ワンルームタイプの<wbr>お部屋を<wbr>ご用意<wbr>しております。</p>
-<p style="margin:0 0 8px;">ご自身の<wbr>時間や<wbr>プライバシーを<wbr>大切に<wbr>しながら<wbr>生活<wbr>していただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">は<span style="white-space:nowrap">い。</span><wbr>お一人に<wbr>つき一部屋の<wbr>ワンルームタイプの<wbr>お部屋を<wbr>ご用意<wbr>しておりま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">ご自身の<wbr>時間や<wbr>プライバシーを<wbr>大切に<wbr>しながら<wbr>生活<wbr>していただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">共用スペースは<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">共用スペースは<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">はい。<wbr>個別の<wbr>居住スペースに<wbr>加えて、<wbr>共用スペースも<wbr>設けて<wbr>おります。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">は<span style="white-space:nowrap">い。</span><wbr>個別の<wbr>居住スペースに<wbr>加え<span style="white-space:nowrap">て、</span><wbr>共用スペースも<wbr>設けて<wbr>おりま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家具や<wbr>家電は<wbr>自分で<wbr>購入する<wbr>必要が<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家具や<wbr>家電は<wbr>自分で<wbr>購入する<wbr>必要が<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">新生活に<wbr>必要と<wbr>なる<wbr>基本的な<wbr>家具・家電に<wbr>ついては、<wbr>弊社から<wbr>無料で<wbr>プレゼント<wbr>いたします。</p>
-<p style="margin:0 0 8px;">家具や<wbr>家電の<wbr>購入に<wbr>かかる<wbr>初期負担を<wbr>抑え、<wbr>スムーズに<wbr>新生活を<wbr>始めていただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">新生活に<wbr>必要と<wbr>なる<wbr>基本的な<wbr>家具・家電に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>弊社から<wbr>無料で<wbr>プレゼント<wbr>いたしま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">家具や<wbr>家電の<wbr>購入に<wbr>かかる<wbr>初期負担を<wbr>抑<span style="white-space:nowrap">え、</span><wbr>スムーズに<wbr>新生活を<wbr>始めていただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">どのような<wbr>家具・家電が<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">どのような<wbr>家具・家電が<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">モデルルームには、<wbr>ベッド、<wbr>ソファ、<wbr>テーブル、<wbr>テレビ、<wbr>冷蔵庫、<wbr>電子レンジなどの<wbr>家具・家電を<wbr>ご用意<wbr>しております。</p>
-<p style="margin:0 0 8px;">実際の<wbr>お部屋に<wbr>設置される<wbr>設備や<wbr>提供品の<wbr>詳細に<wbr>ついては、<wbr>ご見学時に<wbr>ご確認<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">モデルルームに<span style="white-space:nowrap">は、</span><wbr>ベッ<span style="white-space:nowrap">ド、</span><wbr>ソフ<span style="white-space:nowrap">ァ、</span><wbr>テーブ<span style="white-space:nowrap">ル、</span><wbr>テレ<span style="white-space:nowrap">ビ、</span><wbr>冷蔵<span style="white-space:nowrap">庫、</span><wbr>電子レンジなどの<wbr>家具・家電を<wbr>ご用意<wbr>しておりま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">実際の<wbr>お部屋に<wbr>設置される<wbr>設備や<wbr>提供品の<wbr>詳細に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>ご見学時に<wbr>ご確認<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">自分の<wbr>家具や<wbr>家電を<wbr>持ち込めますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">自分の<wbr>家具や<wbr>家電を<wbr>持ち込めます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">お持ちの<wbr>家具や<wbr>家電を<wbr>使用したい<wbr>場合は、<wbr>お部屋の<wbr>広さや<wbr>安全面などを<wbr>確認したうえで<wbr>ご相談<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">お持ちの<wbr>家具や<wbr>家電を<wbr>使用したい<wbr>場合<span style="white-space:nowrap">は、</span><wbr>お部屋の<wbr>広さや<wbr>安全面などを<wbr>確認したうえで<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">お風呂<wbr>・トイレ・キッチンは<wbr>各部屋に<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">お風呂<wbr>・トイレ・キッチンは<wbr>各部屋に<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">各居室の<wbr>設備や<wbr>間取りに<wbr>ついては、<wbr>施設見学時に<wbr>実際の<wbr>お部屋を<wbr>ご確認<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">各居室の<wbr>設備や<wbr>間取りに<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>施設見学時に<wbr>実際の<wbr>お部屋を<wbr>ご確認<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">Wi-Fiや<wbr>インターネットは<wbr>利用できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">Wi-Fiや<wbr>インターネットは<wbr>利用できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">インターネット<wbr>設備や<wbr>利用条件に<wbr>ついては、<wbr>お問い合わせ<wbr>ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">インターネット<wbr>設備や<wbr>利用条件に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>お問い合わせ<wbr>くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 </div>
@@ -355,41 +359,41 @@ br.sp{display:none}
 <h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">05</span>引っ越し・<wbr>新生活の<wbr>準備に<wbr>ついて</h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">引っ越し作業を<wbr>手伝って<wbr>もらえますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">引っ越し作業を<wbr>手伝って<wbr>もらえます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">はい。<wbr>いろどりの里では、<wbr>入居時に<wbr>必要な<wbr>引っ越し作業を<wbr>弊社が<wbr>サポート<wbr>いたします。</p>
-<p style="margin:0 0 8px;">荷造りや<wbr>家具の<wbr>持ち出しなど、<wbr>人手が<wbr>必要な<wbr>作業に<wbr>ついても<wbr>お手伝<wbr>いいたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">は<span style="white-space:nowrap">い。</span><wbr>いろどりの里で<span style="white-space:nowrap">は、</span><wbr>入居時に<wbr>必要な<wbr>引っ越し作業を<wbr>弊社が<wbr>サポート<wbr>いたしま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">荷造りや<wbr>家具の<wbr>持ち出しな<span style="white-space:nowrap">ど、</span><wbr>人手が<wbr>必要な<wbr>作業に<wbr>ついても<wbr>お手伝<wbr>いいたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家族が<wbr>引っ越しを<wbr>手伝えない<wbr>場合でも<wbr>大丈夫ですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家族が<wbr>引っ越しを<wbr>手伝えない<wbr>場合でも<wbr>大丈夫です<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご家族に<wbr>よる<wbr>引っ越しの<wbr>サポートが<wbr>難しい<wbr>場合でも、<wbr>ご相談<wbr>いただけます。</p>
-<p style="margin:0 0 8px;">現在の<wbr>お住まいや<wbr>荷物の<wbr>量などを<wbr>確認しながら、<wbr>必要な<wbr>サポートを<wbr>ご案内いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご家族に<wbr>よる<wbr>引っ越しの<wbr>サポートが<wbr>難しい<wbr>場合で<span style="white-space:nowrap">も、</span><wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">現在の<wbr>お住まいや<wbr>荷物の<wbr>量などを<wbr>確認しなが<span style="white-space:nowrap">ら、</span><wbr>必要な<wbr>サポートを<wbr>ご案内いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">引っ越しの<wbr>費用は<wbr>かかりますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">引っ越しの<wbr>費用は<wbr>かかります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">弊社に<wbr>よる<wbr>引っ越しサポートを<wbr>ご用意<wbr>しております。<wbr>運搬距離や<wbr>荷物の<wbr>量、<wbr>外部業者の<wbr>利用などに<wbr>伴う<wbr>費用に<wbr>ついては、<wbr>事前に<wbr>ご相談ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">弊社に<wbr>よる<wbr>引っ越しサポートを<wbr>ご用意<wbr>しておりま<span style="white-space:nowrap">す。</span><wbr>運搬距離や<wbr>荷物の<wbr><span style="white-space:nowrap">量、</span><wbr>外部業者の<wbr>利用などに<wbr>伴う<wbr>費用に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>事前に<wbr>ご相談くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家具や<wbr>家電を<wbr>持っていなくても<wbr>入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家具や<wbr>家電を<wbr>持っていなくても<wbr>入居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">はい。<wbr>新生活に<wbr>必要な<wbr>基本的な<wbr>家具・家電を<wbr>無料で<wbr>プレゼント<wbr>しておりますので、<wbr>家具や<wbr>家電を<wbr>お持ちでない<wbr>方も<wbr>ご相談<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">は<span style="white-space:nowrap">い。</span><wbr>新生活に<wbr>必要な<wbr>基本的な<wbr>家具・家電を<wbr>無料で<wbr>プレゼント<wbr>しておりますの<span style="white-space:nowrap">で、</span><wbr>家具や<wbr>家電を<wbr>お持ちでない<wbr>方も<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">入居時に<wbr>自分で<wbr>準備する<wbr>ものは<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">入居時に<wbr>自分で<wbr>準備する<wbr>ものは<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">衣類、<wbr>洗面用品、<wbr>常用薬、<wbr>身分証明書など、<wbr>ご本人が<wbr>日常的に<wbr>使用される<wbr>ものを<wbr>ご準備<wbr>いただきます。</p>
-<p style="margin:0 0 8px;">詳しい<wbr>持ち物に<wbr>ついては、<wbr>ご入居前に<wbr>ご案内いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">衣<span style="white-space:nowrap">類、</span><wbr>洗面用<span style="white-space:nowrap">品、</span><wbr>常用<span style="white-space:nowrap">薬、</span><wbr>身分証明書な<span style="white-space:nowrap">ど、</span><wbr>ご本人が<wbr>日常的に<wbr>使用される<wbr>ものを<wbr>ご準備<wbr>いただきま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">詳しい<wbr>持ち物に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>ご入居前に<wbr>ご案内いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 </div>
@@ -400,62 +404,62 @@ br.sp{display:none}
 <h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">06</span>スタッフ・<wbr>生活支援に<wbr>ついて</h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">どのような<wbr>スタッフが<wbr>いますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">どのような<wbr>スタッフが<wbr>います<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">障がい者福祉の<wbr>経験が<wbr>ある<wbr>介護スタッフが<wbr>常在しております。</p>
-<p style="margin:0 0 8px;">入居者様一人<wbr>ひとりの<wbr>生活状況や<wbr>必要な<wbr>支援内容に<wbr>合わせた<wbr>サポートを<wbr>行います。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">障がい者福祉の<wbr>経験が<wbr>ある<wbr>介護スタッフが<wbr>常在しておりま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">入居者様一人<wbr>ひとりの<wbr>生活状況や<wbr>必要な<wbr>支援内容に<wbr>合わせた<wbr>サポートを<wbr>行いま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">スタッフは<wbr>24時間常駐<wbr>していますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">スタッフは<wbr>24時間常駐<wbr>しています<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">スタッフの<wbr>勤務時間、<wbr>夜間の<wbr>支援体制、<wbr>緊急時の<wbr>連絡方法に<wbr>ついては、<wbr>施設見学時や<wbr>ご入居前に<wbr>詳しく<wbr>ご説明いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">スタッフの<wbr>勤務時<span style="white-space:nowrap">間、</span><wbr>夜間の<wbr>支援体<span style="white-space:nowrap">制、</span><wbr>緊急時の<wbr>連絡方法に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>施設見学時や<wbr>ご入居前に<wbr>詳しく<wbr>ご説明いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">どのような<wbr>生活支援を<wbr>受けられますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">どのような<wbr>生活支援を<wbr>受けられます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご本人の<wbr>状況や<wbr>個別支援計画に<wbr>応じて、<wbr>食事に<wbr>関する<wbr>支援、<wbr>日常生活上の<wbr>相談、<wbr>生活習慣や<wbr>自立に<wbr>向けた<wbr>支援などを<wbr>行います。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご本人の<wbr>状況や<wbr>個別支援計画に<wbr>応じ<span style="white-space:nowrap">て、</span><wbr>食事に<wbr>関する<wbr>支<span style="white-space:nowrap">援、</span><wbr>日常生活上の<wbr>相<span style="white-space:nowrap">談、</span><wbr>生活習慣や<wbr>自立に<wbr>向けた<wbr>支援などを<wbr>行いま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">掃除や<wbr>洗濯が<wbr>苦手でも<wbr>入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">掃除や<wbr>洗濯が<wbr>苦手でも<wbr>入居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご自身で<wbr>できる<wbr>ことは、<wbr>ご自身で<wbr>行っていただく<wbr>ことを<wbr>基本と<wbr>しています。</p>
-<p style="margin:0 0 8px;">難しい<wbr>ことや<wbr>苦手な<wbr>ことに<wbr>ついては、<wbr>必要な<wbr>支援内容を<wbr>ご相談<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご自身で<wbr>できる<wbr>こと<span style="white-space:nowrap">は、</span><wbr>ご自身で<wbr>行っていただく<wbr>ことを<wbr>基本と<wbr>していま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">難しい<wbr>ことや<wbr>苦手な<wbr>ことに<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>必要な<wbr>支援内容を<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">生活リズムを<wbr>整える<wbr>ための<wbr>サポートは<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">生活リズムを<wbr>整える<wbr>ための<wbr>サポートは<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご本人の<wbr>生活状況や<wbr>希望に<wbr>合わせて、<wbr>日常生活の<wbr>習慣や<wbr>自立に<wbr>向けた<wbr>支援を<wbr>検討いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご本人の<wbr>生活状況や<wbr>希望に<wbr>合わせ<span style="white-space:nowrap">て、</span><wbr>日常生活の<wbr>習慣や<wbr>自立に<wbr>向けた<wbr>支援を<wbr>検討いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">金銭管理に<wbr>不安が<wbr>ありますが、<wbr>相談できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">金銭管理に<wbr>不安が<wbr>あります<span style="white-space:nowrap">が、</span><wbr>相談できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">はい。<wbr>日常生活に<wbr>おける<wbr>金銭管理や<wbr>毎月の<wbr>生活費に<wbr>ついて、<wbr>不安が<wbr>ある<wbr>場合は<wbr>ご相談ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">は<span style="white-space:nowrap">い。</span><wbr>日常生活に<wbr>おける<wbr>金銭管理や<wbr>毎月の<wbr>生活費に<wbr>つい<span style="white-space:nowrap">て、</span><wbr>不安が<wbr>ある<wbr>場合は<wbr>ご相談くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">人間<wbr>関係や<wbr>生活上の<wbr>悩みを<wbr>相談できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">人間<wbr>関係や<wbr>生活上の<wbr>悩みを<wbr>相談できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">はい。<wbr>生活上の<wbr>困りごと<wbr>や<wbr>人間関係、<wbr>将来の<wbr>生活に<wbr>関する<wbr>不安などに<wbr>ついて、<wbr>スタッフに<wbr>ご相談<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">は<span style="white-space:nowrap">い。</span><wbr>生活上の<wbr>困りごと<wbr>や<wbr>人間関<span style="white-space:nowrap">係、</span><wbr>将来の<wbr>生活に<wbr>関する<wbr>不安などに<wbr>つい<span style="white-space:nowrap">て、</span><wbr>スタッフに<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">一般的な<wbr>一人<wbr>暮らしを<wbr>目指す<wbr>ことは<wbr>できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">一般的な<wbr>一人<wbr>暮らしを<wbr>目指す<wbr>ことは<wbr>できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">いろどりの里では、<wbr>自立を<wbr>目指す方への<wbr>サポートを<wbr>大切に<wbr>しております。</p>
-<p style="margin:0 0 8px;">将来的に<wbr>一般住宅での<wbr>一人<wbr>暮らしを<wbr>希望される<wbr>場合も、<wbr>ご本人の<wbr>目標や<wbr>生活状況に<wbr>合わせて<wbr>ご相談<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">いろどりの里で<span style="white-space:nowrap">は、</span><wbr>自立を<wbr>目指す方への<wbr>サポートを<wbr>大切に<wbr>しておりま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">将来的に<wbr>一般住宅での<wbr>一人<wbr>暮らしを<wbr>希望される<wbr>場合<span style="white-space:nowrap">も、</span><wbr>ご本人の<wbr>目標や<wbr>生活状況に<wbr>合わせて<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 </div>
@@ -466,40 +470,40 @@ br.sp{display:none}
 <h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">07</span>食事に<wbr>ついて</h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">食事の<wbr>提供は<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">食事の<wbr>提供は<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">朝食・夕食を<wbr>ご利用<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">朝食・夕食を<wbr>ご利用<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">食事代は<wbr>いくらですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">食事代は<wbr>いくらです<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">以下の<wbr>料金と<wbr>なります。</p>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">以下の<wbr>料金と<wbr>なりま<span style="white-space:nowrap">す。</span></p>
 <ul style="margin:4px 0 10px;padding-left:1.6em"><li style="padding:2px 0">朝食：1食350円</li><li style="padding:2px 0">夕食：1食650円</li><li style="padding:2px 0">1日合計：1,000円</li></ul>
-<p style="margin:0 0 8px;">朝食・夕食を<wbr>各30日間<wbr>ご利用された<wbr>場合、<wbr>月額30,000円と<wbr>なります。</p></div>
+<p style="margin:0 0 8px;">朝食・夕食を<wbr>各30日間<wbr>ご利用された<wbr>場<span style="white-space:nowrap">合、</span><wbr>月額30,000円と<wbr>なりま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">昼食の<wbr>提供は<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">昼食の<wbr>提供は<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">昼食代は<wbr>基本の<wbr>月額費用には<wbr>含まれて<wbr>おりません。<wbr>昼食の<wbr>利用や<wbr>準備に<wbr>ついては、<wbr>ご本人の<wbr>生活スタイルに<wbr>応じて<wbr>ご相談ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">昼食代は<wbr>基本の<wbr>月額費用には<wbr>含まれて<wbr>おりませ<span style="white-space:nowrap">ん。</span><wbr>昼食の<wbr>利用や<wbr>準備に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>ご本人の<wbr>生活スタイルに<wbr>応じて<wbr>ご相談くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">食事を<wbr>利用せず、<wbr>自分で<wbr>準備する<wbr>ことは<wbr>できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">食事を<wbr>利用せ<span style="white-space:nowrap">ず、</span><wbr>自分で<wbr>準備する<wbr>ことは<wbr>できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">食事の<wbr>利用方法や<wbr>自炊、<wbr>外食などに<wbr>関する<wbr>ルールに<wbr>ついては、<wbr>ご入居前に<wbr>ご案内いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">食事の<wbr>利用方法や<wbr>自<span style="white-space:nowrap">炊、</span><wbr>外食などに<wbr>関する<wbr>ルールに<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>ご入居前に<wbr>ご案内いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">食物アレルギーや<wbr>食事制限が<wbr>ある<wbr>場合は<wbr>対応できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">食物アレルギーや<wbr>食事制限が<wbr>ある<wbr>場合は<wbr>対応できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">アレルギーや<wbr>医師からの<wbr>食事制限が<wbr>ある<wbr>場合は、<wbr>事前に<wbr>お申し出ください。<wbr>対応可能な<wbr>範囲を<wbr>確認いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">アレルギーや<wbr>医師からの<wbr>食事制限が<wbr>ある<wbr>場合<span style="white-space:nowrap">は、</span><wbr>事前に<wbr>お申し出くださ<span style="white-space:nowrap">い。</span><wbr>対応可能な<wbr>範囲を<wbr>確認いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 </div>
@@ -510,46 +514,46 @@ br.sp{display:none}
 <h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">08</span>医療・健康管理に<wbr>ついて</h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">精神科や<wbr>心療内科に<wbr>通院していても<wbr>入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">精神科や<wbr>心療内科に<wbr>通院していても<wbr>入居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">通院中の<wbr>方も<wbr>ご相談<wbr>いただけます。</p>
-<p style="margin:0 0 8px;">現在の<wbr>健康状態や<wbr>通院状況、<wbr>必要な<wbr>支援内容などを<wbr>確認いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">通院中の<wbr>方も<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">現在の<wbr>健康状態や<wbr>通院状<span style="white-space:nowrap">況、</span><wbr>必要な<wbr>支援内容などを<wbr>確認いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">現在<wbr>通っている<wbr>病院を<wbr>変更する<wbr>必要は<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">現在<wbr>通っている<wbr>病院を<wbr>変更する<wbr>必要は<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">現在の<wbr>通院先や<wbr>ご本人の<wbr>希望、<wbr>医療上の<wbr>必要性などを<wbr>確認しながら、<wbr>今後の<wbr>通院に<wbr>ついて<wbr>ご相談<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">現在の<wbr>通院先や<wbr>ご本人の<wbr>希<span style="white-space:nowrap">望、</span><wbr>医療上の<wbr>必要性などを<wbr>確認しなが<span style="white-space:nowrap">ら、</span><wbr>今後の<wbr>通院に<wbr>ついて<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">お薬の<wbr>管理を<wbr>手伝って<wbr>もらえますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">お薬の<wbr>管理を<wbr>手伝って<wbr>もらえます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">服薬管理に<wbr>不安が<wbr>ある<wbr>場合は、<wbr>ご本人の<wbr>状況や<wbr>必要な<wbr>支援内容に<wbr>応じて<wbr>ご相談<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">服薬管理に<wbr>不安が<wbr>ある<wbr>場合<span style="white-space:nowrap">は、</span><wbr>ご本人の<wbr>状況や<wbr>必要な<wbr>支援内容に<wbr>応じて<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">通院時の<wbr>付き添いは<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">通院時の<wbr>付き添いは<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">通院時の<wbr>同行支援に<wbr>ついては、<wbr>ご本人の<wbr>状況や<wbr>必要な<wbr>支援内容を<wbr>確認したうえで、<wbr>個別に<wbr>ご相談<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">通院時の<wbr>同行支援に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>ご本人の<wbr>状況や<wbr>必要な<wbr>支援内容を<wbr>確認したうえ<span style="white-space:nowrap">で、</span><wbr>個別に<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">訪問看護を<wbr>利用できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">訪問看護を<wbr>利用できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">医療上の<wbr>必要性や<wbr>利用条件、<wbr>施設の<wbr>支援体制などを<wbr>確認したうえで<wbr>ご相談<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">医療上の<wbr>必要性や<wbr>利用条<span style="white-space:nowrap">件、</span><wbr>施設の<wbr>支援体制などを<wbr>確認したうえで<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">体調不良や<wbr>緊急時には<wbr>どのような<wbr>対応に<wbr>なりますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">体調不良や<wbr>緊急時には<wbr>どのような<wbr>対応に<wbr>なります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">体調不良時や<wbr>緊急時の<wbr>対応方法、<wbr>連絡体制に<wbr>ついては、<wbr>ご入居前に<wbr>ご説明いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">体調不良時や<wbr>緊急時の<wbr>対応方<span style="white-space:nowrap">法、</span><wbr>連絡体制に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>ご入居前に<wbr>ご説明いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 </div>
@@ -560,46 +564,46 @@ br.sp{display:none}
 <h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">09</span>外出・日常生活の<wbr>ルールに<wbr>ついて</h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">自由に<wbr>外出できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">自由に<wbr>外出できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご本人の<wbr>意思や<wbr>生活スタイルを<wbr>尊重しながら、<wbr>安全面にも<wbr>配慮した<wbr>生活を<wbr>支援いたします。</p>
-<p style="margin:0 0 8px;">具体的な<wbr>外出時の<wbr>ルールに<wbr>ついては、<wbr>ご入居前に<wbr>ご説明いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご本人の<wbr>意思や<wbr>生活スタイルを<wbr>尊重しなが<span style="white-space:nowrap">ら、</span><wbr>安全面にも<wbr>配慮した<wbr>生活を<wbr>支援いたしま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">具体的な<wbr>外出時の<wbr>ルールに<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>ご入居前に<wbr>ご説明いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">門限は<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">門限は<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">門限や<wbr>帰宅時の<wbr>連絡などに<wbr>関する<wbr>ルールに<wbr>ついては、<wbr>施設見学時や<wbr>ご入居前に<wbr>ご確認<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">門限や<wbr>帰宅時の<wbr>連絡などに<wbr>関する<wbr>ルールに<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>施設見学時や<wbr>ご入居前に<wbr>ご確認<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">外泊や<wbr>実家への<wbr>帰省は<wbr>できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">外泊や<wbr>実家への<wbr>帰省は<wbr>できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">外泊や<wbr>帰省を<wbr>希望される<wbr>場合は、<wbr>事前に<wbr>ご相談ください。<wbr>必要な<wbr>連絡方法や<wbr>手続きに<wbr>ついて<wbr>ご案内いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">外泊や<wbr>帰省を<wbr>希望される<wbr>場合<span style="white-space:nowrap">は、</span><wbr>事前に<wbr>ご相談くださ<span style="white-space:nowrap">い。</span><wbr>必要な<wbr>連絡方法や<wbr>手続きに<wbr>ついて<wbr>ご案内いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家族や<wbr>友人を<wbr>部屋に<wbr>招く<wbr>ことは<wbr>できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家族や<wbr>友人を<wbr>部屋に<wbr>招く<wbr>ことは<wbr>できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">来訪者に<wbr>関する<wbr>ルールに<wbr>ついては、<wbr>安全管理や<wbr>他の<wbr>入居者様への<wbr>配慮などを<wbr>踏まえて、<wbr>ご入居前に<wbr>ご説明いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">来訪者に<wbr>関する<wbr>ルールに<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>安全管理や<wbr>他の<wbr>入居者様への<wbr>配慮などを<wbr>踏まえ<span style="white-space:nowrap">て、</span><wbr>ご入居前に<wbr>ご説明いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">ペットを<wbr>飼う<wbr>ことは<wbr>できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">ペットを<wbr>飼う<wbr>ことは<wbr>できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">建物の<wbr>管理規約や<wbr>施設の<wbr>運営ルールに<wbr>よって<wbr>異なりますので、<wbr>事前に<wbr>お問い合わせ<wbr>ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">建物の<wbr>管理規約や<wbr>施設の<wbr>運営ルールに<wbr>よって<wbr>異なりますの<span style="white-space:nowrap">で、</span><wbr>事前に<wbr>お問い合わせ<wbr>くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">喫<wbr>煙や<wbr>飲酒は<wbr>できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">喫<wbr>煙や<wbr>飲酒は<wbr>できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">建物の<wbr>管理規約、<wbr>安全面、<wbr>他の<wbr>入居者様への<wbr>配慮などを<wbr>踏まえた<wbr>ルールが<wbr>ございます。<wbr>詳しくは<wbr>ご入居前に<wbr>ご確認ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">建物の<wbr>管理規<span style="white-space:nowrap">約、</span><wbr>安全<span style="white-space:nowrap">面、</span><wbr>他の<wbr>入居者様への<wbr>配慮などを<wbr>踏まえた<wbr>ルールが<wbr>ございま<span style="white-space:nowrap">す。</span><wbr>詳しくは<wbr>ご入居前に<wbr>ご確認くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 </div>
@@ -610,32 +614,32 @@ br.sp{display:none}
 <h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">10</span>就労・日中<wbr>活動に<wbr>ついて</h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">現在働<wbr>いていなくても<wbr>入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">現在働<wbr>いていなくても<wbr>入居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">就労されていない<wbr>方も<wbr>ご相談<wbr>いただけます。</p>
-<p style="margin:0 0 8px;">ご本人の<wbr>体調や<wbr>生活状況、<wbr>今後の<wbr>希望などを<wbr>確認しながら、<wbr>必要な<wbr>支援を<wbr>検討いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">就労されていない<wbr>方も<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">ご本人の<wbr>体調や<wbr>生活状<span style="white-space:nowrap">況、</span><wbr>今後の<wbr>希望などを<wbr>確認しなが<span style="white-space:nowrap">ら、</span><wbr>必要な<wbr>支援を<wbr>検討いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">現在の<wbr>職場に<wbr>通いながら<wbr>生活できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">現在の<wbr>職場に<wbr>通いながら<wbr>生活できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">現在の<wbr>就労先や<wbr>生活リズムを<wbr>尊重しながら、<wbr>新しい<wbr>生活を<wbr>送っていただけるよう<wbr>支援いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">現在の<wbr>就労先や<wbr>生活リズムを<wbr>尊重しなが<span style="white-space:nowrap">ら、</span><wbr>新しい<wbr>生活を<wbr>送っていただけるよう<wbr>支援いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">就労継続支援A型<wbr>・B型を<wbr>利用しながら<wbr>入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">就労継続支援A型<wbr>・B型を<wbr>利用しながら<wbr>入居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">必要な<wbr>利用条件を<wbr>満たしていれば、<wbr>就労継続支援事業所などの<wbr>日中<wbr>活動先を<wbr>利用しながら<wbr>生活する<wbr>ことができます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">必要な<wbr>利用条件を<wbr>満たしていれ<span style="white-space:nowrap">ば、</span><wbr>就労継続支援事業所などの<wbr>日中<wbr>活動先を<wbr>利用しながら<wbr>生活する<wbr>ことができま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">日中<wbr>活動先や<wbr>就労先に<wbr>ついて<wbr>相談できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">日中<wbr>活動先や<wbr>就労先に<wbr>ついて<wbr>相談できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご本人の<wbr>希望に<wbr>応じて、<wbr>相談支援専門員や<wbr>関係機関と<wbr>連携しながら<wbr>ご相談<wbr>いただけます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">ご本人の<wbr>希望に<wbr>応じ<span style="white-space:nowrap">て、</span><wbr>相談支援専門員や<wbr>関係機関と<wbr>連携しながら<wbr>ご相談<wbr>いただけま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 </div>
@@ -646,84 +650,84 @@ br.sp{display:none}
 <h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">11</span>家賃<wbr>・<wbr>初期費用<wbr>・<wbr>月額費用に<wbr>ついて</h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家賃は<wbr>いくらですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家賃は<wbr>いくらです<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">月額40,000円です。</p>
-<p style="margin:0 0 8px;">特定障害者特別給付費に<wbr>よる<wbr>家賃補助10,000円が<wbr>適用される方は、<wbr>実質負担額が<wbr>月額30,000円と<wbr>なります。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">月額40,000円で<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">特定障害者特別給付費に<wbr>よる<wbr>家賃補助10,000円が<wbr>適用される方<span style="white-space:nowrap">は、</span><wbr>実質負担額が<wbr>月額30,000円と<wbr>なりま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">共益費・管理費は<wbr>いくらですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">共益費・管理費は<wbr>いくらです<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">共用部分の<wbr>維持管理費と<wbr>して、<wbr>月額10,000円と<wbr>なります。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">共用部分の<wbr>維持管理費と<wbr>し<span style="white-space:nowrap">て、</span><wbr>月額10,000円と<wbr>なりま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">毎月の<wbr>生活費は<wbr>どれくらい<wbr>かかりますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">毎月の<wbr>生活費は<wbr>どれくらい<wbr>かかります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">月額費用の<wbr>目安は<wbr>以下の<wbr>とおりです。</p>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">月額費用の<wbr>目安は<wbr>以下の<wbr>とおりで<span style="white-space:nowrap">す。</span></p>
 <div style="overflow-x:auto;margin:8px 0"><table style="border-collapse:collapse;min-width:100%;font-size:16px;background:#fff"><tbody>
 <tr><th style="padding:12px 16px;border-bottom:1px solid #E6E6E6;background:#FFF1E8;color:#B83700;text-align:left;white-space:nowrap">家賃</th><td style="padding:12px 16px;border-bottom:1px solid #E6E6E6;text-align:left"><b style="white-space:nowrap">月額 4万円</b><br>特定障害者特別給付費が<wbr>ある方は <b style="white-space:nowrap">月額 3万円</b></td></tr>
-<tr><th style="padding:12px 16px;border-bottom:1px solid #E6E6E6;background:#FFF1E8;color:#B83700;text-align:left;white-space:nowrap">食費（1日）</th><td style="padding:12px 16px;border-bottom:1px solid #E6E6E6;text-align:left"><b style="white-space:nowrap">朝 350円</b> ／ <b style="white-space:nowrap">夕 650円</b></td></tr>
+<tr><th style="padding:12px 16px;border-bottom:1px solid #E6E6E6;background:#FFF1E8;color:#B83700;text-align:left;white-space:nowrap">食費<wbr><span style="white-space:nowrap">（1日）</span></th><td style="padding:12px 16px;border-bottom:1px solid #E6E6E6;text-align:left"><b style="white-space:nowrap">朝 350円</b> ／ <b style="white-space:nowrap">夕 650円</b></td></tr>
 <tr><th style="padding:12px 16px;border-bottom:1px solid #E6E6E6;background:#FFF1E8;color:#B83700;text-align:left;white-space:nowrap;border-bottom:0">共益部分維持管理費</th><td style="padding:12px 16px;border-bottom:1px solid #E6E6E6;text-align:left;border-bottom:0"><b style="white-space:nowrap">月額 1万円</b></td></tr>
 </tbody></table></div>
-<p style="margin:0 0 8px;">ご負担額は<wbr>受給状況に<wbr>よって<wbr>変わります。<wbr>詳しくは<wbr>お問い合わせ<wbr>ください。</p></div>
+<p style="margin:0 0 8px;">ご負担額は<wbr>受給状況に<wbr>よって<wbr>変わりま<span style="white-space:nowrap">す。</span><wbr>詳しくは<wbr>お問い合わせ<wbr>くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">入居時に<wbr>敷金や<wbr>礼金は<wbr>必要ですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">入居時に<wbr>敷金や<wbr>礼金は<wbr>必要です<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">敷金・礼金などの<wbr>施設入居に<wbr>かかる<wbr>初期費用は<wbr>ございません。</p>
-<p style="margin:0 0 8px;">また、<wbr>基本的な<wbr>家具・家電の<wbr>無料プレゼントや<wbr>引っ越しサポートに<wbr>より、<wbr>新生活を<wbr>始める<wbr>際の<wbr>負担を<wbr>軽減しています。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">敷金・礼金などの<wbr>施設入居に<wbr>かかる<wbr>初期費用は<wbr>ございませ<span style="white-space:nowrap">ん。</span></p>
+<p style="margin:0 0 8px;">ま<span style="white-space:nowrap">た、</span><wbr>基本的な<wbr>家具・家電の<wbr>無料プレゼントや<wbr>引っ越しサポートに<wbr>よ<span style="white-space:nowrap">り、</span><wbr>新生活を<wbr>始める<wbr>際の<wbr>負担を<wbr>軽減していま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">水道光熱費は<wbr>家賃に<wbr>含まれていますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">水道光熱費は<wbr>家賃に<wbr>含まれています<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">水道光熱費に<wbr>ついては、<wbr>別途実費負担と<wbr>なります。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">水道光熱費に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>別途実費負担と<wbr>なりま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">日用品費や<wbr>その<wbr>他の<wbr>生活費は<wbr>かかりますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">日用品費や<wbr>その<wbr>他の<wbr>生活費は<wbr>かかります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">日用品費や<wbr>個人的な<wbr>生活費に<wbr>ついては、<wbr>実費負担と<wbr>なります。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">日用品費や<wbr>個人的な<wbr>生活費に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>実費負担と<wbr>なりま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家賃補助は<wbr>誰でも<wbr>受けられますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">家賃補助は<wbr>誰でも<wbr>受けられます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">特定障害者特別給付費は、<wbr>生活保護受給世帯や<wbr>市町村民税非課税世帯など、<wbr>所定の<wbr>条件を<wbr>満たす方が<wbr>対象と<wbr>なります。</p>
-<p style="margin:0 0 8px;">適用には<wbr>必要な<wbr>手続きが<wbr>ございます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">特定障害者特別給付費<span style="white-space:nowrap">は、</span><wbr>生活保護受給世帯や<wbr>市町村民税非課税世帯な<span style="white-space:nowrap">ど、</span><wbr>所定の<wbr>条件を<wbr>満たす方が<wbr>対象と<wbr>なりま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">適用には<wbr>必要な<wbr>手続きが<wbr>ございま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">障がい福祉サービスの<wbr>利用料は<wbr>別途必要ですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">障がい福祉サービスの<wbr>利用料は<wbr>別途必要です<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">障がい福祉サービスの<wbr>利用者負担額は、<wbr>所得などに<wbr>応じて<wbr>決定されます。</p>
-<p style="margin:0 0 8px;">生活保護受給世帯や<wbr>市町村民税非課税世帯<wbr>などでは、<wbr>原則と<wbr>して<wbr>利用者負担額が<wbr>0円と<wbr>なります。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">障がい福祉サービスの<wbr>利用者負担額<span style="white-space:nowrap">は、</span><wbr>所得などに<wbr>応じて<wbr>決定されま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">生活保護受給世帯や<wbr>市町村民税非課税世帯<wbr>などで<span style="white-space:nowrap">は、</span><wbr>原則と<wbr>して<wbr>利用者負担額が<wbr>0円と<wbr>なりま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">経済的に<wbr>余裕が<wbr>なくても<wbr>入居できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">経済的に<wbr>余裕が<wbr>なくても<wbr>入居できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">生活保護や<wbr>障害年金、<wbr>家賃補助などの<wbr>利用状況を<wbr>確認しながら、<wbr>毎月の<wbr>生活費や<wbr>入居に<wbr>関する<wbr>ご相談を<wbr>承ります。</p>
-<p style="margin:0 0 8px;">基本的な<wbr>家具・家電の<wbr>無料プレゼントや<wbr>引っ越しサポートも<wbr>ご用意<wbr>しておりますので、<wbr>まずは<wbr>お気軽に<wbr>ご相談ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">生活保護や<wbr>障害年<span style="white-space:nowrap">金、</span><wbr>家賃補助などの<wbr>利用状況を<wbr>確認しなが<span style="white-space:nowrap">ら、</span><wbr>毎月の<wbr>生活費や<wbr>入居に<wbr>関する<wbr>ご相談を<wbr>承りま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">基本的な<wbr>家具・家電の<wbr>無料プレゼントや<wbr>引っ越しサポートも<wbr>ご用意<wbr>しておりますの<span style="white-space:nowrap">で、</span><wbr>まずは<wbr>お気軽に<wbr>ご相談くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">退去時に<wbr>費用は<wbr>かかりますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">退去時に<wbr>費用は<wbr>かかります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">お部屋の<wbr>使用状況や<wbr>契約内容に<wbr>よって<wbr>異なります。<wbr>原状回復などに<wbr>関する<wbr>取り扱いに<wbr>ついては、<wbr>ご契約前に<wbr>ご説明いたします。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">お部屋の<wbr>使用状況や<wbr>契約内容に<wbr>よって<wbr>異なりま<span style="white-space:nowrap">す。</span><wbr>原状回復などに<wbr>関する<wbr>取り扱いに<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>ご契約前に<wbr>ご説明いたしま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 </div>
@@ -734,10 +738,10 @@ br.sp{display:none}
 <h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">12</span>所在地・周辺環境に<wbr>ついて</h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">いろどりの里は<wbr>どこに<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">いろどりの里は<wbr>どこに<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">大阪市旭区太子橋に<wbr>ございます。</p>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">大阪市旭区太子橋に<wbr>ございま<span style="white-space:nowrap">す。</span></p>
 <p style="margin:12px 0 2px;font-weight:700;color:#B83700">【施設所在地】</p>
 <p style="margin:0 0 8px;">〒535-0001</p>
 <p style="margin:0 0 8px;">大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span></p>
@@ -748,18 +752,18 @@ br.sp{display:none}
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">最寄り駅は<wbr>どこですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">最寄り駅は<wbr>どこです<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">大阪メトロ谷町線・<wbr>今里筋線<wbr>「太子橋今市駅<span style="white-space:nowrap">」が</span><wbr>最寄り駅と<wbr>なります。</p>
-<p style="margin:0 0 8px;">谷町線は<wbr>徒歩約5分、<wbr>今里筋線は<wbr>徒歩約7分の<wbr>立地で、<wbr>東淀川区や<wbr>鶴見区、<wbr>守口市方面への<wbr>アクセスにも<wbr>便利です。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">大阪メトロ谷町線・<wbr>今里筋線<wbr><span style="white-space:nowrap">「太子橋今市駅」が</span><wbr>最寄り駅と<wbr>なりま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;">谷町線は<wbr>徒歩約5<span style="white-space:nowrap">分、</span><wbr>今里筋線は<wbr>徒歩約7分の<wbr>立地<span style="white-space:nowrap">で、</span><wbr>東淀川区や<wbr>鶴見<span style="white-space:nowrap">区、</span><wbr>守口市方面への<wbr>アクセスにも<wbr>便利で<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">周辺には<wbr>どのような<wbr>商業施設が<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">周辺には<wbr>どのような<wbr>商業施設が<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">周辺には<wbr>スーパー、<wbr>コンビニエンスストア、<wbr>飲食店、<wbr>ドラッグストアなど、<wbr>日常生活に<wbr>必要な<wbr>施設が<wbr>ございます。</p>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">周辺には<wbr>スーパ<span style="white-space:nowrap">ー、</span><wbr>コンビニエンススト<span style="white-space:nowrap">ア、</span><wbr>飲食<span style="white-space:nowrap">店、</span><wbr>ドラッグストアな<span style="white-space:nowrap">ど、</span><wbr>日常生活に<wbr>必要な<wbr>施設が<wbr>ございま<span style="white-space:nowrap">す。</span></p>
 <p style="margin:12px 0 2px;font-weight:700;color:#B83700">【スーパー・<wbr>商業施設】</p>
 <ul style="margin:4px 0 10px;padding-left:1.6em"><li style="padding:2px 0">ライフ 旭大宮店</li><li style="padding:2px 0">今市商店街</li><li style="padding:2px 0">千林くらしエール館</li></ul>
 <p style="margin:12px 0 2px;font-weight:700;color:#B83700">【コンビニエンスストア】</p>
@@ -772,22 +776,22 @@ br.sp{display:none}
 <ul style="margin:4px 0 10px;padding-left:1.6em"><li style="padding:2px 0">旭今市太子橋郵便局　徒歩約5分</li><li style="padding:2px 0">りそな<wbr>銀行　徒歩約10分</li></ul>
 <p style="margin:12px 0 2px;font-weight:700;color:#B83700">【公園<wbr>・レジャー施設】</p>
 <ul style="margin:4px 0 10px;padding-left:1.6em"><li style="padding:2px 0">太子橋中公園</li><li style="padding:2px 0">淀川河川公園</li><li style="padding:2px 0">コナミスポーツクラブ守口</li></ul>
-<p style="margin:0 0 8px;">日常の<wbr>お買い物や<wbr>外食、<wbr>散歩などにも<wbr>便利な<wbr>住環境と<wbr>なって<wbr>おります。</p>
-<p style="margin:0 0 8px;font-size:15px;color:#5C5C5C">※徒歩時間は<wbr>目安です。</p></div>
+<p style="margin:0 0 8px;">日常の<wbr>お買い物や<wbr>外<span style="white-space:nowrap">食、</span><wbr>散歩などにも<wbr>便利な<wbr>住環境と<wbr>なって<wbr>おりま<span style="white-space:nowrap">す。</span></p>
+<p style="margin:0 0 8px;font-size:15px;color:#5C5C5C">※徒歩時間は<wbr>目安で<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">近くに<wbr>病院は<wbr>ありますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">近くに<wbr>病院は<wbr>あります<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">近隣には<wbr>関西医科大学総合医療<wbr>センターを<wbr>はじめ、<wbr>地域の<wbr>医療機関が<wbr>ございます。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">近隣には<wbr>関西医科大学総合医療<wbr>センターを<wbr>はじ<span style="white-space:nowrap">め、</span><wbr>地域の<wbr>医療機関が<wbr>ございま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">通勤や<wbr>通所に<wbr>便利な<wbr>立地ですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">通勤や<wbr>通所に<wbr>便利な<wbr>立地です<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">大阪メトロ谷町線・<wbr>今里筋線の<wbr>2路線が<wbr>利用できる<wbr>ため、<wbr>通勤・通所や<wbr>日常の<wbr>外出にも<wbr>便利な<wbr>立地と<wbr>なって<wbr>おります。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">大阪メトロ谷町線・<wbr>今里筋線の<wbr>2路線が<wbr>利用できる<wbr>た<span style="white-space:nowrap">め、</span><wbr>通勤・通所や<wbr>日常の<wbr>外出にも<wbr>便利な<wbr>立地と<wbr>なって<wbr>おりま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 </div>
@@ -798,36 +802,36 @@ br.sp{display:none}
 <h2 style="margin:0 0 20px;font-size:28px;line-height:1.4;font-weight:900;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap"><span style="color:#C93D00;font-size:22px">13</span>空室・<wbr>お問い合わせに<wbr>ついて</h2>
 <div style="display:flex;flex-direction:column;gap:12px">
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">現在、<wbr>入居者を<wbr>募集していますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">現<span style="white-space:nowrap">在、</span><wbr>入居者を<wbr>募集しています<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">最新の<wbr>入居者募集状況や<wbr>空室状況に<wbr>ついては、<wbr>お電話にてお問い合わせ<wbr>ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">最新の<wbr>入居者募集状況や<wbr>空室状況に<wbr>ついて<span style="white-space:nowrap">は、</span><wbr>お電話にてお問い合わせ<wbr>くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">満室の<wbr>場合でも<wbr>相談できますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">満室の<wbr>場合でも<wbr>相談できます<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">将来的な<wbr>入居を<wbr>ご検討されている<wbr>方も、<wbr>お気軽に<wbr>ご相談ください。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">将来的な<wbr>入居を<wbr>ご検討されている<wbr>方<span style="white-space:nowrap">も、</span><wbr>お気軽に<wbr>ご相談くださ<span style="white-space:nowrap">い。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">相談支援専門員や<wbr>医療機関からの<wbr>紹介は<wbr>受け付けていますか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">相談支援専門員や<wbr>医療機関からの<wbr>紹介は<wbr>受け付けています<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">はい。<wbr>相談支援事業所、<wbr>医療機関、<wbr>行政機関、<wbr>福祉施設など、<wbr>関係<wbr>機関の<wbr>方からの<wbr>お問い合わせや<wbr>ご紹介も<wbr>受け付けて<wbr>おります。</p></div>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">は<span style="white-space:nowrap">い。</span><wbr>相談支援事業<span style="white-space:nowrap">所、</span><wbr>医療機<span style="white-space:nowrap">関、</span><wbr>行政機<span style="white-space:nowrap">関、</span><wbr>福祉施設な<span style="white-space:nowrap">ど、</span><wbr>関係<wbr>機関の<wbr>方からの<wbr>お問い合わせや<wbr>ご紹介も<wbr>受け付けて<wbr>おりま<span style="white-space:nowrap">す。</span></p></div>
 </div>
 </details>
 <details class="qa">
-<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">入居に<wbr>ついて<wbr>相談したい<wbr>場合は、<wbr>どこに<wbr>連絡<wbr>すればよいですか？</span><span class="pm" aria-hidden="true"></span></summary>
+<summary><span class="mk" style="background:#FF5A00">Q</span><span style="flex:1;min-width:0">入居に<wbr>ついて<wbr>相談したい<wbr>場合<span style="white-space:nowrap">は、</span><wbr>どこに<wbr>連絡<wbr>すればよいです<span style="white-space:nowrap">か？</span></span><span class="pm" aria-hidden="true"></span></summary>
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
-<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">以下の<wbr>連絡先まで、<wbr>お気軽に<wbr>お問い合わせ<wbr>ください。</p>
+<div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">以下の<wbr>連絡先ま<span style="white-space:nowrap">で、</span><wbr>お気軽に<wbr>お問い合わせ<wbr>くださ<span style="white-space:nowrap">い。</span></p>
 <p style="margin:0 0 8px;">障がい者<wbr>グループホーム<wbr> <wbr>いろどりの里</p>
 <p style="margin:0 0 8px;">運営会社：株式会社SHINZENBI&amp;Co.</p>
 <p style="margin:0 0 8px;">電話番号：090-6666-1526</p>
 <p style="margin:0 0 8px;">担当：林</p>
-<p style="margin:0 0 8px;">所在地：〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr>（オフィス）</p></div>
+<p style="margin:0 0 8px;">所在地：〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr><span style="white-space:nowrap">（オフィス）</span></p></div>
 </div>
 </details>
 </div>
@@ -838,11 +842,11 @@ br.sp{display:none}
 <div class="wrap" style="display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 420px;min-width:0">
 <h2 style="margin:0 0 10px;font-size:34px;line-height:1.3;font-weight:900" class="fitn">ほかにも<wbr>気に<wbr>なる<wbr>ことは<br>お気軽に<wbr>ご相談ください</h2>
-<p style="margin:0">入居に<wbr>関する<wbr>ご相談や<wbr>施設見学など、<wbr>まずは<wbr>お気軽に<wbr>お問い合わせ<wbr>ください。</p>
+<p style="margin:0">入居に<wbr>関する<wbr>ご相談や<wbr>施設見学な<span style="white-space:nowrap">ど、</span><wbr>まずは<wbr>お気軽に<wbr>お問い合わせ<wbr>くださ<span style="white-space:nowrap">い。</span></p>
 </div>
 <div style="flex:1 1 340px;min-width:0;background:#fff;color:#141414;border-radius:12px;padding:28px 30px">
-<p style="margin:0;font-size:15px;color:#5C5C5C">お電話での<wbr>お問い合わせ<wbr>（担当：林）</p>
-<p style="margin:0;font-size:clamp(30px,4vw,40px);font-weight:900;white-space:nowrap;line-height:1.4"><a href="tel:09066661526" style="color:#C93D00;text-decoration:none">090-6666-1526</a></p>
+<p style="margin:0;font-size:15px;color:#5C5C5C">お電話での<wbr>お問い合わせ<wbr><span style="white-space:nowrap">（担当：林）</span></p>
+<p style="margin:0;font-size:clamp(30px,calc(4 * var(--vw, 1vw)),40px);font-weight:900;white-space:nowrap;line-height:1.4"><a href="tel:09066661526" style="color:#C93D00;text-decoration:none">090-6666-1526</a></p>
 <div style="margin-top:16px;padding-top:16px;border-top:1px dashed #E6E6E6">
 <p style="margin:0 0 8px;font-size:15px;color:#5C5C5C">メールでの<wbr>お問い合わせ</p>
 <a class="btn" href="mailto:info@shinzenbi.co.jp?subject=%E3%81%84%E3%82%8D%E3%81%A9%E3%82%8A%E3%81%AE%E9%87%8C%E3%81%B8%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで<wbr>問い合わせる</a>
@@ -858,7 +862,7 @@ br.sp{display:none}
 <div style="flex:1 1 360px;min-width:0">
 <p style="margin:0 0 2px;font-size:13px;color:#5C5C5C">運営会社</p>
 <p style="margin:0 0 4px;font-size:18px;font-weight:900">株式会社SHINZENBI&amp;Co.</p>
-<p style="margin:0">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr>（オフィス）</p>
+<p style="margin:0">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr><span style="white-space:nowrap">（オフィス）</span></p>
 <p style="margin:0">TEL 090-6666-1526 ／ MAIL info@shinzenbi.co.jp</p>
 </div>
 </div>
