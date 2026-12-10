@@ -36,6 +36,14 @@ a{color:#C93D00}a:hover{color:#B83700}
 h1,h2,h3{word-break:auto-phrase}
 h1,h2,.h1{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',serif;letter-spacing:.02em}
 @media(max-width:600px){h1[style*="font-size:4"]{font-size:30px !important}h2[style*="font-size:36px"],h2[style*="font-size:34px"]{font-size:26px !important}.kw{font-size:15px !important}header .wrap{flex-wrap:nowrap !important;gap:8px !important}header span[style*="font-size:12px"]{font-size:10.5px !important}header svg[width="40"]{width:30px;height:30px}.mnav summary{padding:0 10px !important;font-size:14px !important;gap:4px !important}.gal{grid-template-columns:repeat(2,minmax(0,1fr)) !important}table th{width:6.5em !important;padding:12px !important}table td{padding:12px !important}}
+.mlist{max-height:calc(100vh - 110px);overflow-y:auto}
+.mgrp{display:block;padding:10px 16px 4px;font-size:13px;font-weight:700;color:#5C5C5C}
+.mlist a.sub{min-height:48px;font-weight:500;font-size:16px;padding-left:28px}
+.cta2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cta2 a{min-height:64px;font-size:18px;padding:0 14px;gap:10px;border-radius:10px}
+.cta2 a svg{flex:0 0 auto}
+@media(max-width:600px){.cta2{gap:10px}.cta2 a{min-height:60px;font-size:clamp(13px,3.6vw,15px);padding:0 8px;gap:3px;white-space:nowrap;letter-spacing:-.02em}.cta2 a svg{width:10px;height:10px}}
+@media(max-width:340px){.cta2{grid-template-columns:1fr}}
 </style>
 <style id="jp-wrap">
 body{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
@@ -74,7 +82,7 @@ br.sp{display:none}
 </nav>
 <details class="mnav">
 <summary><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 5h16M3 11h16M3 17h16" stroke="#C93D00" stroke-width="2.4" stroke-linecap="round"/></svg>メニュー</summary>
-<nav class="mlist" aria-label="メニュー"><a href="irodori.html">トップ</a><a href="facility.html">施設紹介</a><a href="irodori.html">アクセス</a><a href="faq.html">よくある質問</a><a href="#contact">見学・ご相談</a></nav>
+<nav class="mlist" aria-label="メニュー"><a href="irodori.html#news">空<wbr>室状況・お知らせ</a><a href="irodori.html#support">4つのサポート</a><a href="facility.html">お部屋・施設紹介</a><a href="irodori.html#fee">料金のご案内</a><a href="irodori.html#about">入居対象</a><a href="irodori.html#flow">見学から<wbr>入居までの流れ</a><a href="irodori.html#access">アクセス</a><a href="faq.html">よくある質問</a><a href="#contact">見学・<wbr>お問い合わせ</a></nav>
 </details>
 <a class="btn hbtn" href="#contact" style="min-height:44px;font-size:15px;padding:0 20px">見学・ご相談</a>
 </div>
@@ -87,7 +95,7 @@ br.sp{display:none}
 <p style="margin:0 0 8px">いろどりの里は、<wbr>一人ひとりの<wbr>プライバシーや<wbr>生活スタイルを<wbr>尊重し、<wbr>自立を<wbr>目指す方を<wbr>サポートする<wbr>ワンルーム型の<wbr>障がい者<wbr>グループホームです。</p>
 <p style="margin:0 0 28px">一人<wbr>暮らしの<wbr>自由と、<wbr>支えてくれる<wbr>人が<wbr>いる<wbr>安心。<wbr>その<wbr>両方を<wbr>大切に<wbr>した<wbr>住環境を<wbr>ご提供いたします。</p>
 <p style="margin:0 0 12px;font-weight:700">知りたい<wbr>項目を<wbr>えらんでください<wbr>（全82問）</p>
-<nav aria-label="質問のカテゴリ" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px"><a href="#faq-01" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">01</span>施設の<wbr>特徴について</a><a href="#faq-02" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">02</span>入居対象<wbr>・<wbr>入居条件について</a><a href="#faq-03" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">03</span>見学・入居手続きについて</a><a href="#faq-04" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">04</span>お部屋<wbr>・<wbr>家具<wbr>・<wbr>家電について</a><a href="#faq-05" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">05</span>引っ越し・<wbr>新生活の<wbr>準備について</a><a href="#faq-06" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">06</span>スタッフ・<wbr>生活支援について</a><a href="#faq-07" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">07</span>食事について</a><a href="#faq-08" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">08</span>医療・健康管理について</a><a href="#faq-09" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">09</span>外出・日常生活の<wbr>ルールについて</a><a href="#faq-10" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">10</span>就労・日中<wbr>活動について</a><a href="#faq-11" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">11</span>家賃<wbr>・<wbr>初期費用<wbr>・<wbr>月額費用について</a><a href="#faq-12" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">12</span>所在地・周辺環境について</a><a href="#faq-13" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">13</span>空室・<wbr>お問い合わせについて</a></nav>
+<nav aria-label="質問のカテゴリ" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:10px"><a href="#faq-01" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">01</span>施設の<wbr>特徴について</a><a href="#faq-02" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">02</span>入居対象<wbr>・<wbr>入居条件について</a><a href="#faq-03" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">03</span>見学・入居手続きについて</a><a href="#faq-04" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">04</span>お部屋<wbr>・<wbr>家具<wbr>・<wbr>家電について</a><a href="#faq-05" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">05</span>引っ越し・<wbr>新生活の<wbr>準備について</a><a href="#faq-06" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">06</span>スタッフ・<wbr>生活支援について</a><a href="#faq-07" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">07</span>食事について</a><a href="#faq-08" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">08</span>医療・健康管理について</a><a href="#faq-09" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">09</span>外出・日常生活の<wbr>ルールについて</a><a href="#faq-10" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">10</span>就労・日中<wbr>活動について</a><a href="#faq-11" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">11</span>家賃<wbr>・<wbr>初期費用<wbr>・<wbr>月額費用について</a><a href="#faq-12" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">12</span>所在地・周辺環境について</a><a href="#faq-13" class="cat"><span style="color:#C93D00;font-weight:900;margin-right:8px">13</span>空室・<wbr>お問い合わせについて</a></nav>
 <p style="margin:16px 0 0;font-size:15px;color:#5C5C5C">質問を<wbr>クリックすると<wbr>答えが<wbr>開きます。</p>
 </div>
 </section>
