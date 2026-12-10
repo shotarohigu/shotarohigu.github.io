@@ -41,15 +41,16 @@ h1,h2,.h1{font-family:'M PLUS Rounded 1c','Hiragino Maru Gothic ProN','Hiragino 
 .hero{position:relative;overflow:hidden;background:#EEF3EC;min-height:640px;display:flex;align-items:center;padding:56px 0}
 .hero-photo{position:absolute;inset:0}
 .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 45%}
-.hero-copy{position:absolute;left:10%;top:11%;z-index:1;margin:0;color:#fff;font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-size:clamp(28px,calc(2.9 * var(--vw, 1vw)),42px);line-height:1.95;font-weight:900;letter-spacing:.04em;text-shadow:0 1px 3px rgba(0,0,0,.4),0 3px 22px rgba(0,0,0,.35)}
-@media(max-width:900px){.hero-copy{left:auto;right:6%;top:17%;font-size:clamp(19px,calc(3.9 * var(--vw, 1vw)),32px)}}
+@media(min-width:1151px){.hero .hero-in{max-width:none;padding-right:clamp(24px,calc(4.5 * var(--vw, 1vw)),80px)}}
+.hero-copy{position:absolute;left:3.5%;top:10%;z-index:1;margin:0;color:#fff;font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-size:clamp(28px,calc(2.9 * var(--vw, 1vw)),42px);line-height:1.95;font-weight:900;letter-spacing:.04em;text-shadow:0 1px 3px rgba(0,0,0,.4),0 3px 22px rgba(0,0,0,.35)}
+@media(max-width:1150px){.hero-copy{left:auto;right:6%;top:17%;font-size:clamp(19px,calc(3.9 * var(--vw, 1vw)),32px)}}
 .hero-veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,0) 38%,rgba(255,255,255,.45) 68%,rgba(255,255,255,.7) 100%)}
 .hero-in{position:relative;z-index:1;display:flex;justify-content:flex-end;width:100%}
 .hero-card{width:min(560px,100%);box-sizing:border-box;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:18px;padding:32px 34px 22px;box-shadow:0 14px 40px rgba(40,64,40,.14)}
 .hero-card .herorow .h1{font-size:clamp(30px,calc(2.8 * var(--vw, 1vw)),40px) !important}
 .hero-card .kirin img{width:clamp(110px,calc(9 * var(--vw, 1vw)),140px) !important}
 @media(max-width:600px){.hero-card .herorow{gap:6px !important}.hero-card .herorow .h1{font-size:23px !important}.hero-card .kirin img{width:80px !important}.hero-card .bubble{font-size:10.5px !important;padding:3px 7px !important}.hero-copy{left:auto;right:3%;top:12%;font-size:19.5px}.hero-card .cta2{grid-template-columns:1fr}.hero-card .cta2 a{font-size:16px;min-height:54px}}
-@media(max-width:900px){.hero{display:block;min-height:0;padding:0 0 10px;background:linear-gradient(180deg,#EEF3EC,#F1F7EE)}.hero-photo{position:relative;aspect-ratio:4/3}.hero-img{object-position:30% 40%}.hero-veil{display:none}.hero-in{justify-content:center;margin-top:-56px}.hero-card{padding:24px 20px 14px;border-radius:16px}}
+@media(max-width:1150px){.hero{display:block;min-height:0;padding:0 0 10px;background:linear-gradient(180deg,#EEF3EC,#F1F7EE)}.hero-photo{position:relative;aspect-ratio:4/3}.hero-img{object-position:30% 40%}.hero-veil{display:none}.hero-in{justify-content:center;margin-top:-56px}.hero-card{padding:24px 20px 14px;border-radius:16px}}
 .cta2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .cta2 a{min-height:64px;font-size:18px;padding:0 14px;gap:10px;border-radius:10px}
 .cta2 a svg{flex:0 0 auto}
