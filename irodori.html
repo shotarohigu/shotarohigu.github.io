@@ -70,6 +70,7 @@ h1,h2,.h1{font-family:'M PLUS Rounded 1c','Hiragino Maru Gothic ProN','Hiragino 
 .cform .fagree{text-align:center;padding:18px 0 20px}
 .cform .fsubmit{min-width:240px;border:0;cursor:pointer;font-family:inherit}
 .cform .fsubmit[disabled]{opacity:.6;cursor:default}
+.cform .fnote{margin:8px 0 0;font-size:14px;line-height:1.7;color:#5C5C5C}
 .cform .fmsg{margin:16px 0 0;text-align:center;font-weight:500}
 @media(max-width:700px){.cform{padding:24px 20px !important}.cform .frow{grid-template-columns:1fr;padding:8px 0}.cform .flabel{padding-top:0}.cform .fradios{flex-direction:column;gap:12px;padding-top:4px}}
 </style>
@@ -382,7 +383,7 @@ document.addEventListener('click',function(e){var d=document.querySelector('deta
 <div class="wrap" style="max-width:860px">
 <div style="text-align:center;margin:0 0 36px">
 <span style="display:inline-flex;width:56px;height:56px;border-radius:50%;border:2px solid #FD951E;align-items:center;justify-content:center;background:#fff" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="#FD951E"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v.4l-9 5.6-9-5.6z"/><path d="M3 9.2l9 5.6 9-5.6v8.3a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg></span>
-<h2 style="margin:12px 0 4px;font-size:32px;line-height:1.4;font-weight:500">フォームから<wbr>お問い合わせ</h2>
+<h2 style="margin:12px 0 4px;font-size:32px;line-height:1.4;font-weight:500">カンタンお問い合わせ</h2>
 <p style="margin:0;color:#A65A00;font-size:15px;letter-spacing:.06em">Form Contact</p>
 <p style="margin:14px 0 0;color:#5C5C5C">内容を<wbr>確認の<wbr>う<span style="white-space:nowrap">え、</span><wbr>担当者から<wbr>メールまたは<wbr>お電話で<wbr>ご連絡しま<span style="white-space:nowrap">す。</span></p>
 </div>
@@ -396,8 +397,8 @@ document.addEventListener('click',function(e){var d=document.querySelector('deta
 <label><input type="radio" name="お問い合わせ種別" value="その他"> その<wbr>他</label>
 </div></div>
 <div class="frow"><label class="flabel" for="fname">お名前<span class="freq">必須</span></label><input class="finput" id="fname" type="text" name="お名前" required autocomplete="name"></div>
-<div class="frow"><label class="flabel" for="fmail">メールアドレス<span class="freq">必須</span></label><input class="finput" id="fmail" type="email" name="email" required autocomplete="email" inputmode="email"></div>
-<div class="frow"><label class="flabel" for="ftel">電話番号<span class="fopt">任意</span></label><input class="finput" id="ftel" type="tel" name="電話番号" autocomplete="tel" inputmode="tel"></div>
+<div class="frow"><label class="flabel" for="fmail">メールアドレス<span class="freq">必須</span></label><div><input class="finput" id="fmail" type="email" name="email" required autocomplete="email" inputmode="email" aria-describedby="fmailnote"><p class="fnote" id="fmailnote">※こちらから<wbr>お返事した<wbr>メール<span style="white-space:nowrap">が、</span><wbr>迷惑メールフォルダに<wbr>入ってしまい<wbr>届かないことがありま<span style="white-space:nowrap">す。</span><wbr>数日たっても<wbr>返信が<wbr>ない<wbr>場合<span style="white-space:nowrap">は、</span><wbr>迷惑メールフォルダを<wbr>ご確認いただく<span style="white-space:nowrap">か、</span><wbr>お電話で<wbr>ご連絡くださ<span style="white-space:nowrap">い。</span></p></div></div>
+<div class="frow"><label class="flabel" for="ftel">電話番号<span class="freq">必須</span></label><input class="finput" id="ftel" type="tel" name="電話番号" required autocomplete="tel" inputmode="tel"></div>
 <div class="frow"><label class="flabel" for="fbody">お問い合わせ内容</label><textarea class="finput" id="fbody" name="お問い合わせ内容" rows="7"></textarea></div>
 <div class="fagree"><label><input type="checkbox" name="プライバシーポリシーへの同意" value="同意する" required><span><a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>に同意する</span></label></div>
 <div style="text-align:center"><button class="btn fsubmit" type="submit">送信する</button></div>
@@ -416,9 +417,7 @@ document.addEventListener('click',function(e){var d=document.querySelector('deta
 <p style="margin:0;font-size:15px;color:#5C5C5C">お電話での<wbr>お問い合わせ<wbr><span style="white-space:nowrap">（担当：林）</span></p>
 <p style="margin:0;font-size:clamp(30px,calc(4 * var(--vw, 1vw)),40px);font-weight:500;white-space:nowrap;line-height:1.4"><a href="tel:09066661526" style="color:#A65A00;text-decoration:none">090-6666-1526</a></p>
 <div style="margin-top:16px;padding-top:16px;border-top:1px dashed #E6E6E6">
-<p style="margin:0 0 8px;font-size:15px;color:#5C5C5C">メール・フォームでの<wbr>お問い合わせ</p>
-<a class="btn" href="#form">フォームで<wbr>問い合わせる</a>
-<p style="margin:8px 0 0;font-size:17px;font-weight:500;overflow-wrap:anywhere">shinzenbi.co@gmail.com</p>
+<a class="btn" href="#form">カンタンお問い合わせ</a>
 </div>
 </div>
 </div>
