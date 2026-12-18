@@ -57,6 +57,21 @@ h1,h2,.h1{font-family:'M PLUS Rounded 1c','Hiragino Maru Gothic ProN','Hiragino 
 .cta2 a svg{flex:0 0 auto}
 @media(max-width:600px){.cta2{gap:10px}.cta2 a{min-height:60px;font-size:clamp(13px,calc(3.6 * var(--vw, 1vw)),15px);padding:0 8px;gap:3px;white-space:nowrap;letter-spacing:-.02em}.cta2 a svg{width:10px;height:10px}}
 @media(max-width:340px){.cta2{grid-template-columns:1fr}}
+.cform .frow{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 24px;align-items:start;padding:14px 0}
+.cform .flabel{margin:0;padding-top:12px;font-weight:500}
+.cform .freq,.cform .fopt{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:4px;font-size:12px;vertical-align:2px}
+.cform .freq{background:#FD951E;color:#fff}.cform .fopt{background:#EFEFEF;color:#5C5C5C}
+.cform .finput{width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:12px 14px;border:1px solid #D9D9D9;border-radius:8px;background:#fff;color:#141414}
+.cform .finput:focus{outline:2px solid #FD951E;outline-offset:1px;border-color:#FD951E}
+.cform textarea.finput{resize:vertical;min-height:160px}
+.cform .fradios{display:flex;flex-wrap:wrap;gap:10px 24px;padding-top:10px}
+.cform .fradios label,.cform .fagree label{display:inline-flex;align-items:center;gap:8px;cursor:pointer}
+.cform input[type=radio],.cform input[type=checkbox]{width:20px;height:20px;accent-color:#FD951E;margin:0}
+.cform .fagree{text-align:center;padding:18px 0 20px}
+.cform .fsubmit{min-width:240px;border:0;cursor:pointer;font-family:inherit}
+.cform .fsubmit[disabled]{opacity:.6;cursor:default}
+.cform .fmsg{margin:16px 0 0;text-align:center;font-weight:500}
+@media(max-width:700px){.cform{padding:24px 20px !important}.cform .frow{grid-template-columns:1fr;padding:8px 0}.cform .flabel{padding-top:0}.cform .fradios{flex-direction:column;gap:12px;padding-top:4px}}
 </style>
 <style id="jp-wrap">
 body{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
@@ -363,6 +378,34 @@ document.addEventListener('click',function(e){var d=document.querySelector('deta
 </div>
 </section>
 
+<section id="form" class="sec" style="background:#FFF9F1;padding:80px 0">
+<div class="wrap" style="max-width:860px">
+<div style="text-align:center;margin:0 0 36px">
+<span style="display:inline-flex;width:56px;height:56px;border-radius:50%;border:2px solid #FD951E;align-items:center;justify-content:center;background:#fff" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="#FD951E"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v.4l-9 5.6-9-5.6z"/><path d="M3 9.2l9 5.6 9-5.6v8.3a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg></span>
+<h2 style="margin:12px 0 4px;font-size:32px;line-height:1.4;font-weight:500">フォームから<wbr>お問い合わせ</h2>
+<p style="margin:0;color:#A65A00;font-size:15px;letter-spacing:.06em">Form Contact</p>
+<p style="margin:14px 0 0;color:#5C5C5C">内容を<wbr>確認の<wbr>う<span style="white-space:nowrap">え、</span><wbr>担当者から<wbr>メールまたは<wbr>お電話で<wbr>ご連絡しま<span style="white-space:nowrap">す。</span></p>
+</div>
+<form class="cform" action="https://formsubmit.co/shinzenbi.co@gmail.com" method="POST" style="background:#fff;border-radius:12px;padding:36px 40px;box-shadow:0 4px 18px rgba(61,44,40,.06)">
+<input type="hidden" name="_subject" value="【いろどりの里】ホームページからのお問い合わせ">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<div class="frow"><p class="flabel" id="ftype">お問い合わせ種別</p><div class="fradios" role="radiogroup" aria-labelledby="ftype">
+<label><input type="radio" name="お問い合わせ種別" value="見学希望" checked> 見学希望</label>
+<label><input type="radio" name="お問い合わせ種別" value="入居についての相談"> 入居に<wbr>ついての<wbr>相談</label>
+<label><input type="radio" name="お問い合わせ種別" value="その他"> その<wbr>他</label>
+</div></div>
+<div class="frow"><label class="flabel" for="fname">お名前<span class="freq">必須</span></label><input class="finput" id="fname" type="text" name="お名前" required autocomplete="name"></div>
+<div class="frow"><label class="flabel" for="fmail">メールアドレス<span class="freq">必須</span></label><input class="finput" id="fmail" type="email" name="email" required autocomplete="email" inputmode="email"></div>
+<div class="frow"><label class="flabel" for="ftel">電話番号<span class="fopt">任意</span></label><input class="finput" id="ftel" type="tel" name="電話番号" autocomplete="tel" inputmode="tel"></div>
+<div class="frow"><label class="flabel" for="fbody">お問い合わせ内容</label><textarea class="finput" id="fbody" name="お問い合わせ内容" rows="7"></textarea></div>
+<div class="fagree"><label><input type="checkbox" name="プライバシーポリシーへの同意" value="同意する" required><span><a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>に同意する</span></label></div>
+<div style="text-align:center"><button class="btn fsubmit" type="submit">送信する</button></div>
+<p class="fmsg" role="status" aria-live="polite"></p>
+</form>
+</div>
+</section>
+
 <section id="contact" style="background:#FD951E;color:#FFFFFF;padding:72px 0">
 <div class="wrap row" style="gap:32px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 420px">
@@ -373,9 +416,9 @@ document.addEventListener('click',function(e){var d=document.querySelector('deta
 <p style="margin:0;font-size:15px;color:#5C5C5C">お電話での<wbr>お問い合わせ<wbr><span style="white-space:nowrap">（担当：林）</span></p>
 <p style="margin:0;font-size:clamp(30px,calc(4 * var(--vw, 1vw)),40px);font-weight:500;white-space:nowrap;line-height:1.4"><a href="tel:09066661526" style="color:#A65A00;text-decoration:none">090-6666-1526</a></p>
 <div style="margin-top:16px;padding-top:16px;border-top:1px dashed #E6E6E6">
-<p style="margin:0 0 8px;font-size:15px;color:#5C5C5C">メールでの<wbr>お問い合わせ</p>
-<a class="btn" href="mailto:info@shinzenbi.co.jp?subject=%E3%81%84%E3%82%8D%E3%81%A9%E3%82%8A%E3%81%AE%E9%87%8C%E3%81%B8%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで<wbr>問い合わせる</a>
-<p style="margin:8px 0 0;font-size:17px;font-weight:500;overflow-wrap:anywhere">info@shinzenbi.co.jp</p>
+<p style="margin:0 0 8px;font-size:15px;color:#5C5C5C">メール・フォームでの<wbr>お問い合わせ</p>
+<a class="btn" href="#form">フォームで<wbr>問い合わせる</a>
+<p style="margin:8px 0 0;font-size:17px;font-weight:500;overflow-wrap:anywhere">shinzenbi.co@gmail.com</p>
 </div>
 </div>
 </div>
@@ -388,12 +431,26 @@ document.addEventListener('click',function(e){var d=document.querySelector('deta
 <p style="margin:0 0 2px;font-size:13px;color:#5C5C5C">運営会社</p>
 <p style="margin:0 0 4px;font-size:18px;font-weight:500">株式会社SHINZENBI&amp;Co.</p>
 <p style="margin:0">〒535-0001 <wbr>大阪府大阪市旭区<wbr><span style="white-space:nowrap">太子橋1丁目22-2</span> <wbr>ハイツフルール407<wbr><span style="white-space:nowrap">（オフィス）</span></p>
-<p style="margin:0">TEL 090-6666-1526 ／ MAIL info@shinzenbi.co.jp</p>
+<p style="margin:0">TEL 090-6666-1526 ／ MAIL shinzenbi.co@gmail.com</p>
 </div>
 </div>
 <div style="background:#141414;color:#EDEDED;padding:14px 0;font-size:14px"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center"><a href="privacy.html" style="color:#EDEDED;display:inline-flex;align-items:center;min-height:44px">プライバシーポリシー</a><span>© 2026 SHINZENBI&amp;Co.</span></div></div>
 </footer>
 
 </div>
+<script>
+(function(){var f=document.querySelector('form.cform');if(!f||!window.fetch)return;
+var m=f.querySelector('.fmsg'),b=f.querySelector('.fsubmit');
+f.addEventListener('submit',function(e){e.preventDefault();
+if(f._honey&&f._honey.value)return;
+var d={};new FormData(f).forEach(function(v,k){d[k]=v});
+b.disabled=true;b.textContent='送信中…';m.style.color='#5C5C5C';m.textContent='';
+fetch('https://formsubmit.co/ajax/shinzenbi.co@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
+.then(function(r){return r.json()}).then(function(j){
+if(String(j.success)==='true'){f.reset();m.style.color='#2E7D32';m.textContent='送信しました。お問い合わせありがとうございます。担当者よりご連絡いたします。'}
+else{throw new Error(j.message||'error')}})
+.catch(function(){m.style.color='#C62828';m.textContent='送信できませんでした。お手数ですが、お電話（090-6666-1526）でお問い合わせください。'})
+.finally(function(){b.disabled=false;b.textContent='送信する'})});})();
+</script>
 </body>
 </html>
