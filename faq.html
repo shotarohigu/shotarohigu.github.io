@@ -9,6 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500&display=swap" rel="stylesheet">
 <style>
 b,strong{font-weight:500}
+html{scroll-padding-top:96px}
 body{margin:0;background:#FFFFFF}
 a{color:#A65A00}a:hover{color:#8A4A00}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px;box-sizing:border-box}
@@ -59,6 +60,10 @@ br.sp{display:none}
 (function(){var d=document.documentElement;function z(){var w=window.innerWidth;var f=(w>375&&w<600)?Math.min(w/375,1.2):1;d.style.zoom=f===1?'':String(f);if(f===1)d.style.removeProperty('--vw');else d.style.setProperty('--vw',(w/f/100)+'px')}z();window.addEventListener('resize',z);window.addEventListener('orientationchange',z)})();
 </script>
 <script>
+/* close the phone menu after choosing an item or tapping outside it (the header now stays on screen) */
+document.addEventListener('click',function(e){var d=document.querySelector('details.mnav[open]');if(!d)return;var a=e.target.closest&&e.target.closest('.mlist a');if(a||!d.contains(e.target)){d.open=false}});
+</script>
+<script>
 (function(){
  function lines(el){var r=document.createRange();r.selectNodeContents(el);var t=[];
   Array.prototype.forEach.call(r.getClientRects(),function(c){if(c.width<1)return;
@@ -76,18 +81,18 @@ br.sp{display:none}
 <body>
 <div style="font-family:'M PLUS Rounded 1c','Hiragino Maru Gothic ProN','Hiragino Sans',sans-serif;color:#141414;font-size:17px;line-height:1.85;background:#FFFFFF">
 
-<header style="background:#fff;border-bottom:1px solid #E6E6E6;position:relative;z-index:10">
+<header style="background:#fff;border-bottom:1px solid #E6E6E6;position:sticky;top:0;z-index:50">
 <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;flex-wrap:wrap">
 <a href="irodori.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#141414">
 <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="14" cy="16" r="9" fill="#FD951E"/><circle cx="26" cy="16" r="9" fill="#FEAD4F" opacity=".9"/><circle cx="20" cy="26" r="9" fill="#FECB8C" opacity=".9"/></svg>
 <span style="display:flex;flex-direction:column;line-height:1.2"><span class="hsub" style="font-size:12px;color:#5C5C5C">ワンルーム型 <wbr>障がい者グループホーム</span><span style="font-size:22px;font-weight:500">いろどりの里</span></span>
 </a>
 <nav class="nav" style="display:flex;gap:10px;flex-wrap:wrap;font-size:15px">
-<a href="index.html">ホーム</a><a href="irodori.html">トップ</a><a href="facility.html">施設紹介</a><a href="irodori.html">アクセス</a><a href="faq.html" style="color:#A65A00;font-weight:500;border-bottom:3px solid #FD951E">よくある質問</a>
+<a href="irodori.html">ホーム</a><a href="facility.html">施設紹介</a><a href="irodori.html#access">アクセス</a><a href="faq.html" style="color:#A65A00;font-weight:500;border-bottom:3px solid #FD951E">よくある質問</a><a href="index.html">運営会社</a>
 </nav>
 <details class="mnav">
 <summary><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 5h16M3 11h16M3 17h16" stroke="#A65A00" stroke-width="2.4" stroke-linecap="round"/></svg>メニュー</summary>
-<nav class="mlist" aria-label="メニュー"><a href="index.html">ホーム</a><a href="irodori.html#news">空<wbr>室状況・お知らせ</a><a href="irodori.html#support">4つのサポート</a><a href="facility.html">お部屋・施設紹介</a><a href="irodori.html#fee">料金のご案内</a><a href="irodori.html#about">入居対象</a><a href="irodori.html#flow">見学から<wbr>入居までの流れ</a><a href="irodori.html#access">アクセス</a><a href="faq.html">よくある質問</a><a href="#contact">見学・<wbr>お問い合わせ</a></nav>
+<nav class="mlist" aria-label="メニュー"><a href="irodori.html">ホーム</a><a href="irodori.html#news">空<wbr>室状況・お知らせ</a><a href="irodori.html#support">4つのサポート</a><a href="facility.html">お部屋・施設紹介</a><a href="irodori.html#fee">料金のご案内</a><a href="irodori.html#about">入居対象</a><a href="irodori.html#flow">見学から<wbr>入居までの流れ</a><a href="irodori.html#access">アクセス</a><a href="faq.html">よくある質問</a><a href="index.html">運営会社</a><a href="#contact">見学・<wbr>お問い合わせ</a></nav>
 </details>
 <a class="btn hbtn" href="#contact" style="min-height:44px;font-size:15px;padding:0 20px">見学・ご相談</a>
 </div>
@@ -282,7 +287,7 @@ br.sp{display:none}
 <div style="display:flex;gap:14px;padding:4px 20px 20px">
 <span class="mk" style="background:#141414;color:#fff">A</span>
 <div style="flex:1;min-width:0;padding-top:4px"><p style="margin:0 0 8px;">基本的には<wbr>以下の<wbr>流れと<wbr>なりま<span style="white-space:nowrap">す。</span></p>
-<ol style="margin:4px 0 10px;padding-left:1.6em"><li style="padding:4px 0"><b>相談</b>：まずは<wbr>お気軽に<wbr>お電話にてお問い合わせ<wbr>くださ<span style="white-space:nowrap">い。</span></li><li style="padding:4px 0"><b>ご見学</b>：現地で<wbr>設備や<wbr>サービス内容の<wbr>ご説明を<wbr>しま<span style="white-space:nowrap">す。</span><wbr>利用者様の<wbr>状態なども<wbr>お聞かせ<wbr>くださ<span style="white-space:nowrap">い。</span></li><li style="padding:4px 0"><b>お申込み</b>：入居申込書に<wbr>ご記入<wbr>いただきま<span style="white-space:nowrap">す。</span></li><li style="padding:4px 0"><b>ご面談</b>：担当の<wbr>相談員が<wbr>利用者様の<wbr>ご自宅や<wbr>病<span style="white-space:nowrap">院、</span><wbr>または<wbr>希望の<wbr>施設にてお身体の<wbr>状況を<wbr>お伺いしま<span style="white-space:nowrap">す。</span></li><li style="padding:4px 0"><b>判定会議</b>：お身体の<wbr>状況などを<wbr>踏まえなが<span style="white-space:nowrap">ら、</span><wbr>安全に<wbr>快適に<wbr>サポートが<wbr>できるかと<wbr>いう<wbr>観点から<wbr>判断<wbr>させていただきま<span style="white-space:nowrap">す。</span></li><li style="padding:4px 0"><b>ご入居</b>：契約書<wbr>・<wbr>重要事項説明書などを<wbr>ご説明<wbr>させていただきま<span style="white-space:nowrap">す。</span><wbr>新しい<wbr>生活の<wbr>スタートで<span style="white-space:nowrap">す。</span></li></ol></div>
+<ol style="margin:4px 0 10px;padding-left:1.6em"><li style="padding:4px 0"><b>相談</b>：まずは<wbr>お気軽に<wbr>お電話にてお問い合わせ<wbr>くださ<span style="white-space:nowrap">い。</span></li><li style="padding:4px 0"><b>ご見学</b>：現地で<wbr>設備や<wbr>サービス内容の<wbr>ご説明を<wbr>しま<span style="white-space:nowrap">す。</span><wbr>利用者様の<wbr>状態なども<wbr>お聞かせ<wbr>くださ<span style="white-space:nowrap">い。</span></li><li style="padding:4px 0"><b>お申込み</b>：入居申込書に<wbr>ご記入<wbr>いただきま<span style="white-space:nowrap">す。</span></li><li style="padding:4px 0"><b>ご面談</b>：担当の<wbr>相談員が<wbr>利用者様の<wbr>ご自宅や<wbr>病<span style="white-space:nowrap">院、</span><wbr>または<wbr>希望の<wbr>施設にてお身体の<wbr>状況を<wbr>お伺いしま<span style="white-space:nowrap">す。</span></li><li style="padding:4px 0"><b>ご入居</b>：契約書<wbr>・<wbr>重要事項説明書などを<wbr>ご説明<wbr>させていただきま<span style="white-space:nowrap">す。</span><wbr>新しい<wbr>生活の<wbr>スタートで<span style="white-space:nowrap">す。</span></li></ol></div>
 </div>
 </details>
 <details class="qa">
